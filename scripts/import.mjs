@@ -12,7 +12,7 @@ for(const f of batch){
   const w=words(f.question),dup=seen.find(s=>sim(s.w,w)>=0.7);
   if(dup){skipped++;console.log(`Skipped (like #${dup.id}): ${f.question}`);continue}
   id++;added++;seen.push({id,w});
-  all.push({id,category:f.category,tags:f.tags??[],emoji:f.emoji,hook:f.hook,question:f.question,answer:f.answer,didYouKnow:f.didYouKnow,review:{status:'pending',date:new Date().toISOString().slice(0,10)}});
+  all.push({id,category:f.category,tags:f.tags??[],emoji:f.emoji,hook:f.hook,question:f.question,answer:f.answer,didYouKnow:f.didYouKnow,review:{status:'pending',date:new Date().toISOString().slice(0,10),...(f.source?{source:f.source}:{})}});
 }
 fs.writeFileSync(file,JSON.stringify(all,null,2)+'\n');
 console.log(`Added ${added} pending, skipped ${skipped} duplicates.`);
