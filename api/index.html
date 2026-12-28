@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Heckman Facts API</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:760px;margin:0 auto;padding:2rem 1rem;background:#090d1f;color:#f8fafc}a{color:#fbbf24}pre{background:#111836;padding:1rem;border-radius:10px;overflow:auto}code{color:#fef3c7}li{margin:.5rem 0}</style></head><body>
+<p><a href="/">← Heckman Facts</a></p><h1>Facts API</h1><p>Free, read-only JSON. No key needed, and it works from any website.</p>
+<ul><li><a href="/api/v1/facts.json"><code>/api/v1/facts.json</code></a> — every fact</li>
+<li><a href="/api/v1/facts/1.json"><code>/api/v1/facts/{id}.json</code></a> — one fact</li>
+<li><a href="/api/v1/categories.json"><code>/api/v1/categories.json</code></a> — categories, with counts and links</li>
+<li><a href="/api/v1/categories/space-and-earth.json"><code>/api/v1/categories/{slug}.json</code></a> — facts in one category</li>
+<li><a href="/api/v1/index.json"><code>/api/v1/index.json</code></a> — count, last update, and all ids (small, good for picking at random)</li></ul>
+<h2>Get a random fact</h2><pre><code>const base = "https://facts.heckman.party/api/v1";
+const { ids } = await (await fetch(`${base}/index.json`)).json();
+const id = ids[Math.floor(Math.random() * ids.length)];
+const fact = await (await fetch(`${base}/facts/${id}.json`)).json();</code></pre>
+<h2>What a fact looks like</h2><pre><code>{ "id", "category", "tags", "emoji", "hook", "question", "answer", "didYouKnow",
+  "review": { "status": "reviewed" | "corrected", "date", "note"?, "source"? } }</code></pre>
+<p>Ids never change or get reused.</p></body></html>
