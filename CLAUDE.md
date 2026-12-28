@@ -24,6 +24,11 @@ Fact-checked science Q&As for curious kids. Live at https://facts.heckman.party 
 11. `node scripts/check-live.mjs`. Don't say it's live until this prints LIVE. It can take several minutes, so allow a 13-minute timeout or run it in the background.
 12. Report: how many were added per category and the new total, how many have sources, anything uncertain, anything left out, and anything that may go out of date.
 
+## Publishing batches Kyle drafted elsewhere
+Kyle drafts in `C:\Users\Kyle\facts` with Claude Code. New files are in `batches/`. When he asks to publish them:
+- Treat them as unchecked drafts. Do steps 1 and 2, then 6 to 12 for each file. In step 7, open the sources for numbers, records and surprising claims, and fix or drop what they don't support.
+- Then move the files to `published/` and regenerate `existing-questions.txt` there: questions grouped under `## Category (count)`, ending with an empty `## Drafted since the last publish` section.
+
 ## Accuracy rules
 - Every number, record, "first/biggest/oldest" claim, named person or historical story, and surprising claim needs a source you opened or saw in search results this session. Save its link in `source`. Never cite from memory or make up a link.
 - Prefer NASA, NOAA, NIH, USGS, museums, universities, Kew, Guinness (for records) and journals. Avoid content farms and AI-written pages.
