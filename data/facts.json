@@ -2775,5 +2775,721 @@
       "date": "2026-12-28",
       "source": "https://www.jpl.nasa.gov/news/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
     }
+  },
+  {
+    "id": 183,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🫘",
+    "hook": "Your built-in cleaning crew!",
+    "question": "What do your kidneys do?",
+    "answer": "Your two kidneys filter your blood. They pull out waste and extra water to make pee, and send the clean blood back into your body.",
+    "didYouKnow": "Kidneys filter about 150 quarts of blood every day! It's the same blood going through again and again.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28",
+      "source": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work"
+    }
+  },
+  {
+    "id": 184,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🔍",
+    "hook": "A pattern that's all yours!",
+    "question": "Do identical twins have the same fingerprints?",
+    "answer": "No! Fingerprints form before birth, and tiny differences in how each baby grows change the pattern. Even twins with matching DNA end up with different prints.",
+    "didYouKnow": "Your fingerprint pattern stays the same for your whole life!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28",
+      "source": "https://medlineplus.gov/genetics/understanding/traits/fingerprints/"
+    }
+  },
+  {
+    "id": 185,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "👂",
+    "hook": "Tiny bone, big job!",
+    "question": "What is the smallest bone in your body?",
+    "answer": "It's the stapes, a stirrup-shaped bone deep inside your ear. It passes sound vibrations from your eardrum toward your inner ear so you can hear.",
+    "didYouKnow": "The stapes is only about 3 millimeters long, and it works in a chain with two other tiny ear bones!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28",
+      "source": "https://acibademinternational.com/blog/the-smallest-bone-in-the-body-meet-the-stapes/"
+    }
+  },
+  {
+    "id": 186,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🩸",
+    "hook": "Iron makes it bright!",
+    "question": "Why is blood red?",
+    "answer": "Red blood cells are packed with hemoglobin, a protein that contains iron and carries oxygen. Hemoglobin gives blood its red color.",
+    "didYouKnow": "Blood is never blue inside your body! Veins just look bluish because of the way light passes through your skin.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 187,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "💦",
+    "hook": "Your body's own sprinkler system!",
+    "question": "Why do we sweat?",
+    "answer": "When you get hot, glands in your skin release salty water. As the sweat evaporates, it carries heat away and cools you down.",
+    "didYouKnow": "Sweat hardly smells at all. The stink comes from bacteria on your skin breaking it down!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 188,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "😉",
+    "hook": "Windshield wipers for your eyes!",
+    "question": "Why do we blink?",
+    "answer": "Each blink spreads a thin layer of tears across your eyes. It keeps them moist, washes away dust, and helps you see clearly.",
+    "didYouKnow": "People tend to blink less when they stare at screens, which can make their eyes feel dry!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 189,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🎤",
+    "hook": "A musical instrument in your neck!",
+    "question": "How does your voice work?",
+    "answer": "Air from your lungs flows past two small folds in your throat called vocal cords and makes them vibrate. Your tongue, lips, and mouth shape that buzz into words.",
+    "didYouKnow": "Put your fingers gently on your throat and hum. You can feel the vibrations!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 190,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "💪",
+    "hook": "Muscles love teamwork!",
+    "question": "How do muscles move your bones?",
+    "answer": "Muscles are attached to bones by tough cords called tendons. When a muscle tightens, it gets shorter and pulls on the bone.",
+    "didYouKnow": "Muscles can only pull, never push! That's why they often work in pairs, with one to bend your arm and another to straighten it.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 191,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "✈️",
+    "hook": "Pop goes the pressure!",
+    "question": "Why do your ears pop on an airplane?",
+    "answer": "Air pressure changes as a plane climbs or comes down. A small tube connecting your ear to your throat opens to even things out, and you feel a pop.",
+    "didYouKnow": "Swallowing, yawning, or chewing can help that tube open!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 192,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🟡",
+    "hook": "Sticky, but useful!",
+    "question": "Why do we have earwax?",
+    "answer": "Earwax traps dust and dirt before they get deep into your ear. It also helps keep the skin inside your ear canal from drying out.",
+    "didYouKnow": "Ears usually clean themselves! Old wax slowly moves outward and falls out, so there's no need to poke anything inside.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 193,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🍯",
+    "hook": "The snack that outlasts pharaohs!",
+    "question": "Why does honey last so long?",
+    "answer": "Honey contains very little water and is quite acidic, so germs have a hard time living in it. If it's sealed up tight, it can stay good for an amazingly long time.",
+    "didYouKnow": "Archaeologists have found pots of honey in ancient Egyptian tombs, still preserved after thousands of years!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28",
+      "source": "https://www.smithsonianmag.com/science-nature/the-science-behind-honeys-eternal-shelf-life-1218690/"
+    }
+  },
+  {
+    "id": 194,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🚿",
+    "hook": "A cloud lands on the glass!",
+    "question": "Why does the bathroom mirror fog up?",
+    "answer": "A hot shower fills the air with water vapor. When the vapor touches the cooler mirror, it turns back into tiny droplets that scatter light and blur your reflection.",
+    "didYouKnow": "The same thing happens when a cold drink gets wet on the outside!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 195,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "✏️",
+    "hook": "No lead in sight!",
+    "question": "How do pencils write?",
+    "answer": "The dark core of a pencil is a mix of graphite and clay. As you write, thin layers of graphite slide off and stick to the paper.",
+    "didYouKnow": "Pencil 'lead' isn't lead at all! Graphite is a form of carbon, the same element found in diamonds.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 196,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🍞",
+    "hook": "Chemistry for breakfast!",
+    "question": "Why does bread turn brown when you toast it?",
+    "answer": "Heat makes sugars and proteins on the bread's surface react with each other. Those reactions create brown colors and lots of toasty new flavors.",
+    "didYouKnow": "It's called the Maillard reaction, and it also browns cookies and grilled burgers!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 197,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🧊",
+    "hook": "Snap, crackle, melt!",
+    "question": "Why do ice cubes crackle in a drink?",
+    "answer": "When a cold cube lands in a warmer drink, its outside heats up and swells faster than its frozen middle. The strain makes the ice crack with a snap.",
+    "didYouKnow": "Pour a warm drink into a cold glass and the glass can crack for a similar reason, so be careful!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 198,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🍵",
+    "hook": "A bottle wrapped in nothing!",
+    "question": "How does a thermos keep drinks hot?",
+    "answer": "Many thermoses have two walls with almost all the air removed from between them. With hardly any air to carry it, heat has a tough time getting out.",
+    "didYouKnow": "It works both ways, so a thermos keeps cold drinks cold too!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 199,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🔥",
+    "hook": "Three things make a flame!",
+    "question": "What does a fire need to burn?",
+    "answer": "Fire needs fuel, oxygen, and heat. Take away any one of them and the fire goes out.",
+    "didYouKnow": "That's why putting a lid on a small pan fire works: it cuts off the oxygen. Kids should always leave fires to a grown-up, though!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 200,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🏀",
+    "hook": "Squish, then spring!",
+    "question": "Why do balls bounce?",
+    "answer": "When a ball hits the ground, it squashes and stores energy. It then springs back to its round shape and pushes itself into the air.",
+    "didYouKnow": "A bouncing ball loses a little energy as heat and sound each time, so every bounce is lower than the last!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 201,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🥛",
+    "hook": "Light plays a trick!",
+    "question": "Why does a straw look bent in a glass of water?",
+    "answer": "Light slows down in water and changes direction as it passes between water and air. Your brain assumes light travels straight, so the straw looks broken.",
+    "didYouKnow": "The same trick makes a swimming pool look shallower than it really is!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 202,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🧴",
+    "hook": "The secret of stickiness!",
+    "question": "How does glue stick things together?",
+    "answer": "Wet glue flows into tiny bumps and gaps on each surface. As it dries or hardens, it grips both sides and holds them together.",
+    "didYouKnow": "Glue often works better on slightly rough surfaces because there are more little gaps to grab!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 203,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🍦",
+    "hook": "Ice cream's flower power!",
+    "question": "Where does vanilla come from?",
+    "answer": "Vanilla comes from the seed pods of an orchid, a climbing vine with pale flowers. Each flower opens for less than a day, so farmers must be quick to pollinate it.",
+    "didYouKnow": "In 1841, a 12-year-old enslaved boy named Edmond Albius worked out how to pollinate vanilla by hand. Farmers still do it by hand today!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28",
+      "source": "https://www.si.edu/object/vanilla-planifolia:ofeo-sg_2007-0281D"
+    }
+  },
+  {
+    "id": 204,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🟢",
+    "hook": "Blink and you'll miss it!",
+    "question": "What is the smallest flowering plant?",
+    "answer": "It's watermeal, a tiny green plant that floats on ponds. Each one is less than a millimeter long, about the size of a grain of sand.",
+    "didYouKnow": "Watermeal also grows the world's smallest fruit!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28",
+      "source": "https://www.guinnessworldrecords.com/world-records/83501-smallest-flowering-plant"
+    }
+  },
+  {
+    "id": 205,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🌺",
+    "hook": "A flower wider than your desk chair!",
+    "question": "What is the biggest flower in the world?",
+    "answer": "The largest single flower belongs to Rafflesia arnoldii, which grows in Southeast Asia. One found in Indonesia in 2020 measured about 3 feet 8 inches across.",
+    "didYouKnow": "This giant has no leaves, stem, or roots! It lives inside jungle vines and steals its food from them.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28",
+      "source": "https://www.guinnessworldrecords.com/world-records/66511-largest-single-flower"
+    }
+  },
+  {
+    "id": 206,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🎋",
+    "hook": "You could almost watch it grow!",
+    "question": "What is the fastest-growing plant?",
+    "answer": "Certain kinds of bamboo hold the record. They can grow up to 35 inches (91 cm) in a single day!",
+    "didYouKnow": "Bamboo looks like a tree, but it's actually a type of grass!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28",
+      "source": "https://www.guinnessworldrecords.com/world-records/fastest-growing-plant"
+    }
+  },
+  {
+    "id": 207,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🐕",
+    "hook": "Hitchhikers with hooks!",
+    "question": "Why do burrs stick to your clothes?",
+    "answer": "Burrs are covered in tiny hooks that grab onto fur and fabric. They're a plant's way of getting animals to carry its seeds somewhere new.",
+    "didYouKnow": "Burrs stuck to his clothes and his dog gave George de Mestral the idea for Velcro!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28",
+      "source": "https://lemelson.mit.edu/resources/george-de-mestral"
+    }
+  },
+  {
+    "id": 208,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🪵",
+    "hook": "A diary written in wood!",
+    "question": "What do tree rings tell us?",
+    "answer": "In places with seasons, many trees add a light ring in spring and a dark ring later in the year. Count the pairs and you can estimate the tree's age.",
+    "didYouKnow": "Wide rings often mean a good growing year, while narrow ones can be a sign of drought!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 209,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🌬️",
+    "hook": "Ready for takeoff!",
+    "question": "How do dandelion seeds fly?",
+    "answer": "Each seed hangs from a fluffy bunch of fine hairs that works like a parachute. It catches the air and lets the wind carry the seed away.",
+    "didYouKnow": "A dandelion 'flower' is really a bunch of many tiny flowers packed together!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 210,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🏺",
+    "hook": "A slippery surprise!",
+    "question": "How do pitcher plants catch bugs?",
+    "answer": "Their leaves form deep cups with slick rims and a pool of liquid at the bottom. Insects slip in, can't climb out, and are slowly digested.",
+    "didYouKnow": "Like Venus flytraps, pitcher plants often live in poor soil, so bugs give them nutrients they can't get from the ground!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 211,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🌿",
+    "hook": "Ouch! Hands off!",
+    "question": "Why do stinging nettles sting?",
+    "answer": "Nettles are covered in tiny hollow hairs. When you brush against them, the brittle tips snap off and the hairs squirt irritating chemicals into your skin.",
+    "didYouKnow": "The sting protects the plant from hungry animals!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 212,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🥔",
+    "hook": "It's got its eyes on you!",
+    "question": "Why do potatoes grow sprouts?",
+    "answer": "The 'eyes' on a potato are buds. When conditions are right, they use the food stored in the potato to grow into new plants.",
+    "didYouKnow": "A potato isn't a root! It's a swollen underground stem.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 213,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🪐",
+    "hook": "The king of the planets!",
+    "question": "What is the biggest planet in our solar system?",
+    "answer": "It's Jupiter! It is so huge that if it were a hollow shell, about 1,000 Earths could fit inside.",
+    "didYouKnow": "For such a giant, Jupiter spins fast: its day lasts only about 10 hours!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28",
+      "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+    }
+  },
+  {
+    "id": 214,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🌀",
+    "hook": "A storm that won't quit!",
+    "question": "What is Jupiter's Great Red Spot?",
+    "answer": "It's a giant spinning storm that is bigger than Earth. Astronomers have been watching it swirl for well over a century.",
+    "didYouKnow": "Winds in the Great Red Spot can reach about 400 miles per hour!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28",
+      "source": "https://science.nasa.gov/solar-system/10-things-july-10-flying-over-jupiters-great-red-spot/"
+    }
+  },
+  {
+    "id": 215,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "👋",
+    "hook": "A very slow goodbye!",
+    "question": "Is the Moon moving away from Earth?",
+    "answer": "Yes, but only by about 1.5 inches (4 cm) each year. The pull between the Moon and Earth's tides slowly nudges it outward.",
+    "didYouKnow": "Scientists measure this by bouncing lasers off reflectors that Apollo astronauts left on the Moon!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28",
+      "source": "https://science.nasa.gov/solar-system/moon/five-things-to-know-about-the-moon/"
+    }
+  },
+  {
+    "id": 216,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🤿",
+    "hook": "Deeper than Everest is tall!",
+    "question": "How deep is the deepest part of the ocean?",
+    "answer": "The deepest known spot is the Challenger Deep, in the Pacific Ocean's Mariana Trench. It's about 35,876 feet (10,935 meters) down.",
+    "didYouKnow": "If you put Mount Everest inside, its top would still be underwater!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28",
+      "source": "https://oceanexplorer.noaa.gov/exploration-extras/22-national-ocean-month/"
+    }
+  },
+  {
+    "id": 217,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "☀️",
+    "hook": "A giant power plant in the sky!",
+    "question": "Why does the Sun shine?",
+    "answer": "Deep in the Sun's center, enormous pressure and heat squeeze hydrogen together to make helium. This is called nuclear fusion, and it releases the energy we see as sunlight.",
+    "didYouKnow": "The Sun is a star! It only looks bigger and brighter than the others because it's so much closer.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 218,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🌑",
+    "hook": "The Moon photobombs the Sun!",
+    "question": "What causes a solar eclipse?",
+    "answer": "Sometimes the Moon passes directly between the Sun and Earth and blocks the Sun's light. Its shadow sweeps across part of our planet, and the day briefly goes dim.",
+    "didYouKnow": "Never look straight at the Sun without proper eclipse glasses, even when it's mostly covered!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 219,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "💚",
+    "hook": "Nature's light show!",
+    "question": "What causes the northern lights?",
+    "answer": "The Sun sends out streams of tiny charged particles. Earth's magnetic field guides some of them toward the poles, where they hit gases high in the air and make them glow.",
+    "didYouKnow": "Different gases glow in different colors. The common green glow comes from oxygen!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 220,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🦇",
+    "hook": "Carved one drip at a time!",
+    "question": "How do caves form?",
+    "answer": "Many caves form when slightly acidic rainwater seeps into cracks in limestone. Over thousands of years it slowly dissolves the rock and leaves hollow spaces.",
+    "didYouKnow": "Dripping water leaves minerals behind too, building stalactites that hang down and stalagmites that rise up!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 221,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "⛰️",
+    "hook": "A slow-motion crash!",
+    "question": "How do mountains form?",
+    "answer": "Many mountain ranges rise when two of Earth's giant plates push into each other. The rock crumples and folds upward over millions of years.",
+    "didYouKnow": "The Himalayas are still being pushed up today as India presses into Asia!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 222,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "⛈️",
+    "hook": "Light wins the race!",
+    "question": "Why do you see lightning before you hear thunder?",
+    "answer": "They happen at almost the same moment, but light travels far faster than sound. The flash reaches you almost instantly while the boom takes its time.",
+    "didYouKnow": "The longer the gap between flash and boom, the farther away the lightning. If you can hear thunder, it's time to go indoors!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 223,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🔭",
+    "hook": "A golden eye on the universe!",
+    "question": "Why is the James Webb Space Telescope's mirror gold?",
+    "answer": "Webb looks for infrared light, which our eyes can't see. A super-thin coating of gold reflects that light extremely well.",
+    "didYouKnow": "Webb's main mirror is made of 18 six-sided pieces that work together as one!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28",
+      "source": "https://science.nasa.gov/mission/webb/webbs-mirrors/"
+    }
+  },
+  {
+    "id": 224,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🌅",
+    "hook": "Breakfast, sunrise, repeat!",
+    "question": "How fast does the International Space Station travel?",
+    "answer": "It zooms around Earth at about 17,500 miles per hour (28,000 km/h). One full trip around the planet takes about 90 minutes.",
+    "didYouKnow": "Astronauts on board can see 16 sunrises and 16 sunsets every day!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28",
+      "source": "https://www.nasa.gov/image-article/sunrise-over-pacific-2/"
+    }
+  },
+  {
+    "id": 225,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🦋",
+    "hook": "A real bug in the machine!",
+    "question": "Why are computer problems called bugs?",
+    "answer": "Engineers used the word 'bug' for machine problems back in the 1800s. Computer builders picked it up for mistakes in their machines and programs.",
+    "didYouKnow": "In 1947, engineers found an actual moth stuck in a computer at Harvard. They taped it into their logbook as the 'first actual case of bug being found'!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28",
+      "source": "https://americanhistory.si.edu/collections/object/nmah_334663"
+    }
+  },
+  {
+    "id": 226,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "⚙️",
+    "hook": "Magnets in a spin!",
+    "question": "How does an electric motor work?",
+    "answer": "Electricity flowing through a coil of wire turns it into a magnet. That magnet pushes and pulls against other magnets, which makes the motor spin.",
+    "didYouKnow": "Run a motor backward by spinning it yourself and it can make electricity. Then it's a generator!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 227,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "📡",
+    "hook": "Shout and listen for the echo!",
+    "question": "How does radar work?",
+    "answer": "Radar sends out radio waves that bounce off objects like planes and raindrops. By timing the echoes, it works out how far away things are.",
+    "didYouKnow": "The word is short for 'radio detection and ranging'!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 228,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🔈",
+    "hook": "Making air dance!",
+    "question": "How do speakers make sound?",
+    "answer": "An electric signal moves a coil of wire back and forth near a magnet. The coil shakes a cone, and the cone pushes the air to make sound waves.",
+    "didYouKnow": "A simple microphone works in reverse, turning moving air into an electric signal!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 229,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🚁",
+    "hook": "Four fans, one balancing act!",
+    "question": "How do drones hover?",
+    "answer": "Spinning propellers push air down, which pushes the drone up. A tiny computer keeps changing each propeller's speed to hold the drone steady.",
+    "didYouKnow": "To turn or tilt, a drone just spins some of its propellers faster than the others!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 230,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🌉",
+    "hook": "Hanging by a thread... of steel!",
+    "question": "How do suspension bridges hold up the road?",
+    "answer": "The road hangs from huge cables draped over tall towers. The cables pull on strong anchors at each end, and the towers push the weight down into the ground.",
+    "didYouKnow": "Each thick main cable is made of many thin steel wires bundled together!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 231,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🔴",
+    "hook": "Light that marches in step!",
+    "question": "What makes a laser different from a flashlight?",
+    "answer": "A flashlight spreads out many colors of light in all directions. A laser's light is almost all one color, and its waves line up and travel in a narrow beam.",
+    "didYouKnow": "Lasers read barcodes at the store and cut metal in factories. They can hurt your eyes, so never point one at anybody!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": 232,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🚗",
+    "hook": "Lots of tiny bangs!",
+    "question": "How does a gasoline car engine work?",
+    "answer": "The engine burns small puffs of fuel and air inside metal tubes called cylinders. Each little burst pushes a piston, and the pistons turn a shaft that drives the wheels.",
+    "didYouKnow": "Electric cars don't need any of those bursts. They use batteries and motors instead, so they're much quieter!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-28"
+    }
   }
 ]
