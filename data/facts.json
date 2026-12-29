@@ -4759,11 +4759,12 @@
     "hook": "Your sandcastle was once rock!",
     "question": "Where does beach sand come from?",
     "answer": "A lot of sand starts as rock. Wind, water and weather break the rock into smaller and smaller pieces over thousands or even millions of years. Rivers carry the bits to the ocean, where waves grind them down even more.",
-    "didYouKnow": "Some white sand is fish poop! A bumphead parrotfish can poop out several hundred pounds of sand in a year.",
+    "didYouKnow": "Some white sand is fish poop! One big kind of parrotfish can poop out more than 2,000 pounds (900 kg) of sand in a year!",
     "review": {
-      "status": "reviewed",
+      "status": "corrected",
       "date": "2026-12-29",
-      "source": "https://oceanservice.noaa.gov/facts/sand.html"
+      "source": "https://www.nature.org/en-us/get-involved/how-to-help/animals-we-protect/parrotfish/",
+      "note": "Old figure was too low; The Nature Conservancy gives more than 2,000 pounds a year for Chlorurus gibbus."
     }
   },
   {
@@ -16840,11 +16841,12 @@
     "hook": "A hunter that rarely misses!",
     "question": "Which insect is one of the best hunters on Earth?",
     "answer": "The dragonfly! In studies, dragonflies caught as many as 95 percent of the insects they chased. Most hunters miss far more often.",
-    "didYouKnow": "Dragonflies do best with small prey. Bigger bugs are harder to catch.",
+    "didYouKnow": "Dragonflies will chase almost any small thing that flies by. They even go after tiny beads!",
     "review": {
-      "status": "reviewed",
+      "status": "corrected",
       "date": "2026-12-29",
-      "source": "https://www.ucdavis.edu/blog/how-dragonflies-catch-prey-midair"
+      "source": "https://www.ucdavis.edu/blog/how-dragonflies-catch-prey-midair",
+      "note": "Replaced a prey-size claim the source does not make."
     }
   },
   {
@@ -19861,12 +19863,13 @@
     "emoji": "🌳",
     "hook": "Nature's air conditioner!",
     "question": "How do trees keep a city cool?",
-    "answer": "Trees make shade, which keeps the Sun from heating up streets and buildings. Their leaves also let out water, and as the water dries up, it cools the air. Shady spots can be 20 to 45°F (11 to 25°C) cooler than sunny ones!",
+    "answer": "Trees make shade, which keeps the Sun from heating up streets and buildings. Their leaves also let out water, and as the water dries up, it cools the air. Shaded streets and walls can be 20 to 45°F (11 to 25°C) cooler than ones baking in the Sun!",
     "didYouKnow": "A big tree can let out about 100 gallons (380 liters) of water in a day.",
     "review": {
-      "status": "reviewed",
+      "status": "corrected",
       "date": "2026-12-29",
-      "source": "https://coolcalifornia.arb.ca.gov/node/1674"
+      "source": "https://coolcalifornia.arb.ca.gov/node/1674",
+      "note": "The figure is for surfaces, not air (EPA)."
     }
   },
   {
@@ -22077,9 +22080,10 @@
     "answer": "The secretary bird of Africa does! It kicks with its long legs, and each kick hits with about 5 times the bird's own weight. The kick lands faster than you can blink.",
     "didYouKnow": "Speed matters, because some of the snakes it hunts are venomous.",
     "review": {
-      "status": "reviewed",
+      "status": "corrected",
       "date": "2026-12-29",
-      "source": "https://rvc.ac.uk/research/research-centres-and-facilities/structure-and-motion/news/secretary-birds-can-kick-a-snake-to-death-in-the-blink-of-an-eye"
+      "source": "https://phys.org/news/2016-01-snake-hunting-secretary-birds-body-weight.html",
+      "note": "Text unchanged; new source, because the old page did not give the numbers."
     }
   },
   {
