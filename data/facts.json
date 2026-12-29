@@ -21,10 +21,12 @@
     "hook": "A totally natural tummy pressure valve!",
     "question": "Why do we fart?",
     "answer": "Swallowed air and helpful bacteria in your large intestine breaking down undigested food create gas (like nitrogen, hydrogen, and methane) that has to exit the body.",
-    "didYouKnow": "The average healthy person releases gas about 10 to 20 times a day—even while fast asleep!",
+    "didYouKnow": "The average healthy person releases gas about 8 to 20 times a day—even while fast asleep!",
     "review": {
-      "status": "reviewed",
-      "date": "2026-12-28"
+      "status": "corrected",
+      "date": "2026-12-29",
+      "note": "Range matched to the source.",
+      "source": "https://en.wikipedia.org/wiki/Flatulence"
     }
   },
   {
@@ -85,8 +87,9 @@
     "didYouKnow": "The iron in your blood and the calcium in your bones were forged by ancient stars and their explosions before Earth formed!",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "Much of this material is made in stellar explosions, not only inside stars."
+      "date": "2026-12-29",
+      "note": "Much of this material is made in stellar explosions, not only inside stars.",
+      "source": "https://en.wikipedia.org/wiki/Age_of_Earth"
     }
   },
   {
@@ -143,8 +146,9 @@
     "didYouKnow": "Because ice floats, it forms an insulating lid on lakes, helping keep liquid water—and living fish—underneath all winter!",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "The claim that oceans would freeze solid was an overstated hypothetical."
+      "date": "2026-12-29",
+      "note": "The claim that oceans would freeze solid was an overstated hypothetical.",
+      "source": "https://en.wikipedia.org/wiki/Ice"
     }
   },
   {
@@ -194,8 +198,9 @@
     "didYouKnow": "Much of the axolotl's giant genome consists of repeated DNA sequences and expanded introns that scientists study to unlock the genetic switches behind tissue regeneration!",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "The 2018 sequence was a draft, and larger animal genomes have been decoded since."
+      "date": "2026-12-29",
+      "note": "The 2018 sequence was a draft, and larger animal genomes have been decoded since.",
+      "source": "https://en.wikipedia.org/wiki/Axolotl"
     }
   },
   {
@@ -531,8 +536,9 @@
     "didYouKnow": "Many axolotls can have babies of their own by about a year to a year and a half old!",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "The exact maximum and the growth deadline were unsupported."
+      "date": "2026-12-29",
+      "note": "The exact maximum and the growth deadline were unsupported.",
+      "source": "https://en.wikipedia.org/wiki/Axolotl"
     }
   },
   {
@@ -548,8 +554,9 @@
     "didYouKnow": "Some well-cared-for axolotls have reportedly lived past 20 years old!",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "Softened: these are reports, not well-documented records."
+      "date": "2026-12-29",
+      "note": "Softened: these are reports, not well-documented records.",
+      "source": "https://en.wikipedia.org/wiki/Axolotl"
     }
   },
   {
@@ -748,8 +755,9 @@
     "didYouKnow": "Mexico's 50-peso bill featuring the axolotl won the International Bank Note Society's 'Bank Note of the Year' award!",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "The original said the animal itself was funding the cleanup."
+      "date": "2026-12-29",
+      "note": "The original said the animal itself was funding the cleanup.",
+      "source": "https://en.wikipedia.org/wiki/Axolotl"
     }
   },
   {
@@ -1211,7 +1219,8 @@
     "didYouKnow": "Signals in myelinated human nerves can race at speeds over 250 miles per hour.",
     "review": {
       "status": "reviewed",
-      "date": "2026-12-28"
+      "date": "2026-12-29",
+      "source": "https://en.wikipedia.org/wiki/Human_brain"
     }
   },
   {
@@ -1252,11 +1261,12 @@
     "hook": "Inside your living lab!",
     "question": "How do lungs pull oxygen from the air?",
     "answer": "When your diaphragm muscle pulls downward, air rushes into hundreds of millions of tiny air sacs called alveoli, where oxygen passes into tiny blood vessels.",
-    "didYouKnow": "Spread out flat, the inside surface of your lungs would cover an area roughly the size of a badminton court.",
+    "didYouKnow": "Spread out flat, the inside surface of your lungs would cover about 540 to 810 square feet (50 to 75 square meters).",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "Half a tennis court overstates the usual ~70 square meter estimate."
+      "date": "2026-12-29",
+      "note": "Size comparison was larger than the source supports.",
+      "source": "https://en.wikipedia.org/wiki/Lung"
     }
   },
   {
@@ -1285,8 +1295,9 @@
     "didYouKnow": "Just one microliter of blood—far less than a drop—usually contains about 4,000 to 11,000 white blood cells in a healthy adult.",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "The original gave a per-microliter-sized count for a whole drop, which is off by many times."
+      "date": "2026-12-29",
+      "note": "The original gave a per-microliter-sized count for a whole drop, which is off by many times.",
+      "source": "https://en.wikipedia.org/wiki/White_blood_cell"
     }
   },
   {
@@ -1340,11 +1351,11 @@
     "hook": "Science hiding in plain sight!",
     "question": "How does static electricity make hair stand up?",
     "answer": "Rubbing a balloon on your hair moves negatively charged electrons onto the balloon. Your hairs are all left with the same positive charge, so they push away from each other and stand up.",
-    "didYouKnow": "A single spark of static electricity from a doorknob can reach over 3,000 volts at tiny current.",
+    "didYouKnow": "A single spark of static electricity from a doorknob can reach thousands of volts at tiny current.",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "Clarified which object ends up with which charge."
+      "date": "2026-12-29",
+      "note": "Removed an unsourced exact number."
     }
   },
   {
@@ -1400,7 +1411,8 @@
     "didYouKnow": "Sound travels more than four times faster through water and fifteen times faster through steel than through air.",
     "review": {
       "status": "reviewed",
-      "date": "2026-12-28"
+      "date": "2026-12-29",
+      "source": "https://en.wikipedia.org/wiki/Speed_of_sound"
     }
   },
   {
@@ -1508,11 +1520,13 @@
     "emoji": "🌻",
     "hook": "Green power in action!",
     "question": "Why do young sunflowers face the Sun?",
-    "answer": "Differential stem growth driven by auxin hormones turns young flower heads from east to west each day to maximize warmth and attract pollinators.",
-    "didYouKnow": "Mature sunflowers face east permanently because morning warmth attracts five times more bees.",
+    "answer": "One side of the stem grows faster by day and the other side grows faster at night, so a young sunflower swings from east to west and back again. Following the Sun helps it grow better.",
+    "didYouKnow": "Grown-up sunflowers stop turning and face east. The warm morning Sun on their faces attracts more bees!",
     "review": {
-      "status": "reviewed",
-      "date": "2026-12-28"
+      "status": "corrected",
+      "date": "2026-12-29",
+      "note": "Young sunflowers track the Sun to grow better, not to attract pollinators (UC Davis).",
+      "source": "https://www.ucdavis.edu/news/sunflowers-move-clock"
     }
   },
   {
@@ -1526,8 +1540,9 @@
     "didYouKnow": "Coast redwoods, the tallest trees on Earth, lift water more than 350 feet high without any mechanical pump.",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "Removed an unsupported volume figure."
+      "date": "2026-12-29",
+      "note": "Removed an unsupported volume figure.",
+      "source": "https://en.wikipedia.org/wiki/Sequoia_sempervirens"
     }
   },
   {
@@ -1541,7 +1556,8 @@
     "didYouKnow": "Flytraps grow in boggy soils lacking nitrogen, so digesting insects acts like natural fertilizer.",
     "review": {
       "status": "reviewed",
-      "date": "2026-12-28"
+      "date": "2026-12-29",
+      "source": "https://en.wikipedia.org/wiki/Venus_flytrap"
     }
   },
   {
@@ -1656,7 +1672,8 @@
     "didYouKnow": "Special heat-exchanger blood vessels in penguin feet keep their toes just above freezing without losing core heat.",
     "review": {
       "status": "reviewed",
-      "date": "2026-12-28"
+      "date": "2026-12-29",
+      "source": "https://en.wikipedia.org/wiki/Emperor_penguin"
     }
   },
   {
@@ -1667,10 +1684,11 @@
     "hook": "Creature superpowers!",
     "question": "How do honeybees tell each other where flowers are?",
     "answer": "Scout bees perform a figure-eight 'waggle dance' on the honeycomb whose angle relative to gravity points directly toward nectar relative to the Sun.",
-    "didYouKnow": "Honeybees must visit around two million flowers to produce a single pound of honey.",
+    "didYouKnow": "Honeybees must visit a huge number of flowers to make a single pound of honey.",
     "review": {
-      "status": "reviewed",
-      "date": "2026-12-28"
+      "status": "corrected",
+      "date": "2026-12-29",
+      "note": "Removed a number that could not be confirmed."
     }
   },
   {
@@ -1684,8 +1702,9 @@
     "didYouKnow": "Owls cannot move their eyeballs, so flexible necks let them rotate their heads up to 270 degrees.",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "Not all owls are silent, and prey sometimes hears them."
+      "date": "2026-12-29",
+      "note": "Not all owls are silent, and prey sometimes hears them.",
+      "source": "https://en.wikipedia.org/wiki/Owl"
     }
   },
   {
@@ -1696,10 +1715,12 @@
     "hook": "Creature superpowers!",
     "question": "What do camels really store inside their humps?",
     "answer": "Camel humps store concentrated fatty tissue—not liquid water—which provides energy without trapping heat across the rest of the body.",
-    "didYouKnow": "A thirsty camel can drink up to 30 gallons of water in just 13 minutes.",
+    "didYouKnow": "A thirsty camel can drink up to 30 gallons (114 liters) of water at one time.",
     "review": {
-      "status": "reviewed",
-      "date": "2026-12-28"
+      "status": "corrected",
+      "date": "2026-12-29",
+      "note": "The 13-minute time was not in the source.",
+      "source": "https://en.wikipedia.org/wiki/Camel"
     }
   },
   {
@@ -1713,8 +1734,9 @@
     "didYouKnow": "Some monarch butterflies migrate up to 3,000 miles, using the Sun as a compass!",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "Not all tissue dissolves, and only some monarchs migrate that far."
+      "date": "2026-12-29",
+      "note": "Not all tissue dissolves, and only some monarchs migrate that far.",
+      "source": "https://en.wikipedia.org/wiki/Monarch_butterfly_migration"
     }
   },
   {
@@ -1743,8 +1765,9 @@
     "didYouKnow": "Giraffes and humans both have the exact same number of neck vertebrae: seven!",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "Corrected 'elastic valves' and made the heart weight a maximum."
+      "date": "2026-12-29",
+      "note": "Corrected 'elastic valves' and made the heart weight a maximum.",
+      "source": "https://en.wikipedia.org/wiki/Giraffe"
     }
   },
   {
@@ -1774,7 +1797,8 @@
     "didYouKnow": "The same side of the Moon always faces Earth because its rotation period matches its orbital period.",
     "review": {
       "status": "reviewed",
-      "date": "2026-12-28"
+      "date": "2026-12-29",
+      "source": "https://en.wikipedia.org/wiki/Lunar_phase"
     }
   },
   {
@@ -1785,11 +1809,12 @@
     "hook": "Cosmic discovery!",
     "question": "Why do volcanoes erupt with molten lava?",
     "answer": "Deep underground, hot rock melts into buoyant magma, often because pressure drops as it rises or water lowers its melting point. Expanding gases then help force it up and out as lava.",
-    "didYouKnow": "Scientists estimate that about 80% of Earth's volcanic eruptions happen underwater.",
+    "didYouKnow": "About three-quarters of the melted rock that comes out of Earth erupts deep under the ocean.",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "Heat alone isn't the usual trigger, and the 80% is an estimate."
+      "date": "2026-12-29",
+      "note": "The source gives a share of melted rock, not of eruptions.",
+      "source": "https://en.wikipedia.org/wiki/Submarine_volcano"
     }
   },
   {
@@ -1832,7 +1857,8 @@
     "didYouKnow": "Lightning heats surrounding air to 50,000°F in a split second, creating the shockwave we hear as thunder.",
     "review": {
       "status": "reviewed",
-      "date": "2026-12-28"
+      "date": "2026-12-29",
+      "source": "https://en.wikipedia.org/wiki/Lightning"
     }
   },
   {
@@ -1889,7 +1915,8 @@
     "didYouKnow": "Our solar system takes about 230 million years to complete a single orbit around the Milky Way's center.",
     "review": {
       "status": "reviewed",
-      "date": "2026-12-28"
+      "date": "2026-12-29",
+      "source": "https://en.wikipedia.org/wiki/Milky_Way"
     }
   },
   {
@@ -1948,8 +1975,9 @@
     "didYouKnow": "Modern smartphone chips pack more than 15 billion transistors onto a fingernail-sized piece of silicon.",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "'Millions of times per second' was about a thousand times too slow."
+      "date": "2026-12-29",
+      "note": "'Millions of times per second' was about a thousand times too slow.",
+      "source": "https://en.wikipedia.org/wiki/Apple_A16"
     }
   },
   {
@@ -1963,8 +1991,9 @@
     "didYouKnow": "The sunlight that hits Earth's surface in about an hour and a half could cover the whole world's energy use for a year!",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "Energy use has grown; 'an hour and a half' is the US Department of Energy's figure."
+      "date": "2026-12-29",
+      "note": "Energy use has grown; 'an hour and a half' is the US Department of Energy's figure.",
+      "source": "https://en.wikipedia.org/wiki/Solar_energy"
     }
   },
   {
@@ -1978,8 +2007,9 @@
     "didYouKnow": "Superconducting maglev trains have reached test speeds over 370 miles per hour.",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "Superconducting maglevs float about four inches up, not a fraction of an inch."
+      "date": "2026-12-29",
+      "note": "Superconducting maglevs float about four inches up, not a fraction of an inch.",
+      "source": "https://en.wikipedia.org/wiki/Maglev"
     }
   },
   {
@@ -2023,8 +2053,9 @@
     "didYouKnow": "More than 95% of international internet data travels through cables lying on the ocean floor.",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "An ocean crossing takes tens of milliseconds."
+      "date": "2026-12-29",
+      "note": "An ocean crossing takes tens of milliseconds.",
+      "source": "https://en.wikipedia.org/wiki/Optical_fiber"
     }
   },
   {
@@ -7869,12 +7900,13 @@
     "emoji": "🌴",
     "hook": "A tree with one best friend!",
     "question": "Who pollinates the Joshua tree?",
-    "answer": "Tiny yucca moths do, and no other animal does the job! To pollinate means to move pollen between flowers so seeds can grow. The moths also lay their eggs in the flowers.",
+    "answer": "Tiny yucca moths do! To pollinate means to move pollen between flowers so seeds can grow. The moths also lay their eggs in the flowers.",
     "didYouKnow": "When the eggs hatch, the caterpillars eat some of the tree's seeds. The moth and the tree need each other!",
     "review": {
-      "status": "reviewed",
+      "status": "corrected",
       "date": "2026-12-29",
-      "source": "https://www.nps.gov/museum/exhibits/jotr/Discovering-the-Desert/Diverse-Landscapes/Yucca-moth_NPS-detail.html"
+      "source": "https://en.wikipedia.org/wiki/Yucca_brevifolia",
+      "note": "Removed a claim that could not be confirmed."
     }
   },
   {
@@ -8862,7 +8894,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://www.niams.nih.gov/index.php/health-topics/what-bone"
+      "source": "https://en.wikipedia.org/wiki/Bone_remodeling"
     }
   },
   {
@@ -10091,7 +10123,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://www.uhhospitals.org/health-information/health-and-wellness-library/article/pediatric-diseases-and-conditions-v0/newborn-reflexes"
+      "source": "https://en.wikipedia.org/wiki/Palmar_grasp_reflex"
     }
   },
   {
@@ -16279,7 +16311,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://webarchive.library.unt.edu/eot2008/20080916100840/http:/nctn.hq.nasa.gov/mythbusters.htm"
+      "source": "https://en.wikipedia.org/wiki/Dustbuster"
     }
   },
   {
@@ -16498,11 +16530,12 @@
     "hook": "Ready, aim, seed!",
     "question": "How does dwarf mistletoe spread to new trees?",
     "answer": "Water pressure builds up inside its ripe berries until they burst. Pop! The sticky seeds shoot out and can land on a nearby tree.",
-    "didYouKnow": "Most of the seeds land within about 33 feet (10 meters) of the plant they came from.",
+    "didYouKnow": "The seeds can shoot out at almost 50 miles (80 kilometers) per hour!",
     "review": {
-      "status": "reviewed",
+      "status": "corrected",
       "date": "2026-12-29",
-      "source": "https://apps.fs.usda.gov/decaid/views/dwarf_mistletoe.html"
+      "source": "https://en.wikipedia.org/wiki/Arceuthobium",
+      "note": "Swapped a distance that could not be confirmed for a speed the source gives."
     }
   },
   {
@@ -17082,12 +17115,13 @@
     "emoji": "🐌",
     "hook": "Your lunch takes the slow road!",
     "question": "Which part of digestion takes the longest?",
-    "answer": "The large intestine is the slow part. Food may leave your stomach in about 4 to 5 hours, but the leftovers can spend 30 to 40 hours in your large intestine.",
+    "answer": "The large intestine is the slow part! Food gets through your stomach and small intestine in about 6 hours. The leftovers can spend 36 to 48 hours in your large intestine.",
     "didYouKnow": "The time is different for each person and each meal.",
     "review": {
-      "status": "reviewed",
+      "status": "corrected",
       "date": "2026-12-29",
-      "source": "https://vivo.colostate.edu/hbooks/pathphys/digestion/basics/transit.html"
+      "source": "https://www.mayoclinic.org/digestive-system/expert-answers/faq-20058340",
+      "note": "Times updated to match Mayo Clinic; the old link stopped working."
     }
   },
   {
@@ -19791,12 +19825,13 @@
     "emoji": "🍊",
     "hook": "A happy mix-up in Barbados!",
     "question": "Where did grapefruit come from?",
-    "answer": "Grapefruit began by accident on the island of Barbados in the 1700s. A sweet orange tree and a big citrus fruit called a pomelo crossed with each other. Both parents had been brought over from Asia!",
-    "didYouKnow": "Early writers called the new fruit \"forbidden fruit.\"",
+    "answer": "Grapefruit began by accident on the island of Barbados hundreds of years ago. A sweet orange tree and a big citrus fruit called a pomelo crossed with each other. Both parents had been brought over from Asia!",
+    "didYouKnow": "In 1750, a writer described a \"forbidden fruit\" growing on Barbados. Scientists think it was a relative of today's grapefruit.",
     "review": {
-      "status": "reviewed",
+      "status": "corrected",
       "date": "2026-12-29",
-      "source": "https://journals.ashs.org/view/journals/horttech/31/3/article-p243.xml"
+      "source": "https://journals.ashs.org/view/journals/horttech/31/3/article-p243.xml",
+      "note": "Sources disagree on the century, and the forbidden fruit was not the same as today's grapefruit."
     }
   },
   {
@@ -20901,7 +20936,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://history.navy.mil/content/history/museums/nmusn/education/educational-resources/to-the-ends-of-the-earth/undersea-exploration.html"
+      "source": "https://en.wikipedia.org/wiki/Trieste_(bathyscaphe)"
     }
   },
   {
@@ -21200,8 +21235,7 @@
     "didYouKnow": "Farmers flood the fields partly because many weeds can't live in the water.",
     "review": {
       "status": "reviewed",
-      "date": "2026-12-29",
-      "source": "https://www.nagoya-u.ac.jp/researchinfo/result-en/2022/02/20220204-01.html"
+      "date": "2026-12-29"
     }
   },
   {
@@ -21546,7 +21580,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://earthobservatory.nasa.gov/images/37741"
+      "source": "https://en.wikipedia.org/wiki/Great_Blue_Hole"
     }
   },
   {
@@ -21951,7 +21985,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://adelaide.edu.au/news/news46181.html"
+      "source": "https://cordis.europa.eu/article/id/33563-how-water-spiders-breathe-below-the-surface"
     }
   },
   {
@@ -22382,11 +22416,12 @@
     "hook": "Slower than your bike!",
     "question": "How fast was America's first roller coaster?",
     "answer": "It went only about 6 miles (10 kilometers) per hour! It opened in 1884 at Coney Island in New York. The cars rolled down one track and then back on another.",
-    "didYouKnow": "There was no machine to pull the cars up. People had to tow them to the top of the hills by hand!",
+    "didYouKnow": "There was no machine to pull the cars up. Riders climbed a tower to get on, and then the car was pushed off!",
     "review": {
-      "status": "reviewed",
+      "status": "corrected",
       "date": "2026-12-29",
-      "source": "https://www.aps.org/apsnews/2004/01/first-us-patent-roller-coaster"
+      "source": "https://en.wikipedia.org/wiki/Switchback_Railway",
+      "note": "The claim about towing cars by hand could not be confirmed."
     }
   },
   {
@@ -25329,7 +25364,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:297146-1/general-information"
+      "source": "https://en.wikipedia.org/wiki/Encephalartos_woodii"
     }
   },
   {
@@ -25384,12 +25419,13 @@
     "emoji": "🐋",
     "hook": "A desert bush for whales",
     "question": "How did a desert plant help whales?",
-    "answer": "People once hunted sperm whales for their oil, which kept machines running smoothly. Then scientists found that oil from the seeds of the jojoba (ho-HO-ba) bush works just as well. That gave companies a way to stop using whale oil.",
+    "answer": "People once hunted sperm whales for their oil, which kept machines running smoothly. Then scientists found that oil from the seeds of the jojoba (ho-HO-ba) bush works nearly as well. That gave companies a way to stop using whale oil.",
     "didYouKnow": "Jojoba grows in the deserts of the American Southwest and Mexico. Its oil is used in many lotions and shampoos.",
     "review": {
-      "status": "reviewed",
+      "status": "corrected",
       "date": "2026-12-29",
-      "source": "https://www.sciencenews.org/article/50-years-ago-jojoba-desert-shrub-help-save-endangered-whales"
+      "source": "https://www.sciencenews.org/article/50-years-ago-jojoba-desert-shrub-help-save-endangered-whales",
+      "note": "Source says nearly as good."
     }
   },
   {
@@ -25594,12 +25630,13 @@
     "emoji": "😵",
     "hook": "The best actor in the woods",
     "question": "Does an opossum choose to play dead?",
-    "answer": "No, its body does it all by itself! When an opossum gets very scared, it falls over, goes stiff, and drools. It may stay that way for minutes or even hours.",
+    "answer": "No, its body does it all by itself! When an opossum gets very scared, it falls over, goes limp, and drools. It may stay that way for minutes or even hours.",
     "didYouKnow": "It gives off a bad smell too. That helps convince a hungry animal to leave it alone.",
     "review": {
-      "status": "reviewed",
+      "status": "corrected",
       "date": "2026-12-29",
-      "source": "https://magazine.outdoornebraska.gov/?p=10076"
+      "source": "https://magazine.outdoornebraska.gov/?p=10076",
+      "note": "Source says the body goes limp."
     }
   },
   {
@@ -25794,7 +25831,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://www.psychologytoday.com/us/articles/200011/the-science-of-laughter"
+      "source": "https://www.apa.org/monitor/jun06/laughing"
     }
   },
   {
@@ -25940,7 +25977,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://news.ku.dk/all_news/2025/01/historic-drilling-campaign-reaches-more-than-1.2-million-year-old-ice/"
+      "source": "https://www.eurekalert.org/news-releases/1090405"
     }
   },
   {
@@ -26937,7 +26974,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://www.ox.ac.uk/node/8769954"
+      "source": "https://en.wikipedia.org/wiki/Beehive_fence"
     }
   },
   {
@@ -28437,7 +28474,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://texasinsects.tamu.edu/?p=164"
+      "source": "https://en.wikipedia.org/wiki/Antlion"
     }
   },
   {
@@ -28870,7 +28907,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://library.cfa.harvard.edu/annie-jump-cannon/astronomy-and-spectroscopy"
+      "source": "https://en.wikipedia.org/wiki/Annie_Jump_Cannon"
     }
   },
   {
@@ -29125,7 +29162,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://www.chem.ucl.ac.uk/resources/history/people/goodeve_cf/pykrete.html"
+      "source": "https://en.wikipedia.org/wiki/Pykrete"
     }
   },
   {
