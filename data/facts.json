@@ -5243,7 +5243,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://science.nasa.gov/resource/voyagers-radioisotope-thermoelectric-generator"
+      "source": "https://science.nasa.gov/mission/voyager/spacecraft"
     }
   },
   {
@@ -5646,7 +5646,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://periodic.lanl.gov/80.shtml"
+      "source": "https://periodic-table.rsc.org/element/80/mercury"
     }
   },
   {
@@ -5866,7 +5866,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://www.popsci.com/article/science/stephanie-kwolek-kevlar-inventor-dead-90"
+      "source": "https://www.sciencehistory.org/classroom/chemach/plastics/kwolek.html"
     }
   },
   {
@@ -5896,7 +5896,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://www.airandspace.si.edu/es/collection-objects/wheel-lunar-rover/nasm_A19750830000"
+      "source": "https://airandspace.si.edu/collection-objects/wheel-lunar-rover/nasm_A19750830000"
     }
   },
   {
@@ -6211,7 +6211,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://nssl.noaa.gov/education/svrwx101/tornadoes"
+      "source": "https://www.noaa.gov/stories/tornadoes-101"
     }
   },
   {
@@ -7050,7 +7050,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://usgs.gov/faqs/why-glacier-ice-blue"
+      "source": "https://www.usgs.gov/faqs/why-glacier-ice-blue"
     }
   },
   {
@@ -7679,7 +7679,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://perthzoo.wa.gov.au/animal/western-grey-kangaroo"
+      "source": "https://www.zoonewengland.org/zoo-news/2026/march/a-leap-forward-in-animal-care-at-franklin-park-zoo-lets-keepers-track-growth-of-kangaroo-joey-inside-mother-s-pouch/"
     }
   },
   {
@@ -7769,7 +7769,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://usgs.gov/faqs/how-do-salmon-know-where-their-home-when-they-return-ocean"
+      "source": "https://www.usgs.gov/faqs/how-do-salmon-know-where-their-home-when-they-return-ocean"
     }
   },
   {
@@ -8556,7 +8556,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://crayola.com/-/media/Crayola/About-Us/History/CrayolaTimeline_2016"
+      "source": "https://www.crayola.com/faq/your-history/what-were-the-original-eight-8-colors-in-the-1903-box-of-crayola-crayons/"
     }
   },
   {
@@ -11872,7 +11872,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://exoplanets.nasa.gov/milky-way-overlay"
+      "source": "https://www.nationalgeographic.com/science/article/milky-way-andromeda-galaxy-collision-odds"
     }
   },
   {
@@ -13164,7 +13164,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://www.iau.org/Iau/Science/What-we-do/The-Constellations"
+      "source": "https://iauarchive.eso.org/public/themes/constellations/"
     }
   },
   {
@@ -13639,7 +13639,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://oceanexplorer.noaa.gov/explorations/sound01/background/acoustics/acoustics.html"
+      "source": "https://dosits.org/?p=235"
     }
   },
   {
@@ -16542,12 +16542,13 @@
     "emoji": "🍍",
     "hook": "A very slow snack!",
     "question": "How long does it take to grow a pineapple?",
-    "answer": "If you plant the leafy top of a pineapple, it may take 20 to 24 months just to flower. The fruit is ready within about six months after that.",
+    "answer": "You need patience! It can take 18 to 36 months to go from planting to picking. Once the plant starts to flower, the fruit needs about 5 to 7 more months.",
     "didYouKnow": "Yes, the leafy top can grow into a whole new plant!",
     "review": {
-      "status": "reviewed",
+      "status": "corrected",
       "date": "2026-12-29",
-      "source": "https://ask.ifas.ufl.edu/publication/mg055"
+      "source": "https://ask.ifas.ufl.edu/publication/mg055",
+      "note": "Times changed to match the source."
     }
   },
   {
@@ -18239,7 +18240,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://thebiologist.rsb.org.uk/biologist-features/to-dye-for"
+      "source": "https://rsb.org.uk/biologist-features/to-dye-for"
     }
   },
   {
@@ -19257,7 +19258,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://www.airandspace.si.edu/stories/editorial/sending-humans-aloft"
+      "source": "https://airandspace.si.edu/stories/editorial/sending-humans-aloft"
     }
   },
   {
@@ -19623,12 +19624,13 @@
     "emoji": "🍈",
     "hook": "A fruit as heavy as a kid!",
     "question": "What is the biggest fruit that grows on a tree?",
-    "answer": "It's the jackfruit! In 2016, one from India set a record at about 94 pounds (42.72 kilograms). That's heavier than many fourth graders!",
+    "answer": "It's the jackfruit! One picked in Florida set a record in 2024 at about 120 pounds (54.43 kilograms). That's about as heavy as 14 gallons of milk!",
     "didYouKnow": "Jackfruits grow right on the trunk and big branches, which can hold up all that weight.",
     "review": {
-      "status": "reviewed",
+      "status": "corrected",
       "date": "2026-12-29",
-      "source": "https://www.guinnessworldrecords.com/world-records/78709-heaviest-jackfruit"
+      "source": "https://www.guinnessworldrecords.com/world-records/78709-heaviest-jackfruit",
+      "note": "The 2016 record (42.72 kg) was beaten on August 22, 2024 (Guinness)."
     }
   },
   {
@@ -20099,7 +20101,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://usgs.gov/observatories/yvo/news/yellowstones-spectacular-spring-story-grand-prismatic-and-little-dipper"
+      "source": "https://www.usgs.gov/observatories/yvo/news/yellowstones-spectacular-spring-story-grand-prismatic-and-little-dipper"
     }
   },
   {
@@ -20877,12 +20879,13 @@
     "emoji": "🥢",
     "hook": "Caught by giant chopsticks!",
     "question": "Can a tower catch a falling rocket?",
-    "answer": "Yes! In 2024, SpaceX's launch tower caught a rocket booster out of the air with two big metal arms. The booster was about 232 feet (71 meters) tall!",
+    "answer": "Yes! In 2024, SpaceX's launch tower caught a rocket booster out of the air with two big metal arms. The booster was the bottom part of a rocket 397 feet (121 meters) tall!",
     "didYouKnow": "Rockets that come back can be used again instead of thrown away.",
     "review": {
-      "status": "reviewed",
+      "status": "corrected",
       "date": "2026-12-29",
-      "source": "https://www.npr.org/2024/10/13/nx-s1-5151788/spacex-starship-booster-caught-first-launch"
+      "source": "https://www.npr.org/2024/10/13/nx-s1-5151788/spacex-starship-booster-caught-first-launch",
+      "note": "Swapped a height the source does not give for one it does."
     }
   },
   {
@@ -22113,7 +22116,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://medienportal.univie.ac.at/en/media/recent-press-releases/detailansicht-en/artikel/cats-purr-differently-than-previously-thought"
+      "source": "https://www.smithsonianmag.com/smart-news/how-do-cats-purr-scientists-may-now-have-an-answer-180983044/"
     }
   },
   {
@@ -22232,7 +22235,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://www.airandspace.si.edu/collection-objects/lockheed-vega-5b-amelia-earhart/nasm_A19670093000"
+      "source": "https://airandspace.si.edu/collection-objects/lockheed-vega-5b-amelia-earhart/nasm_A19670093000"
     }
   },
   {
@@ -22516,7 +22519,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://www.ucl.ac.uk/news/2018/jul/bread-predates-agriculture-4000-years"
+      "source": "https://humanities.ku.dk/news/2018/archaeologists-discover-bread-that-predates-agriculture-by-4000-years"
     }
   },
   {
@@ -23841,7 +23844,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://ecals.cals.wisc.edu/?p=27774"
+      "source": "https://extension.illinois.edu/blogs/ilriverhort/2014-11-23-just-what-quinoa"
     }
   },
   {
