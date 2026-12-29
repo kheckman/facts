@@ -1,4 +1,4 @@
-# Heckman Facts
+# Facts of our world
 
 Fact-checked science Q&As at https://facts.heckman.party, with a static JSON API ([docs](https://facts.heckman.party/api/)).
 

@@ -1,4 +1,4 @@
-# Heckman Facts: working instructions
+# Facts of our world: working instructions
 
 Fact-checked science Q&As for curious kids. Live at https://facts.heckman.party (GitHub Pages, `main` branch), with a static JSON API that other projects use.
 
