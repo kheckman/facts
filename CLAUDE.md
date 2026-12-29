@@ -21,7 +21,7 @@ Fact-checked science Q&As for curious kids. Live at https://facts.heckman.party 
 8. `node scripts/approve.mjs`. It holds facts that have a digit but no source. Add a real source or remove the number. Don't spell the number out to get past it.
 9. `node scripts/build.mjs`. It must finish without errors.
 10. Commit, then `git push origin main`.
-11. `node scripts/check-live.mjs`. Don't say it's live until this prints LIVE. It can take several minutes, so allow a 13-minute timeout or run it in the background.
+11. `node scripts/check-live.mjs`. Don't say it's live until this prints LIVE. It can take several minutes, so allow a 13-minute timeout or run it in the background. In a Claude cloud session, run it as `NODE_USE_ENV_PROXY=1 node scripts/check-live.mjs`, or it cannot reach the site and times out.
 12. Report: how many were added per category and the new total, how many have sources, anything uncertain, anything left out, and anything that may go out of date.
 
 ## Publishing batches Kyle drafted elsewhere
