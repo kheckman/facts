@@ -15980,5 +15980,2909 @@
       "status": "reviewed",
       "date": "2026-12-29"
     }
+  },
+  {
+    "id": 1081,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🍫",
+    "hook": "A snack that melted into history!",
+    "question": "How did a melted candy bar help invent the microwave oven?",
+    "answer": "In 1945, engineer Percy Spencer stood near a radar part called a magnetron. He noticed that the candy bar in his pocket had melted! He realized the invisible microwaves could heat food, and that led to the microwave oven.",
+    "didYouKnow": "Spencer worked for a company called Raytheon, which made parts for radar.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://lemelson.mit.edu/resources/percy-spencer"
+    }
+  },
+  {
+    "id": 1082,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "📦",
+    "hook": "An oven taller than your parents!",
+    "question": "How big was the first microwave oven for sale?",
+    "answer": "The Radarange from 1947 was about 6 feet tall (1.8 meters). It weighed about 750 pounds (340 kilograms), so it was far too big for a normal kitchen!",
+    "didYouKnow": "Smaller microwaves that sit on a counter reached homes in the 1960s.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://lemelson.mit.edu/resources/percy-spencer"
+    }
+  },
+  {
+    "id": 1083,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🚗",
+    "hook": "Cars that rolled to the workers!",
+    "question": "How did Henry Ford build cars so quickly?",
+    "answer": "He used a moving assembly line. The car rolled along while each worker did one small job, over and over. By early 1914, a Model T could be put together in about 93 minutes.",
+    "didYouKnow": "Before the moving line, building one car took about 12 and a half hours!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.thehenryford.org/collections/explore/articles/ford-methods-and-the-ford-shops"
+    }
+  },
+  {
+    "id": 1084,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🖥️",
+    "hook": "A computer you could walk around!",
+    "question": "How big was the ENIAC computer?",
+    "answer": "ENIAC was one of the first electronic computers. It was finished in the 1940s and filled a room 30 feet by 50 feet (9 by 15 meters). It weighed about 30 tons!",
+    "didYouKnow": "ENIAC had no tiny chips. It used thousands of glass vacuum tubes that looked a bit like light bulbs.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.engineering.upenn.edu/about/history-heritage/eniac/"
+    }
+  },
+  {
+    "id": 1085,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "👩‍💻",
+    "hook": "Six women, one giant machine!",
+    "question": "Who ran the giant ENIAC computer?",
+    "answer": "A team of six women ran it. They had to work out how to set up the machine for each new math problem.",
+    "didYouKnow": "In 1997, the six programmers were honored in the Women in Technology Hall of Fame.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.engineering.upenn.edu/about/history-heritage/eniac/"
+    }
+  },
+  {
+    "id": 1086,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🧵",
+    "hook": "Moon code made with needles!",
+    "question": "Why was the Apollo Moon computer's memory woven by hand?",
+    "answer": "Its programs were stored in wires threaded through tiny magnetic rings. A wire going through a ring meant 1, and a wire going around it meant 0. Skilled workers, mostly women, threaded the wires by hand.",
+    "didYouKnow": "This kind of memory was called \"core rope\" because the finished bundles looked like rope.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://airandspace.si.edu/stories/editorial/rope-mother-margaret-hamilton"
+    }
+  },
+  {
+    "id": 1087,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🌙",
+    "hook": "Code that flew to the Moon!",
+    "question": "Who was Margaret Hamilton?",
+    "answer": "She was a computer scientist who led the team that wrote the flight software for the Apollo spacecraft. Software is the set of instructions that tells a computer what to do.",
+    "didYouKnow": "People nicknamed her the \"Rope Mother\" because the finished programs were woven into rope-like memory.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://spectrum.ieee.org/software-as-hardware-apollos-rope-memory"
+    }
+  },
+  {
+    "id": 1088,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "⌨️",
+    "hook": "A mixed-up alphabet mystery!",
+    "question": "Why aren't keyboard letters in ABC order?",
+    "answer": "The QWERTY layout comes from typewriters made in the 1870s. One story says it kept the metal letter arms from jamming. Some researchers think it was arranged to help telegraph workers instead, so nobody is completely sure!",
+    "didYouKnow": "QWERTY is named after the first six letters on the top row.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.smithsonianmag.com/history/the-qwerty-keyboard-will-never-die-where-did-the-150-year-old-design-come-from-49863249/"
+    }
+  },
+  {
+    "id": 1089,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🚆",
+    "hook": "A train ride under the Alps!",
+    "question": "How long is the Gotthard Base Tunnel?",
+    "answer": "This train tunnel in Switzerland is about 35.5 miles (57 kilometers) long. When it opened in 2016, it was the longest railway tunnel in the world.",
+    "didYouKnow": "The tunnel runs right under the Alps, so trains don't have to climb over the mountains.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.weforum.org/stories/2016/06/worlds-longest-railway-tunnels-gotthard"
+    }
+  },
+  {
+    "id": 1090,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🇬🇧",
+    "hook": "A train under the sea!",
+    "question": "Can you ride a train from England to France?",
+    "answer": "Yes! Trains zoom through the Channel Tunnel, which opened in 1994. It is about 31 miles (50 kilometers) long, and most of it runs below the seabed.",
+    "didYouKnow": "Giant boring machines dug toward each other from both countries.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.railway-technology.com/features/the-top-10-longest-railway-tunnels-in-the-world/"
+    }
+  },
+  {
+    "id": 1091,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "💨",
+    "hook": "A car that beat sound!",
+    "question": "What is the fastest a car has ever gone?",
+    "answer": "On October 15, 1997, Andy Green drove a jet-powered car called Thrust SSC at about 763 miles per hour (1,228 kilometers per hour). That set the official land speed record.",
+    "didYouKnow": "Thrust SSC was the first car to break the sound barrier. That means it went faster than sound!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.guinnessworldrecords.com/world-records/land-speed-(fastest-car)"
+    }
+  },
+  {
+    "id": 1092,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "⚙️",
+    "hook": "Treasure from a sunken ship!",
+    "question": "What is the Antikythera mechanism?",
+    "answer": "It is a machine with bronze gears, built by ancient Greeks more than 2,000 years ago. Turning it showed where the Sun and Moon would be, and it could even predict eclipses. Divers found it in an old shipwreck.",
+    "didYouKnow": "It has at least 30 gears, and they were probably all cut by hand.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.scientificamerican.com/article/decoding-an-ancient-computer/"
+    }
+  },
+  {
+    "id": 1093,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🧱",
+    "hook": "Concrete with tiny helpers!",
+    "question": "Can concrete fix its own cracks?",
+    "answer": "Scientists are working on it! They mix sleeping bacteria into the concrete. When a crack lets water in, the bacteria wake up and make limestone, which fills the crack.",
+    "didYouKnow": "The sleeping bacteria can survive for decades without food.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://cleantechnica.com/2015/05/26/concrete-heals/"
+    }
+  },
+  {
+    "id": 1094,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🖐️",
+    "hook": "A new hand, hot off the printer!",
+    "question": "Can a 3D printer make a hand for a kid?",
+    "answer": "Yes! Researchers designed a low-cost plastic hand called the Cyborg Beast that a desktop 3D printer can make. In one study, 11 children aged 3 to 16 were fitted with one.",
+    "didYouKnow": "Kids outgrow artificial hands just like shoes, so a hand that costs less to replace is a big help.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://bmcresnotes.biomedcentral.com/track/pdf/10.1186/s13104-015-0971-9"
+    }
+  },
+  {
+    "id": 1095,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🍊",
+    "hook": "A space drink mix-up!",
+    "question": "Did NASA invent the orange drink Tang?",
+    "answer": "Nope! A food company called General Foods made Tang in 1957, before NASA sent anyone into space. It became famous after astronaut John Glenn took it on his 1962 flight.",
+    "didYouKnow": "Velcro and Teflon weren't invented by NASA either.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://spinoff.nasa.gov/faq"
+    }
+  },
+  {
+    "id": 1096,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🕶️",
+    "hook": "From space helmets to sunglasses!",
+    "question": "How did space helmets lead to better sunglasses?",
+    "answer": "NASA made a tough coating to protect helmet visors and equipment from scratches in space. That coating was later used to make scratch-resistant lenses for glasses.",
+    "didYouKnow": "Things that start in space work and end up in everyday life are called spinoffs.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://spinoff.nasa.gov/faq"
+    }
+  },
+  {
+    "id": 1097,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🦎",
+    "hook": "A robot with sticky feet!",
+    "question": "Can a robot climb walls like a gecko?",
+    "answer": "Yes! Engineers built a gecko robot called Stickybot. Its feet are covered in tiny hairs that grip smooth walls, a lot like a real gecko's toes.",
+    "didYouKnow": "Stickybot can climb glass and shiny tiles. Copying ideas from nature like this is called biomimicry.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.eurekalert.org/news-releases/482547"
+    }
+  },
+  {
+    "id": 1098,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🐍",
+    "hook": "A robot that slithers to help!",
+    "question": "Why would someone build a robot snake?",
+    "answer": "A snake robot can wiggle into tight spaces where people can't safely go. After a 2017 earthquake in Mexico City, one crawled through a fallen building to help rescuers search.",
+    "didYouKnow": "It carried a camera, so rescuers could see what the robot saw.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.cmu.edu/news/stories/archives/2017/september/snakebot-mexico.html"
+    }
+  },
+  {
+    "id": 1099,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🧬",
+    "hook": "Your files, saved in DNA!",
+    "question": "Can computer files be stored in DNA?",
+    "answer": "Yes! Scientists turn a file's 1s and 0s into a code made of DNA's four building blocks, and then make that DNA in a lab. In 2016, researchers stored 200 megabytes of data this way.",
+    "didYouKnow": "The team was from the University of Washington and Microsoft.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://washington.edu/news/2016/07/07/uw-microsoft-researchers-break-record-for-dna-data-storage"
+    }
+  },
+  {
+    "id": 1100,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🧹",
+    "hook": "A vacuum with Moon roots!",
+    "question": "What does a hand vacuum have to do with the Moon?",
+    "answer": "The tool company Black & Decker helped NASA make a battery-powered drill for collecting Moon samples. What the company learned helped it create the Dustbuster, a small cordless vacuum.",
+    "didYouKnow": "Cordless tools were already around before the Moon drill. The company showed off its first one in 1961.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://webarchive.library.unt.edu/eot2008/20080916100840/http:/nctn.hq.nasa.gov/mythbusters.htm"
+    }
+  },
+  {
+    "id": 1101,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🔠",
+    "hook": "Only SHOUTING allowed!",
+    "question": "Could the earliest typewriters type lowercase letters?",
+    "answer": "No, the early Sholes typewriters could type only capital letters. A later Remington model added lowercase letters too.",
+    "didYouKnow": "The Shift key got its name because it really did shift metal parts inside the typewriter.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.smithsonianmag.com/history/the-qwerty-keyboard-will-never-die-where-did-the-150-year-old-design-come-from-49863249/"
+    }
+  },
+  {
+    "id": 1102,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "📋",
+    "hook": "A recipe for computers!",
+    "question": "What is an algorithm?",
+    "answer": "An algorithm is a list of steps for getting something done. A cookie recipe is a kind of algorithm for a cook! Computers follow algorithms to sort names, find routes and pick the next video.",
+    "didYouKnow": "The steps have to be clear and in the right order, or the computer will get the wrong answer.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1103,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🟥",
+    "hook": "Pictures made of tiny squares!",
+    "question": "What is a pixel?",
+    "answer": "A pixel is one tiny dot of color on a screen. Lots of pixels sit side by side, and your eyes blend them into one smooth picture.",
+    "didYouKnow": "The word \"pixel\" is short for \"picture element.\"",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1104,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🥑",
+    "hook": "A giant sloth's favorite snack?",
+    "question": "Who ate avocados before people did?",
+    "answer": "Scientists think huge animals that are now extinct, such as giant ground sloths, gulped them down whole. The animals walked off and left the big seeds behind in their poop!",
+    "didYouKnow": "When the giant animals died out, plants with big seeds lost their best way to travel far.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://agencia.fapesp.br/megafauna-extinction-shortened-dispersal-distances-of-large-seeds/27433"
+    }
+  },
+  {
+    "id": 1105,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🍎",
+    "hook": "A surprise in each seed!",
+    "question": "If you plant an apple seed, will you get the same apple?",
+    "answer": "Probably not! Most apple seeds mix the genes of two different trees, so the new tree's apples will be different. To copy a favorite apple, growers join a cut piece of that tree onto another tree's roots.",
+    "didYouKnow": "Joining two plants together like this is called grafting.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://yardandgarden.extension.iastate.edu/faq/can-i-grow-apple-tree-seed"
+    }
+  },
+  {
+    "id": 1106,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "❄️",
+    "hook": "Seeds that need a winter nap!",
+    "question": "Why won't fresh apple seeds sprout right away?",
+    "answer": "Apple seeds need a long, cool, damp rest before they will grow. In nature, winter gives them that rest, so they sprout in spring.",
+    "didYouKnow": "Gardeners can copy winter by keeping the damp seeds in a refrigerator.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.ag.ndsu.edu/news/columns/dakota-gardener/dakota-gardener-amazing-apples"
+    }
+  },
+  {
+    "id": 1107,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🔎",
+    "hook": "Plants still waiting for names!",
+    "question": "Are there plants nobody has discovered yet?",
+    "answer": "Yes, lots of them! Scientists at Kew Gardens in London said in 2023 that about 15 percent of the world's plants may still be waiting to be found.",
+    "didYouKnow": "Scientists worry that many of these mystery plants could disappear before anyone finds them.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://news.mongabay.com/2023/10/gone-before-we-know-them-kews-state-of-the-worlds-plants-and-fungi-report-warns-of-extinctions/"
+    }
+  },
+  {
+    "id": 1108,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🩸",
+    "hook": "A tree that seems to bleed!",
+    "question": "Which tree has red sap?",
+    "answer": "The dragon's blood tree does! When its bark is cut, dark red sap oozes out. The sap hardens over the cut and helps keep insects and germs out.",
+    "didYouKnow": "This tree grows on Socotra, an island that belongs to Yemen.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://earthsky.org/earth/dragon-blood-tree-species-bleed/"
+    }
+  },
+  {
+    "id": 1109,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "☂️",
+    "hook": "A tree shaped like an umbrella!",
+    "question": "Why does the dragon's blood tree look like an umbrella?",
+    "answer": "Its branches point up and spread wide to catch mist from the air. The water drips down to the soil, which helps the tree live in a dry place.",
+    "didYouKnow": "The tree's thick top also makes shade, which helps other plants grow underneath.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nationalgeographic.com/environment/article/socotra-yemen-biodiversity-photography"
+    }
+  },
+  {
+    "id": 1110,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🪷",
+    "hook": "A flower with its own heater!",
+    "question": "Can a flower keep itself warm?",
+    "answer": "The sacred lotus can! While it blooms, it makes its own heat and stays at about 86 to 95°F (30 to 35°C), even on cool days. Scientists think the warmth is a treat for visiting beetles.",
+    "didYouKnow": "The flower gets its heat by burning stored food, a bit like your body does.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.discovermagazine.com/a-hunka-hunka-burnin-buds-39782"
+    }
+  },
+  {
+    "id": 1111,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🪣",
+    "hook": "A flower with a bee trap!",
+    "question": "Why does the bucket orchid dunk bees?",
+    "answer": "Male bees come to collect its scented oil, and some slip into a little bucket of liquid. The only way out is a narrow tunnel. As the bee squeezes through, the orchid glues pollen onto its back!",
+    "didYouKnow": "The orchid holds the bee in the tunnel until the glue dries, and then lets it go.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://ask.ifas.ufl.edu/publication/ep521"
+    }
+  },
+  {
+    "id": 1112,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🍃",
+    "hook": "A tree that never sits still!",
+    "question": "Why do quaking aspen leaves shake so much?",
+    "answer": "Each leaf hangs from a flat stem instead of a round one. The flat stem flips from side to side easily, so even a soft breeze makes the whole tree flutter.",
+    "didYouKnow": "That's how the tree got its name. \"Quaking\" means shaking!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.fs.usda.gov/wildflowers/beauty/aspen/grow.shtml"
+    }
+  },
+  {
+    "id": 1113,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🌞",
+    "hook": "Bark that works like a leaf!",
+    "question": "Can tree bark make food?",
+    "answer": "In quaking aspens, it can! A layer in their bark uses sunlight to make sugar, a job that leaves usually do.",
+    "didYouKnow": "That's extra handy because aspens drop their leaves in fall.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://nwf.org/Educational-Resources/Wildlife-Guide/Plants-and-Fungi/Quaking-Aspen"
+    }
+  },
+  {
+    "id": 1114,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🎯",
+    "hook": "Secret signs only bees can read!",
+    "question": "Do flowers have hidden patterns?",
+    "answer": "Many do! Bees can see ultraviolet light, but our eyes can't. In that light, some plain-looking flowers have dark centers that work like a target and point bees to the nectar.",
+    "didYouKnow": "Bees can't see everything we can, though. They can't see red!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.fs.usda.gov/wildflowers/pollinators/Plant_Strategies/visualcues.shtml"
+    }
+  },
+  {
+    "id": 1115,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "💥",
+    "hook": "Ready, aim, seed!",
+    "question": "How does dwarf mistletoe spread to new trees?",
+    "answer": "Water pressure builds up inside its ripe berries until they burst. Pop! The sticky seeds shoot out and can land on a nearby tree.",
+    "didYouKnow": "Most of the seeds land within about 33 feet (10 meters) of the plant they came from.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://apps.fs.usda.gov/decaid/views/dwarf_mistletoe.html"
+    }
+  },
+  {
+    "id": 1116,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🥔",
+    "hook": "Mountain food goes worldwide!",
+    "question": "Where did potatoes first come from?",
+    "answer": "They came from the Andes mountains of South America. Farmers there were growing them long before the rest of the world had even seen one.",
+    "didYouKnow": "Today there are more than 4,000 kinds of native potatoes, and most are found in the Andes.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://cipotato.org/potato/potato-facts-and-figures/"
+    }
+  },
+  {
+    "id": 1117,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "👂",
+    "hook": "A flower that listens for bees!",
+    "question": "Can a flower sense a buzzing bee?",
+    "answer": "It seems so! When scientists played bee sounds to beach evening primroses, the flowers made their nectar sweeter within three minutes. The petals shook along with the buzz.",
+    "didYouKnow": "Higher sounds that weren't like a bee's buzz didn't work.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.smithsonianmag.com/smart-news/flowers-sweeten-when-they-hear-bees-buzzing-180971300/"
+    }
+  },
+  {
+    "id": 1118,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🍍",
+    "hook": "A very slow snack!",
+    "question": "How long does it take to grow a pineapple?",
+    "answer": "If you plant the leafy top of a pineapple, it may take 20 to 24 months just to flower. The fruit is ready within about six months after that.",
+    "didYouKnow": "Yes, the leafy top can grow into a whole new plant!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://ask.ifas.ufl.edu/publication/mg055"
+    }
+  },
+  {
+    "id": 1119,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "💊",
+    "hook": "Medicine from a tree!",
+    "question": "Which tree helped lead to aspirin?",
+    "answer": "The willow! In 1763, a minister named Edward Stone reported that willow bark could help with fevers. Chemists later studied the bark, and that work led to aspirin.",
+    "didYouKnow": "The chemical in the bark is named salicin, after the Latin word for willow. Please leave medicine-making to the experts!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.sciencehistory.org/stories/magazine/aspirin/"
+    }
+  },
+  {
+    "id": 1120,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🎋",
+    "hook": "Worth a century-long wait!",
+    "question": "How often does bamboo bloom?",
+    "answer": "Many kinds of bamboo wait for decades. One Japanese kind blooms only once every 120 years, and then it dies!",
+    "didYouKnow": "When it's time, many bamboo plants of the same kind can bloom at once.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.hiroshima-u.ac.jp/node/78793"
+    }
+  },
+  {
+    "id": 1121,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🔫",
+    "hook": "A bush that fires its seeds!",
+    "question": "How does witch hazel spread its seeds?",
+    "answer": "Its woody seed cases squeeze tighter and tighter as they dry. Suddenly, the seeds shoot out! They can land 30 feet (9 meters) away or even farther.",
+    "didYouKnow": "Witch hazel is also a late bloomer. It can flower as late as November.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://dof.virginia.gov/far-flung-seeds"
+    }
+  },
+  {
+    "id": 1122,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "👆",
+    "hook": "Touch me and I'll pop!",
+    "question": "Why is jewelweed called \"touch-me-not\"?",
+    "answer": "Its ripe seed pods are packed with pressure. One light touch makes them burst open and fling out their seeds.",
+    "didYouKnow": "Jewelweed isn't the only plant with a hair-trigger. Its garden cousins, called impatiens, have popping pods too!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://ui.charlotte.edu/story/jewelweed-wildflower-exploding-seed-pods/"
+    }
+  },
+  {
+    "id": 1123,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🦕",
+    "hook": "Tiny cousins of giant trees!",
+    "question": "Which plant had relatives as tall as trees before the dinosaurs?",
+    "answer": "Horsetails did! Most are small plants today. More than 299 million years ago, though, their close relatives were trees in some of Earth's first forests.",
+    "didYouKnow": "Fewer than 20 kinds of horsetail are alive now.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://herbaria.plants.ox.ac.uk/bol/plants400/Profiles/EF/Equisetum"
+    }
+  },
+  {
+    "id": 1124,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🧽",
+    "hook": "A plant that scrubs pots!",
+    "question": "Which plant was used to clean dishes?",
+    "answer": "Horsetails were! Their stems are full of silica, the same stuff found in sand, so they feel rough. People used them to scrub pots.",
+    "didYouKnow": "That's why one kind of horsetail is called \"scouring rush.\" Scouring means scrubbing hard.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://crops.extension.iastate.edu/encyclopedia/equisetum-biology-and-management"
+    }
+  },
+  {
+    "id": 1125,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🍚",
+    "hook": "Three plants feed the world!",
+    "question": "Which plants feed the most people?",
+    "answer": "Wheat, rice and corn do! Together, these three grasses give people more than half of the calories they get from crops.",
+    "didYouKnow": "There are thousands of plants people could eat, but we farm only about 200 of them.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://sapiens.org/archaeology/chinese-farmers"
+    }
+  },
+  {
+    "id": 1126,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🤧",
+    "hook": "Yellow dust with a big job!",
+    "question": "What is pollen?",
+    "answer": "Pollen is a fine powder made by flowers and cones. When it reaches another plant of the same kind, that plant can make seeds.",
+    "didYouKnow": "Wind, bees, birds and bats all help carry pollen around.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1127,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🪟",
+    "hook": "A plant that leans to see!",
+    "question": "Why do houseplants bend toward the window?",
+    "answer": "They are reaching for light, which they need to make food. The shady side of the stem grows faster than the bright side, so the stem bends toward the window.",
+    "didYouKnow": "Turning the pot a little each week helps a plant grow straight.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1128,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🦒",
+    "hook": "A giraffe cousin in striped pants!",
+    "question": "Is an okapi related to a zebra?",
+    "answer": "It looks like it, but no! The okapi is the giraffe's only living relative. It lives in rainforests in Africa.",
+    "didYouKnow": "Like a giraffe, an okapi has a long, dark tongue that can grab leaves.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://animals.sandiegozoo.org/node/110"
+    }
+  },
+  {
+    "id": 1129,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🦓",
+    "hook": "Stripes that say \"follow me!\"",
+    "question": "Why does an okapi have a stripy bottom?",
+    "answer": "The bold stripes may help a calf follow its mother through the dark rainforest. They are easy to spot from behind!",
+    "didYouKnow": "The stripes may also help an okapi blend in with patches of light and shade.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://animals.sandiegozoo.org/node/110"
+    }
+  },
+  {
+    "id": 1130,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "👅",
+    "hook": "A tongue two feet long!",
+    "question": "How does a giant anteater eat ants?",
+    "answer": "It flicks its sticky tongue in and out as many as 150 times a minute. The tongue is about 2 feet (60 centimeters) long.",
+    "didYouKnow": "An anteater eats only about 140 insects from one mound before it moves on.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://nationalzoo.si.edu/animals/giant-anteater"
+    }
+  },
+  {
+    "id": 1131,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🛡️",
+    "hook": "A mammal in a suit of armor!",
+    "question": "Which mammal has scales?",
+    "answer": "The pangolin! Pangolins are the only mammals with scales. The scales are made of keratin, the same stuff as your fingernails.",
+    "didYouKnow": "A scared pangolin rolls up into a ball so that its scales protect it.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://kids.nationalgeographic.com/animals/mammals/facts/pangolin"
+    }
+  },
+  {
+    "id": 1132,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🪨",
+    "hook": "Rocks instead of teeth!",
+    "question": "How does a pangolin eat without any teeth?",
+    "answer": "It licks up ants and termites and swallows them whole. It also swallows small stones, which help grind up the food in its stomach.",
+    "didYouKnow": "Many birds do the same trick with a stomach part called a gizzard.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.mcgill.ca/oss/article/did-you-know-general-science/pangolins-use-rocks-lieu-teeth"
+    }
+  },
+  {
+    "id": 1133,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "💙",
+    "hook": "An animal with blue blood!",
+    "question": "Which sea animal has blue blood?",
+    "answer": "The horseshoe crab does! Its blood carries oxygen with a protein that contains copper, and copper turns the blood blue. Our blood uses iron, which makes it red.",
+    "didYouKnow": "Horseshoe crabs also have the largest rods and cones of any known animal. Those are the parts of the eye that sense light.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://mbl.edu/research/research-organisms/atlantic-horseshoe-crab"
+    }
+  },
+  {
+    "id": 1134,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🦀",
+    "hook": "Older than the dinosaurs!",
+    "question": "Which beach animal had family around before the dinosaurs?",
+    "answer": "The horseshoe crab! Scientists have found fossils of its ancient relatives from about 445 million years ago. That's roughly 200 million years before the first dinosaurs.",
+    "didYouKnow": "Its name is a bit of a fib. Horseshoe crabs are closer to spiders than to crabs!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nationalzoo.si.edu/node/16576"
+    }
+  },
+  {
+    "id": 1135,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🦂",
+    "hook": "A creepy glow in the night!",
+    "question": "Why do scorpions glow under a black light?",
+    "answer": "Something in their hard shell shines blue-green in ultraviolet light. Scientists aren't sure what it's for. It may help scorpions sense moonlight, or it may do nothing at all!",
+    "didYouKnow": "Scientists use black lights to find scorpions at night. If you ever spot one, look but don't touch!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nationalgeographic.com/science/article/why-do-scorpions-glow-in-the-dark-and-could-their-whole-bodies-be-one-big-eye"
+    }
+  },
+  {
+    "id": 1136,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "👀",
+    "hook": "So many eyes, such blurry sight!",
+    "question": "How many eyes does a scorpion have?",
+    "answer": "It depends on the kind, but usually from 6 to 12. Two big eyes sit on top, and smaller ones line the sides.",
+    "didYouKnow": "Even with all those eyes, scorpions can't see very well.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://australian.museum/learn/animals/spiders/scorpions/"
+    }
+  },
+  {
+    "id": 1137,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "⏰",
+    "hook": "The world's longest nap time?",
+    "question": "Which insects stay underground for 17 years?",
+    "answer": "Periodical cicadas do! The young live in the soil for 13 or 17 years, depending on the kind. Then they all pop out together to sing, mate and lay eggs.",
+    "didYouKnow": "Coming out after 13 or 17 years may make it hard for predators to guess when dinner is coming.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://findanexpert.unimelb.edu.au/news/94923-prime-time-for-cicadas--what-a-once-in-1-547-year-bug-population-surge-tells-us-about-the-nature-of-reality"
+    }
+  },
+  {
+    "id": 1138,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🎯",
+    "hook": "A hunter that rarely misses!",
+    "question": "Which insect is one of the best hunters on Earth?",
+    "answer": "The dragonfly! In studies, dragonflies caught as many as 95 percent of the insects they chased. Most hunters miss far more often.",
+    "didYouKnow": "Dragonflies do best with small prey. Bigger bugs are harder to catch.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.ucdavis.edu/blog/how-dragonflies-catch-prey-midair"
+    }
+  },
+  {
+    "id": 1139,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🔥",
+    "hook": "A bug with a boiling butt!",
+    "question": "How does a bombardier beetle fight back?",
+    "answer": "It mixes chemicals inside its body, and they heat up almost to boiling. Then it blasts the hot spray out of its rear end!",
+    "didYouKnow": "The spray comes out in quick pulses, which gives the beetle's insides time to cool between blasts.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://news.mit.edu/2015/how-bombardier-beetles-produce-defensive-spray-0430"
+    }
+  },
+  {
+    "id": 1140,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "👃",
+    "hook": "A beak that sniffs for worms!",
+    "question": "Which bird has nostrils at the tip of its beak?",
+    "answer": "The kiwi! It is the only bird with nostrils at the very end of its bill. It pokes its bill into the ground and sniffs out worms and bugs.",
+    "didYouKnow": "Kiwis can't fly, and they come from New Zealand.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://animals.sandiegozoo.org/node/137"
+    }
+  },
+  {
+    "id": 1141,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🥚",
+    "hook": "A huge egg for a little bird!",
+    "question": "Which bird lays a giant egg for its size?",
+    "answer": "The kiwi! One egg weighs about 15 percent of the mother's body weight on average, and some are even bigger.",
+    "didYouKnow": "She lays just one huge egg at a time.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://nationalzoo.si.edu/node/6904"
+    }
+  },
+  {
+    "id": 1142,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "👁️",
+    "hook": "Bigger eyes than brains!",
+    "question": "How big is an ostrich's eye?",
+    "answer": "An ostrich's eye can be up to 2 inches (5 centimeters) across. That's bigger than its brain!",
+    "didYouKnow": "No other bird has eyes that big. An ostrich's brain is no larger than a walnut.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.guinnessworldrecords.com/world-records/516757-largest-eyes-for-a-bird"
+    }
+  },
+  {
+    "id": 1143,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🐠",
+    "hook": "A boy fish becomes the boss!",
+    "question": "Can a clownfish change from male to female?",
+    "answer": "Yes! All clownfish start out male. When the top female in a group dies, the biggest male slowly turns into a female and takes over.",
+    "didYouKnow": "Scientists found that the change starts in the fish's brain.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://news.illinois.edu/for-anemonefish-male-to-female-sex-change-happens-first-in-the-brain/"
+    }
+  },
+  {
+    "id": 1144,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🪸",
+    "hook": "Safe inside the stingers!",
+    "question": "Why don't sea anemones sting clownfish?",
+    "answer": "A clownfish is covered in special slime. Some scientists think the slime protects it like a coat. Others think it makes the fish seem like part of the anemone, so the stingers don't fire.",
+    "didYouKnow": "Living among the stingers keeps clownfish safe from bigger fish.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://aquariumofpacific.org/onlinelearningcenter/species/clown_anemonefish"
+    }
+  },
+  {
+    "id": 1145,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🫧",
+    "hook": "A claw that shoots bubbles!",
+    "question": "How does a snapping shrimp stun its prey?",
+    "answer": "It snaps its claw shut so fast that it makes a bubble in the water. When the bubble collapses, it goes BANG and stuns small animals nearby.",
+    "didYouKnow": "The collapsing bubble also makes a tiny flash of light that's too quick for us to see.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nature.com/nature/journal/v413/n6855/full/413477a0.html"
+    }
+  },
+  {
+    "id": 1146,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🌲",
+    "hook": "Knock, knock, any bugs home?",
+    "question": "Why does an aye-aye tap on trees?",
+    "answer": "It taps the branch and listens for hollow spots where grubs are hiding. Then it gnaws a hole and hooks the grub out with its long, thin middle finger!",
+    "didYouKnow": "Aye-ayes are a kind of lemur. They live only on the island of Madagascar.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://lemur.duke.edu/discover/meet-the-lemurs/aye-aye"
+    }
+  },
+  {
+    "id": 1147,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "👍",
+    "hook": "A secret extra thumb!",
+    "question": "Which animal has a hidden extra \"thumb\"?",
+    "answer": "The aye-aye! In 2019, scientists reported a tiny extra digit on each of its wrists, made of bone and cartilage. It may help the aye-aye grip branches.",
+    "didYouKnow": "This \"pseudothumb\" even has its own fingerprint!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://news.ncsu.edu/2019/10/aye-aye-extra-finger"
+    }
+  },
+  {
+    "id": 1148,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🐆",
+    "hook": "A big cat with no roar!",
+    "question": "Which big cat can't roar?",
+    "answer": "The snow leopard! It growls, mews and makes a soft puffing sound, but it can't roar like a lion.",
+    "didYouKnow": "When it's cold, a snow leopard curls its long, fluffy tail around its body like a scarf.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://kids.nationalgeographic.com/animals/mammals/facts/snow-leopard"
+    }
+  },
+  {
+    "id": 1149,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🐹",
+    "hook": "A giant rodent goes diving!",
+    "question": "What is the biggest rodent in the world?",
+    "answer": "It's the capybara, a South American cousin of the guinea pig. It loves water, and its feet are a little bit webbed. It can stay underwater for up to five minutes to hide from danger.",
+    "didYouKnow": "A capybara has four toes on each front foot but only three on each back foot.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://sandiegozoowildlifealliance.org/story-hub/2024/08/13/surprising-swimmers"
+    }
+  },
+  {
+    "id": 1150,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "💤",
+    "hook": "A bird that powers down!",
+    "question": "How do tiny hummingbirds survive cold nights?",
+    "answer": "They go into a deep rest called torpor. In one study of hummingbirds from the Andes mountains, their hearts slowed from about 1,200 beats a minute in the day to as few as 40 at night!",
+    "didYouKnow": "Their bodies get very cold too. In the morning, they shiver to warm back up.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.smithsonianmag.com/smart-news/hummingbirds-andes-go-chilly-extremes-good-nights-sleep-180975767/"
+    }
+  },
+  {
+    "id": 1151,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🌱",
+    "hook": "An organ that grows back!",
+    "question": "Can part of your body grow back?",
+    "answer": "Your liver can! Doctors can remove about half of a healthy person's liver to help someone who is sick. Most of the regrowth happens in the first two weeks.",
+    "didYouKnow": "The piece given to the sick person grows too, so one liver can become two!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.ucsfbenioffchildrens.org/treatments/living_donor_liver_transplant"
+    }
+  },
+  {
+    "id": 1152,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🪞",
+    "hook": "A mirror trick on your brain!",
+    "question": "Why can't you see your own eyes move in a mirror?",
+    "answer": "Look at one of your eyes in a mirror, and then the other. You won't see them move! Your brain ignores the blurry picture while your eyes are jumping.",
+    "didYouKnow": "A friend watching you can easily see your eyes move.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://indianapublicmedia.org/amomentofscience/saccade/"
+    }
+  },
+  {
+    "id": 1153,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🚰",
+    "hook": "Tiny pipes for your pee!",
+    "question": "How does pee get from your kidneys to your bladder?",
+    "answer": "It travels down two thin tubes called ureters, one from each kidney. In grown-ups, they are about 10 to 12 inches (25 to 30 centimeters) long. Muscles in the tubes squeeze the pee along.",
+    "didYouKnow": "Because the tubes squeeze, pee can reach your bladder even when you're lying down.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://my.clevelandclinic.org/health/body/ureters"
+    }
+  },
+  {
+    "id": 1154,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🐌",
+    "hook": "Your lunch takes the slow road!",
+    "question": "Which part of digestion takes the longest?",
+    "answer": "The large intestine is the slow part. Food may leave your stomach in about 4 to 5 hours, but the leftovers can spend 30 to 40 hours in your large intestine.",
+    "didYouKnow": "The time is different for each person and each meal.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://vivo.colostate.edu/hbooks/pathphys/digestion/basics/transit.html"
+    }
+  },
+  {
+    "id": 1155,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🤤",
+    "hook": "Drool before dinner!",
+    "question": "Why does your mouth water when you smell food?",
+    "answer": "Your brain knows food is on the way, so it tells your mouth to make spit. Spit makes food soft and easy to swallow, and it starts breaking the food down.",
+    "didYouKnow": "Just thinking about a sour lemon can do it too. Is your mouth watering yet?",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1156,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "👄",
+    "hook": "Lips need extra care!",
+    "question": "Why do your lips get chapped?",
+    "answer": "The skin on your lips is very thin, and it doesn't make oil to protect itself like other skin does. Cold, dry air pulls the water out, and your lips crack.",
+    "didYouKnow": "Licking your lips makes it worse, because they get even drier as the spit dries up. Lip balm works better!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1157,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🚙",
+    "hook": "Your eyes and ears disagree!",
+    "question": "Why do some people get carsick?",
+    "answer": "When you read in a car, your eyes say you are sitting still. But the balance parts in your inner ears feel the car moving. The mix-up can make your stomach feel sick.",
+    "didYouKnow": "Looking out the window at something far away can help.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1158,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🌬️",
+    "hook": "A bendy tube with built-in rings!",
+    "question": "Why doesn't your windpipe squish shut?",
+    "answer": "It has stiff rings of cartilage that hold it open, a bit like the rings in a vacuum hose. Cartilage is the bendy stuff that shapes your ears.",
+    "didYouKnow": "You can gently feel the bumpy rings on the front of your neck.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1159,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🤨",
+    "hook": "Tiny umbrellas on your face!",
+    "question": "Why do we have eyebrows?",
+    "answer": "Eyebrows help keep sweat and rain from running into your eyes. They also help you show feelings. Try looking surprised without moving them!",
+    "didYouKnow": "Scientists think that moving our eyebrows helps us understand each other without words.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1160,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🩹",
+    "hook": "Ouch! Which one is it?",
+    "question": "What is the difference between a sprain and a broken bone?",
+    "answer": "A sprain is a stretched or torn ligament, which is a strong band that holds bones together. A break, also called a fracture, is a crack in the bone itself.",
+    "didYouKnow": "Both can hurt and swell a lot, so doctors often use an X-ray to tell them apart. Tell a grown-up if you get hurt!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1161,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "☀️",
+    "hook": "A brave dash past the Sun!",
+    "question": "Which spacecraft has flown closest to the Sun?",
+    "answer": "NASA's Parker Solar Probe has! On December 24, 2024, it passed just 3.8 million miles (6.1 million kilometers) above the Sun's surface. It has matched that distance since then.",
+    "didYouKnow": "Its heat shield reaches about 1,700°F (930°C), while the instruments behind it stay safe.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://science.nasa.gov/blogs/parker-solar-probe/2026/06/11/parker-solar-probe-makes-28th-close-pass-of-sun/"
+    }
+  },
+  {
+    "id": 1162,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🪨",
+    "hook": "Rocks almost as old as Earth!",
+    "question": "Where are the oldest rocks on Earth?",
+    "answer": "They may be in northern Canada. In 2025, scientists reported that some rocks there are about 4.16 billion years old. Not all scientists agree on the age yet.",
+    "didYouKnow": "Earth itself is only a little older, at about 4.5 billion years.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.scientificamerican.com/article/worlds-oldest-rocks-confirmed-in-canada/"
+    }
+  },
+  {
+    "id": 1163,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🧲",
+    "hook": "The strongest magnets in space!",
+    "question": "What is a magnetar?",
+    "answer": "A magnetar is a special kind of neutron star, which is the tiny, squished core left when a big star explodes. Magnetars have the strongest magnetic fields of any known objects.",
+    "didYouKnow": "Their magnetism is about a trillion times stronger than the strongest permanent magnets built on Earth.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nasa.gov/image-article/nasas-ixpe-studies-magnetar/"
+    }
+  },
+  {
+    "id": 1164,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🌟",
+    "hook": "A galaxy with a blazing heart!",
+    "question": "What is a quasar?",
+    "answer": "A quasar is the super-bright center of a faraway galaxy. A giant black hole there is pulling in gas, and the gas glows as it swirls around.",
+    "didYouKnow": "From far away, quasars look like stars, so they fooled astronomers at first.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-quasars"
+    }
+  },
+  {
+    "id": 1165,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🧊",
+    "hook": "Ground that stays frozen!",
+    "question": "What is permafrost?",
+    "answer": "Permafrost is ground that stays frozen all year long. It's found in cold places like Alaska and Siberia. A thin layer on top may thaw in summer, but the ground below stays hard.",
+    "didYouKnow": "Ancient animals like woolly mammoths have been found frozen in permafrost.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1166,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "💧",
+    "hook": "Hidden water under your feet!",
+    "question": "What is an aquifer?",
+    "answer": "An aquifer is a layer of rock, sand or gravel that holds water underground. The water fills tiny spaces, like water in a sponge. People dig wells to bring it up.",
+    "didYouKnow": "Rain slowly refills an aquifer as it soaks down through the soil.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1167,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🐍",
+    "hook": "Rivers that wiggle like snakes!",
+    "question": "Why do rivers bend?",
+    "answer": "Water moves faster on the outside of a curve, so it washes away that bank. On the inside, the water slows down and drops sand. Bit by bit, a small curve grows into a big bend.",
+    "didYouKnow": "These bends are called meanders.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1168,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🌴",
+    "hook": "A green spot in the sand!",
+    "question": "What is an oasis?",
+    "answer": "An oasis is a place in a desert where there is water. The water usually comes from underground. Plants can grow there, and people and animals stop to drink.",
+    "didYouKnow": "Date palms are often grown at desert oases.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1169,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🏝️",
+    "hook": "An island shaped like a ring!",
+    "question": "What is an atoll?",
+    "answer": "An atoll is a ring of coral around a pool of calm water called a lagoon. It starts as a reef around a volcano island. The volcano slowly sinks, and the ring of coral is left behind.",
+    "didYouKnow": "Many atolls are found in the warm Pacific and Indian Oceans.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1170,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🚢",
+    "hook": "Valleys filled by the sea!",
+    "question": "What is a fjord?",
+    "answer": "A fjord is a long, deep strip of sea between steep cliffs. Long ago, a glacier carved out a valley. When the ice melted, the ocean flowed in.",
+    "didYouKnow": "Norway is famous for its fjords.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1171,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "💧",
+    "hook": "A glass drop with a secret!",
+    "question": "Which glass drop can take a hammer hit but bursts if you snap its tail?",
+    "answer": "It's called a Prince Rupert's drop. It's made by dripping melted glass into cold water. The outside is squeezed so tightly that the round end is super tough, but snapping the thin tail makes the whole drop explode!",
+    "didYouKnow": "Cracks race through the drop at more than 4,000 miles per hour (6,400 kilometers per hour). Only experts with safety gear should try this!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.purdue.edu/newsroom/releases/2017/Q2/research-solves-centuries-old-riddle-of-prince-ruperts-drops.html"
+    }
+  },
+  {
+    "id": 1172,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🏋️",
+    "hook": "Small but super heavy!",
+    "question": "What is the densest element?",
+    "answer": "It's a metal called osmium. Dense means that a lot of stuff is packed into a small space. Osmium is about twice as dense as lead!",
+    "didYouKnow": "A block of osmium the size of a gallon milk jug would weigh more than most kids do!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://periodic-table.rsc.org/element/76/osmium"
+    }
+  },
+  {
+    "id": 1173,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🧊",
+    "hook": "Water that forgets to freeze!",
+    "question": "Can water be colder than freezing and still be liquid?",
+    "answer": "Yes! Ice crystals need something to start growing on, like a speck of dust. Without that, water can get colder than 32°F (0°C) and stay liquid, which is called supercooling.",
+    "didYouKnow": "Scientists have kept tiny drops liquid, just for a moment, at about -51°F (-46°C).",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.snexplores.org/article/very-sub-zero-water"
+    }
+  },
+  {
+    "id": 1174,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🥇",
+    "hook": "A golden secret!",
+    "question": "Are Olympic gold medals made of solid gold?",
+    "answer": "No, they're mostly silver! They have a thin coat of real gold on the outside. The gold medals at the Paris 2024 Games had only about 6 grams of gold.",
+    "didYouKnow": "Each Paris medal also held a piece of iron taken from the Eiffel Tower!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://learn.apmex.com/answers/how-much-gold-is-in-an-olympic-gold-medal"
+    }
+  },
+  {
+    "id": 1175,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🥛",
+    "hook": "Milk to the rescue!",
+    "question": "Why does milk cool a spicy mouth better than water?",
+    "answer": "The spicy stuff in peppers doesn't mix with water, so water just spreads it around. A protein in milk grabs onto the spicy bits and washes them away, a bit like soap on grease.",
+    "didYouKnow": "The spicy chemical is called capsaicin (cap-SAY-uh-sin).",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.acs.org/content/dam/acsorg/education/resources/highschool/chemmatters/archive/chemmatters-dec2013-pepper.pdf"
+    }
+  },
+  {
+    "id": 1176,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🚘",
+    "hook": "A metal shell for stormy days!",
+    "question": "Why is a car a safe place in a lightning storm?",
+    "answer": "It's not the rubber tires! If lightning hits, the electricity flows through the car's metal shell and then into the ground, instead of going through you.",
+    "didYouKnow": "Keep the windows closed and don't touch metal parts. A convertible with a soft top won't protect you.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.weather.gov/safety/lightning-cars"
+    }
+  },
+  {
+    "id": 1177,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🥤",
+    "hook": "A paper that stays dry underwater!",
+    "question": "How can a paper towel stay dry underwater?",
+    "answer": "Stuff it into the bottom of a cup. Push the cup straight down into water, upside down. Air trapped in the cup takes up space, so the water can't get in!",
+    "didYouKnow": "Tip the cup, and the air bubbles out. Then the paper gets wet.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1178,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🛞",
+    "hook": "One wheel makes work easy!",
+    "question": "How does a wheelbarrow help you lift heavy things?",
+    "answer": "A wheelbarrow is a lever. The wheel holds up a lot of the weight, and the long handles let you lift the rest with less force.",
+    "didYouKnow": "Putting the heavy stuff close to the wheel makes it even easier.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1179,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🎤",
+    "hook": "The forest's best copycat!",
+    "question": "Which bird can copy the songs of other birds?",
+    "answer": "The lyrebird of Australia! A male superb lyrebird can copy about 20 kinds of birds so well that it's hard to tell the difference.",
+    "didYouKnow": "You may have heard that wild lyrebirds copy chainsaws. Scientists say there is very little proof of that!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://amp.cbc.ca/documentaries/the-nature-of-things/world-s-greatest-mimic-this-bird-can-perfectly-replicate-the-sounds-of-20-other-birds-1.7120357"
+    }
+  },
+  {
+    "id": 1180,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🐧",
+    "hook": "A beak that changes with the seasons!",
+    "question": "Do puffins always have colorful beaks?",
+    "answer": "No! Bright orange beaks are for spring and summer. After the breeding season, puffins shed the colorful outer part, and their beaks look small and gray in winter.",
+    "didYouKnow": "When spring comes, the bright colors return, just in time to find a mate.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nationalgeographic.com/animals/birds/facts/atlantic-puffin"
+    }
+  },
+  {
+    "id": 1181,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🐟",
+    "hook": "A whole mouthful of dinner!",
+    "question": "How many fish can a puffin carry at once?",
+    "answer": "Tufted puffins often carry 5 to 20 fish in their beaks, and they may carry as many as 60! That saves trips when a hungry chick is waiting.",
+    "didYouKnow": "The fish hang crosswise in the puffin's bill, like a silvery mustache.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.georgiaaquarium.org/animal/tufted-puffin/"
+    }
+  },
+  {
+    "id": 1182,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🕊️",
+    "hook": "Wings wider than a car!",
+    "question": "Which living bird has the widest wings?",
+    "answer": "The wandering albatross! Its wings can stretch about 11 feet (3.4 meters) from tip to tip.",
+    "didYouKnow": "Its shoulders lock in place, so it can hold its huge wings open without getting tired.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.whoi.edu/press-room/news-release/new-research-unlocks-clues-about-the-iconic-flight-of-the-wandering-albatross"
+    }
+  },
+  {
+    "id": 1183,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🌬️",
+    "hook": "A bird that surfs the wind!",
+    "question": "Can a bird fly for hours without flapping?",
+    "answer": "An albatross can! It swoops up and down through the wind over the ocean, and the wind gives it a push each time. It can glide for hours this way.",
+    "didYouKnow": "With a good wind behind it, an albatross uses little more energy flying than it does resting on land.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nationalgeographic.com/animals/article/how-giant-birds-can-fly-nearly-10-000-miles-in-one-go"
+    }
+  },
+  {
+    "id": 1184,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🦌",
+    "hook": "Eyes that change with the seasons!",
+    "question": "Do reindeer eyes change color?",
+    "answer": "Yes! A shiny layer at the back of a reindeer's eyes looks gold in summer and deep blue in winter. The blue eyes are much better at seeing in the dark Arctic winter.",
+    "didYouKnow": "In 2013, scientists said this was the first time such a color change had been shown in any mammal.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://royalsociety.org/news/2013/arctic-reindeer-eyesight-adaption"
+    }
+  },
+  {
+    "id": 1185,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🐘",
+    "hook": "A sea cow with a surprise cousin!",
+    "question": "Which land animals are a manatee's closest relatives?",
+    "answer": "Elephants! Manatees are also related to hyraxes, which are furry animals about the size of a rabbit. Long ago, the ancestors of manatees lived on land.",
+    "didYouKnow": "Many manatees still have little nails on their flippers, left over from those days.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.livescience.com/weird-relatives-of-elephants.html"
+    }
+  },
+  {
+    "id": 1186,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🦷",
+    "hook": "Teeth that work like ice picks!",
+    "question": "What does a walrus do with its tusks?",
+    "answer": "It uses them to pull its heavy body out of the water and onto the ice. Walruses also show off their tusks to prove who's boss.",
+    "didYouKnow": "Tusks are really long teeth. People once thought walruses dug up food with them, but scientists don't think so now.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://seaworld.org/animals/facts/mammals/walrus/"
+    }
+  },
+  {
+    "id": 1187,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🐚",
+    "hook": "Slurp! There goes a clam!",
+    "question": "How does a walrus eat a clam?",
+    "answer": "It feels for clams on the dark seafloor with its sensitive whiskers. Then it takes the clam in its mouth, pulls back its tongue and sucks the meat right out!",
+    "didYouKnow": "Afterward, it spits out the empty shell.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.fws.gov/media/bivalve-mollusks"
+    }
+  },
+  {
+    "id": 1188,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🎨",
+    "hook": "A color master who can't see color!",
+    "question": "Are cuttlefish color-blind?",
+    "answer": "They seem to be! Cuttlefish have only one kind of light sensor for color in their eyes, but they can match their surroundings amazingly well. Some scientists think their oddly shaped pupils help them sense color in another way.",
+    "didYouKnow": "Cuttlefish aren't fish at all. They're related to squid and octopuses.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://news.berkeley.edu/?p=57764"
+    }
+  },
+  {
+    "id": 1189,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🐸",
+    "hook": "A frog that turns see-through!",
+    "question": "How does a glassfrog become see-through when it sleeps?",
+    "answer": "It hides its blood! While it rests, a glassfrog packs nearly 90 percent of its red blood cells into its liver. With less red blood flowing around, light shines right through.",
+    "didYouKnow": "When the frog wakes up, the red cells flow back out again.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.amnh.org/explore/news-blogs/research-posts/glassfrogs-camouflage"
+    }
+  },
+  {
+    "id": 1190,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🎒",
+    "hook": "A mom with a backpack of babies!",
+    "question": "Which toad carries its eggs inside its back?",
+    "answer": "The Suriname toad! The eggs are placed on the mother's back, and her skin grows around them. Later, fully formed baby toads pop out through her skin.",
+    "didYouKnow": "These babies skip the swimming tadpole stage. They come out looking like tiny toads!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nationalgeographic.com/animals/article/surprising-ways-animals-give-birth-live-young"
+    }
+  },
+  {
+    "id": 1191,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🦇",
+    "hook": "Friends who share dinner!",
+    "question": "Do vampire bats help their friends?",
+    "answer": "Yes! If a bat doesn't find a meal, a friend may spit up some of its own blood dinner to share. Yuck, but kind!",
+    "didYouKnow": "Scientists let some bat friends go after they lived together in a lab. The bats stayed friends in the wild!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://stri.si.edu/node/22444"
+    }
+  },
+  {
+    "id": 1192,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🔦",
+    "hook": "A fish with its own fishing light!",
+    "question": "What makes an anglerfish's lure glow?",
+    "answer": "Tiny glowing bacteria live inside the lure on its head. The light draws curious animals close to the fish's big, toothy mouth.",
+    "didYouKnow": "The bacteria get food and a safe home, and the fish gets a night-light. Both sides win!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.whoi.edu/ocean-learning-hub/ocean-facts/anglerfish"
+    }
+  },
+  {
+    "id": 1193,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "💞",
+    "hook": "A fish that never lets go!",
+    "question": "Why does a male anglerfish bite his mate?",
+    "answer": "In some kinds of deep-sea anglerfish, a tiny male bites a much bigger female and hangs on. His body joins with hers, and he gets his food from her blood!",
+    "didYouKnow": "It's hard to find a mate in the huge, dark ocean, so staying attached makes sense.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.whoi.edu/ocean-learning-hub/ocean-facts/anglerfish"
+    }
+  },
+  {
+    "id": 1194,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🏃",
+    "hook": "America's four-legged race car!",
+    "question": "What is the fastest land animal in North America?",
+    "answer": "The pronghorn! It can run at about 50 miles per hour (80 kilometers per hour) and keep up a fast pace over long distances.",
+    "didYouKnow": "Some scientists think pronghorns got so fast because they once had to outrun cheetah-like cats that are now extinct.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://wgfd.wyo.gov/wyoming-wildlife/wyoming-wildlife-magazine/american-pronghorn-species-profile"
+    }
+  },
+  {
+    "id": 1195,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🍯",
+    "hook": "Follow that bird to the honey!",
+    "question": "Can a wild bird lead people to honey?",
+    "answer": "Yes! In parts of Africa, birds called honeyguides lead people to bee nests. The people take the honey, and the birds eat the leftover wax.",
+    "didYouKnow": "In Mozambique, honey hunters call the birds with a special sound: a trill and then a grunt.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.cam.ac.uk/stories/human-honeyguide-communication"
+    }
+  },
+  {
+    "id": 1196,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🍿",
+    "hook": "Who brought the popcorn?",
+    "question": "Which animal smells like buttered popcorn?",
+    "answer": "The binturong, also called a bearcat! In 2016, scientists found that its pee has the same chemical that gives fresh popcorn its smell.",
+    "didYouKnow": "A bearcat isn't a bear or a cat. It lives in the forests of Southeast Asia.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://today.duke.edu/2016/04/popcornscentedbinturong"
+    }
+  },
+  {
+    "id": 1197,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "👁️",
+    "hook": "Giant eyes on a tiny face!",
+    "question": "Why can't a tarsier roll its eyes?",
+    "answer": "A tarsier's eyes are so huge that they can't move in their sockets. To look around, it turns its whole head. It can twist its head 180 degrees to look straight behind it!",
+    "didYouKnow": "A tarsier's eyes are bigger than its brain!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://animaldiversity.org/accounts/Tarsius_tarsier"
+    }
+  },
+  {
+    "id": 1198,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🐜",
+    "hook": "Snap! Too fast to see!",
+    "question": "Which ant has the fastest jaws?",
+    "answer": "The Dracula ant! In 2018, scientists measured its jaws snapping at more than 200 miles per hour (320 kilometers per hour). That was the fastest animal movement on record.",
+    "didYouKnow": "The ant presses its jaws together and then lets one slide past the other, much like snapping your fingers.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://news.illinois.edu/dracula-ants-possess-fastest-known-animal-appendage-the-snap-jaw/"
+    }
+  },
+  {
+    "id": 1199,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🦈",
+    "hook": "A giant that eats tiny snacks!",
+    "question": "What is the biggest fish in the world?",
+    "answer": "The whale shark! A huge one from the Indian Ocean measured about 61.7 feet (18.8 meters), which is longer than a school bus. It eats tiny floating animals and small fish.",
+    "didYouKnow": "A whale shark still has rows and rows of tiny teeth, but it filters its food out of the water instead of biting it.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nhm.ac.uk/discover/whale-sharks-worlds-biggest-shark.html"
+    }
+  },
+  {
+    "id": 1200,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🏰",
+    "hook": "A home that breathes!",
+    "question": "How does fresh air get into a termite mound?",
+    "answer": "The sun warms the thin outer walls by day, and they cool at night. That makes air flow up and down through tunnels, so stale air gets pushed out. Scientists say the mound works a bit like a lung!",
+    "didYouKnow": "Termites are only about as big as a grain of rice, but their mounds can be taller than a person.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://seas.harvard.edu/news/how-termites-ventilate"
+    }
+  },
+  {
+    "id": 1201,
+    "category": "The Animal World",
+    "tags": [],
+    "emoji": "🐝",
+    "hook": "Bees are clever builders!",
+    "question": "Why do bees build honeycomb with six-sided cells?",
+    "answer": "Six-sided shapes fit together with no gaps. Circles would leave empty spaces between them. Hexagons also hold a lot of honey without using much wax.",
+    "didYouKnow": "A hexagon is any shape with six sides.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://askdruniverse.wsu.edu/2015/11/02/why-do-bees-make-hexagons/"
+    }
+  },
+  {
+    "id": 1202,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🚦",
+    "hook": "Red means stop since 1914!",
+    "question": "When did electric traffic lights come to American streets?",
+    "answer": "On August 5, 1914, a set of electric red and green lights began working at a busy corner in Cleveland, Ohio. They helped stop crashes between cars, wagons and people walking.",
+    "didYouKnow": "There was no yellow light yet. That idea came a few years later, in 1920.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://clevelandmagazine.com/in-the-cle/cle-myths-first-permanent-traffic-light"
+    }
+  },
+  {
+    "id": 1203,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "📖",
+    "hook": "A printed treasure from Korea!",
+    "question": "What is the oldest book printed with metal letters?",
+    "answer": "The oldest one we still have is a Korean book called Jikji. It was printed in 1377, more than 70 years before the famous Gutenberg Bible in Germany!",
+    "didYouKnow": "Each metal letter could be moved and used again to print a new page. That's called movable type.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://blogs.loc.gov/preservation/2023/05/jikji-gutenberg/"
+    }
+  },
+  {
+    "id": 1204,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🚇",
+    "hook": "A smoky ride under London!",
+    "question": "What was the first subway in the world?",
+    "answer": "It opened in London, England, in 1863. Steam engines pulled the trains, so engineers had to find ways to get the smoke out of the tunnels!",
+    "didYouKnow": "The first part of the line ran from Paddington to Farringdon. Trains still run there today.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://ltmuseum.co.uk/visit/museum-guide/worlds-first-underground"
+    }
+  },
+  {
+    "id": 1205,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🗺️",
+    "hook": "A road trip that made history!",
+    "question": "Who took the first long car trip?",
+    "answer": "Bertha Benz did! In August 1888, she drove about 66 miles (106 kilometers) across Germany with her two sons. Her husband, Carl, built the car, and she left him a note while he slept!",
+    "didYouKnow": "Bertha was going to visit her mother. The trip also helped show doubters that a car could be useful.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://nationalmotormuseum.org.uk/story-of-motoring/motoring-topics/international-womens-day-and-womens-history-month/bertha-benz/"
+    }
+  },
+  {
+    "id": 1206,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "⛽",
+    "hook": "Fill 'er up at the drugstore!",
+    "question": "Where did drivers buy fuel before gas stations?",
+    "answer": "Some bought it at a pharmacy! On her famous trip in 1888, Bertha Benz stopped at one in Wiesloch, Germany. She bought a cleaning liquid that could power her car.",
+    "didYouKnow": "That pharmacy is often called the world's first filling station.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://atlasobscura.com/places/stadtapotheke-wiesloch"
+    }
+  },
+  {
+    "id": 1207,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "📨",
+    "hook": "Tap, tap, message sent!",
+    "question": "What was the first long-distance telegraph message in America?",
+    "answer": "On May 24, 1844, Samuel Morse sent the words \"What hath God wrought?\" from Washington, D.C., to Baltimore. The message zipped along a wire as pulses of electricity.",
+    "didYouKnow": "The words come from the Bible. Annie Ellsworth, a friend's daughter, picked them.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.loc.gov/item/today-in-history/may-24/"
+    }
+  },
+  {
+    "id": 1208,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "➖",
+    "hook": "A secret language of beeps!",
+    "question": "What is Morse code?",
+    "answer": "It is a way to send words with dots and dashes. Each letter has its own pattern of short and long signals. People can send it with sounds, flashes of light or taps.",
+    "didYouKnow": "SOS, the signal for help, is dot-dot-dot, dash-dash-dash, dot-dot-dot.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.loc.gov/collections/samuel-morse-papers/articles-and-essays/invention-of-the-telegraph"
+    }
+  },
+  {
+    "id": 1209,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "📞",
+    "hook": "Come here, Mr. Watson!",
+    "question": "What did the inventor of the telephone say on the first call?",
+    "answer": "On March 10, 1876, Alexander Graham Bell said, \"Mr. Watson, come here, I want to see you.\" His helper, Thomas Watson, heard him from another room.",
+    "didYouKnow": "We know the words because Bell wrote them in his notebook. Watson remembered them just a little differently.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.loc.gov/collections/alexander-graham-bell-papers/articles-and-essays/collection-highlights/"
+    }
+  },
+  {
+    "id": 1210,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "⚓",
+    "hook": "Ahoy! Who's calling, please?",
+    "question": "Did people always say \"hello\" on the phone?",
+    "answer": "Alexander Graham Bell wanted people to answer with \"Ahoy!\" like sailors do. Thomas Edison liked \"Hello\" better, and that's the word that stuck.",
+    "didYouKnow": "Just think: you could be saying \"Ahoy, Grandma!\" today.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.npr.org/2005/03/19/3602515/telephone-tales-mr-watson-come-here-i-want-you"
+    }
+  },
+  {
+    "id": 1211,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🎮",
+    "hook": "Game night in 1972!",
+    "question": "What was the first video game console for the home?",
+    "answer": "The Magnavox Odyssey, which came out in 1972. You plugged it into a TV and moved dots of light around the screen. It grew out of a test machine called the \"Brown Box,\" made by Ralph Baer.",
+    "didYouKnow": "One of these early consoles is now kept at the Smithsonian's National Museum of American History.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.si.edu/object/magnavox-odyssey-video-game-unit-1972:nmah_1302004"
+    }
+  },
+  {
+    "id": 1212,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🚁",
+    "hook": "From a windy beach to Mars!",
+    "question": "What piece of an old airplane went to Mars?",
+    "answer": "A tiny piece of cloth from the Wright brothers' first airplane! NASA tucked it under the solar panel of Ingenuity, the little helicopter that flew on Mars.",
+    "didYouKnow": "The cloth came from the wing of the famous 1903 Wright Flyer.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.jpl.nasa.gov/images/pia24434-the-wright-brothers/"
+    }
+  },
+  {
+    "id": 1213,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🏈",
+    "hook": "As long as a football field!",
+    "question": "How big is the International Space Station?",
+    "answer": "It is 356 feet (109 meters) from end to end. That's just about as long as an American football field with its end zones!",
+    "didYouKnow": "It was too big to launch all at once, so astronauts put it together piece by piece in space.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+    }
+  },
+  {
+    "id": 1214,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🧑‍🚀",
+    "hook": "Somebody's home in space!",
+    "question": "How long have people been living in space?",
+    "answer": "Astronauts have been living on the International Space Station without a break since November 2000. As one crew heads home, another crew stays behind.",
+    "didYouKnow": "If you were born after 2000, there have been people in space for your whole life!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+    }
+  },
+  {
+    "id": 1215,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "💧",
+    "hook": "A train that drips clean water!",
+    "question": "How far can a hydrogen train go without refueling?",
+    "answer": "In March 2024, a test train in Colorado went about 1,742 miles (2,804 kilometers) on one fill-up! Its fuel cells turn hydrogen into electricity.",
+    "didYouKnow": "A fuel cell doesn't make smoke. The main thing that comes out is water!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://guinnessworldrecords.com/world-records/763620-longest-distance-by-a-prototype-hydrogen-fuel-cell-electric-multiple-unit-train-w"
+    }
+  },
+  {
+    "id": 1216,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🚄",
+    "hook": "Zoom! There goes a floating train!",
+    "question": "How fast is the fastest train?",
+    "answer": "In April 2015, a Japanese maglev train reached about 375 miles per hour (603 kilometers per hour) on a test track. Maglev trains float above their track, held up by magnets.",
+    "didYouKnow": "The test broke the train's old record of 361 miles per hour (581 kilometers per hour).",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.cbc.ca/news/technology/maglev-train-breaks-speed-record-1.3041864"
+    }
+  },
+  {
+    "id": 1217,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🌀",
+    "hook": "A windmill as tall as a skyscraper!",
+    "question": "How big can a wind turbine get?",
+    "answer": "In 2025, a company in China was testing one whose spinning blades sweep a circle about 1,017 feet (310 meters) wide. That's longer than three football fields end to end!",
+    "didYouKnow": "The middle of the turbine sits about 606 feet (185 meters) above the ground.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.offshore-mag.com/renewable-energy/news/55294623/dongfang-electric-company-china-tests-worlds-largest-offshore-wind-turbine"
+    }
+  },
+  {
+    "id": 1218,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "👓",
+    "hook": "Specs without any arms!",
+    "question": "When were eyeglasses invented?",
+    "answer": "People in Italy were using them by the late 1200s. The first ones had no arms to go over your ears, so people had to hold them up to their faces!",
+    "didYouKnow": "Nobody knows for sure who made the first pair.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.zeiss.com/vision-care/us/eye-health-and-care/understanding-vision/the-history-of-glasses.html"
+    }
+  },
+  {
+    "id": 1219,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "📏",
+    "hook": "A tiny slice of time, in wire!",
+    "question": "How did Grace Hopper show people a nanosecond?",
+    "answer": "She handed out pieces of wire about 11.8 inches (30 centimeters) long. That's how far an electric signal can travel in one nanosecond, which is a billionth of a second!",
+    "didYouKnow": "The wires helped people see why computer parts need to be close together.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://si.edu/es/object/nanoseconds-associated-grace-hopper:nmah_692464"
+    }
+  },
+  {
+    "id": 1220,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🗣️",
+    "hook": "Teaching computers to understand us!",
+    "question": "How did Grace Hopper make computers easier to use?",
+    "answer": "Early programmers had to write in number codes. In 1952, she built one of the first compilers, a program that turns human-friendly instructions into code a computer can use.",
+    "didYouKnow": "Hopper was also a rear admiral in the U.S. Navy.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://president.yale.edu/biography-grace-murray-hopper"
+    }
+  },
+  {
+    "id": 1221,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "💡",
+    "hook": "A brighter idea for light bulbs!",
+    "question": "Who made light bulbs last longer?",
+    "answer": "Lewis Latimer did! He found a better way to make the thin carbon thread that glows inside a bulb. That helped make electric light cheap enough for more people to use.",
+    "didYouKnow": "Latimer also made the drawings for Alexander Graham Bell's first telephone patent.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.invent.org/inductees/lewis-latimer"
+    }
+  },
+  {
+    "id": 1222,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🎞️",
+    "hook": "A trick made of still pictures!",
+    "question": "How does a video show things moving?",
+    "answer": "A video is really lots of still pictures shown one after another, very fast. Each picture is a little different from the last. Your brain blends them, so you see smooth motion!",
+    "didYouKnow": "A flip book works the same way. Draw a stick figure on the corner of each page and flip!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1223,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "☁️",
+    "hook": "Not the fluffy kind of cloud!",
+    "question": "What is \"the cloud\" on a computer?",
+    "answer": "It's not in the sky! The cloud means big computers in other places that store your photos and files. You reach them over the internet.",
+    "didYouKnow": "These computers sit in huge buildings called data centers.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1224,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🪜",
+    "hook": "Stairs that go round and round!",
+    "question": "Where do escalator steps go when they reach the top?",
+    "answer": "They fold flat, slide under the floor and travel back down underneath. The steps are joined in a big loop pulled by a motor, so the same steps come around again.",
+    "didYouKnow": "Stay safe by holding the handrail and keeping shoelaces away from the edges.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1225,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🫛",
+    "hook": "A garden full of clues!",
+    "question": "How did pea plants help us learn about families?",
+    "answer": "In the 1800s, a monk named Gregor Mendel grew thousands of pea plants. He tracked seven features, such as flower color, and saw how they passed from parents to their young. That helped start the science of genes.",
+    "didYouKnow": "Few people noticed his work at first. Scientists found it again in 1900.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://openstax.org/books/concepts-biology/pages/8-1-mendels-experiments"
+    }
+  },
+  {
+    "id": 1226,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🌊",
+    "hook": "One plant, 112 miles long!",
+    "question": "What may be the biggest plant on Earth?",
+    "answer": "In 2022, scientists found that a huge seagrass meadow in Shark Bay, Australia, is all one plant! It stretches about 112 miles (180 kilometers).",
+    "didYouKnow": "It spread by growing new shoots of itself for at least 4,500 years. There could be an even bigger one out there!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.uwa.edu.au/news/Article/2022/June/Largest-known-plant-on-earth-discovered-at-Shark-Bay-and-its-4500-years-old"
+    }
+  },
+  {
+    "id": 1227,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "👻",
+    "hook": "A spooky plant in the woods!",
+    "question": "Why is the ghost pipe plant white?",
+    "answer": "It has no chlorophyll, the green stuff that helps plants make food from sunlight. Instead, it takes its food from fungi that are connected to tree roots.",
+    "didYouKnow": "Because it doesn't need sunlight, it can grow in very dark, shady woods.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.fs.usda.gov/wildflowers/plant-of-the-week/monotropa_uniflora.shtml"
+    }
+  },
+  {
+    "id": 1228,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "📜",
+    "hook": "Homework on a plant!",
+    "question": "How did ancient Egyptians make paper?",
+    "answer": "They used a tall water plant called papyrus. They cut the inside of the stalk into thin strips, laid the strips in two crossing layers, and then pressed and dried them.",
+    "didYouKnow": "The plant can grow about 13 feet (4 meters) tall. The word \"paper\" comes from \"papyrus\"!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.metmuseum.org/en/essays/papyrus-making-in-egypt"
+    }
+  },
+  {
+    "id": 1229,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🦇",
+    "hook": "Flowers that wait up for bats!",
+    "question": "Which plants need bats to pollinate them?",
+    "answer": "Saguaro cacti and agave plants get a lot of help from bats! Bats sip the sweet nectar at night and carry pollen from flower to flower on their fur.",
+    "didYouKnow": "Flowers that bats visit often open at night and are pale, so they're easier to find in the dark.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.fs.usda.gov/wildflowers/pollinators/animals/bats.shtml"
+    }
+  },
+  {
+    "id": 1230,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🆘",
+    "hook": "A plant that calls for backup!",
+    "question": "How does corn call for help?",
+    "answer": "When hungry pests attack, a corn plant gives off smells into the air. The smells attract other insects that hunt those pests. It's like calling for bodyguards!",
+    "didYouKnow": "Some of these smells are a lot like fresh-cut grass.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.ars.usda.gov/is/pr/2004/040326.htm"
+    }
+  },
+  {
+    "id": 1231,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "👖",
+    "hook": "Green leaves, blue jeans!",
+    "question": "Which plant made blue jeans blue?",
+    "answer": "Indigo! Its leaves are green, but people soak them so they break down, and that makes a blue dye. When the wet cloth meets the air, it turns from green to blue.",
+    "didYouKnow": "Most jeans today get their blue from dye made in a factory.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://cornellbotanicgardens.org/indigo-plant-of-culture-and-color"
+    }
+  },
+  {
+    "id": 1232,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "❤️",
+    "hook": "Red from under the ground!",
+    "question": "How did people make red dye from roots?",
+    "answer": "They dug up a plant called madder. Its roots are full of red color, and people have used it to dye cloth for a very long time.",
+    "didYouKnow": "French soldiers once wore bright trousers dyed red with madder.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://thebiologist.rsb.org.uk/biologist-features/to-dye-for"
+    }
+  },
+  {
+    "id": 1233,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🌰",
+    "hook": "A year when acorns go wild!",
+    "question": "Why do oak trees drop tons of acorns some years?",
+    "answer": "Every few years, oaks make a giant crop all at once. It's called a mast year. There are too many acorns for the animals to eat, so some are left to grow into trees.",
+    "didYouKnow": "In a mast year, one huge oak can drop as many as 10,000 acorns!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.massaudubon.org/news/latest/about-those-acorns"
+    }
+  },
+  {
+    "id": 1234,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🚽",
+    "hook": "A plant that works as a toilet!",
+    "question": "Which plant eats tree shrew poop?",
+    "answer": "A pitcher plant from Borneo called Nepenthes lowii! Tree shrews sit on it to lick a sweet treat from its lid, and they poop into the pitcher. The plant uses the poop as food.",
+    "didYouKnow": "Another pitcher plant in Borneo gets its poop from bats that sleep inside.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3115346"
+    }
+  },
+  {
+    "id": 1235,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🌵",
+    "hook": "A cactus as tall as a building!",
+    "question": "How tall can a saguaro cactus grow?",
+    "answer": "An average grown-up saguaro is around 40 feet (12 meters) tall. The tallest ever measured was more than 78 feet (24 meters)!",
+    "didYouKnow": "Saguaros grow in the Sonoran Desert, in Arizona and Mexico.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nps.gov/orpi/learn/nature/saguaro-cactus.htm"
+    }
+  },
+  {
+    "id": 1236,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🪗",
+    "hook": "A cactus that stretches like an accordion!",
+    "question": "Why does a saguaro cactus have folds?",
+    "answer": "The folds, called pleats, let it swell up when it rains. The cactus soaks up water and holds it in spongy tissue inside. In dry times, it uses the water and shrinks again.",
+    "didYouKnow": "You can tell how thirsty a saguaro is by looking at how deep its folds are.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nps.gov/sagu/learn/nature/saguaro.htm"
+    }
+  },
+  {
+    "id": 1237,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🦋",
+    "hook": "Fake eggs fool a butterfly!",
+    "question": "Why do some passion vines grow fake eggs?",
+    "answer": "Some butterflies lay eggs only on passion vines, and the caterpillars eat the leaves. The vine grows little yellow bumps that look like eggs. A butterfly sees them, thinks the spot is taken and flies away!",
+    "didYouKnow": "Butterflies avoid leaves with eggs because their caterpillars might be eaten by the ones that hatch first.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.scientificamerican.com/article/the-coevolution-of-a-butterfly-and/"
+    }
+  },
+  {
+    "id": 1238,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🎭",
+    "hook": "A vine that wears disguises!",
+    "question": "Which plant can copy other plants' leaves?",
+    "answer": "A vine from Chile called Boquila trifoliolata! Its leaves can change their size, shape and color to match the plant it's climbing on.",
+    "didYouKnow": "Scientists still aren't sure how the vine knows what to copy.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nature.com/articles/509010c"
+    }
+  },
+  {
+    "id": 1239,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🍬",
+    "hook": "Sweet stuff from tall grass!",
+    "question": "Where does sugar come from?",
+    "answer": "Most sugar comes from sugarcane, a giant grass that grows in warm places. About 20 percent of the world's sugar comes from sugar beets, which are pale root vegetables.",
+    "didYouKnow": "Workers squeeze the sweet juice out of the cane and boil it until sugar crystals form.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://agriculture.ec.europa.eu/farming/crops/sugar_en"
+    }
+  },
+  {
+    "id": 1240,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🧥",
+    "hook": "A tree's tough winter coat!",
+    "question": "What does tree bark do?",
+    "answer": "Bark protects a tree a bit like skin protects you. It helps keep out bugs, germs, heat and cold, and it stops the tree from drying out.",
+    "didYouKnow": "Just under the bark are tiny tubes that carry sugary food from the leaves to the rest of the tree.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1241,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🫘",
+    "hook": "A baby plant with a packed lunch!",
+    "question": "What is inside a seed?",
+    "answer": "A seed holds a tiny baby plant and some stored food. A tough coat protects them both. The baby plant eats the stored food until it can grow leaves of its own.",
+    "didYouKnow": "Soak a dry bean overnight and gently split it open. You can see the tiny plant inside!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1242,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🥀",
+    "hook": "A droopy plant needs a drink!",
+    "question": "Why do plants wilt when they're thirsty?",
+    "answer": "Water fills a plant's cells and pushes on their walls, which keeps the plant stiff. Without enough water, the cells go soft, like a balloon losing air. Then the plant droops.",
+    "didYouKnow": "Water it in time, and many wilted plants will stand back up.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1243,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🍂",
+    "hook": "Trees packing up for winter!",
+    "question": "Why do some trees drop their leaves in fall?",
+    "answer": "Leaves lose a lot of water, and in winter, frozen soil makes water hard to get. So the tree seals off each leaf stem and lets the leaf fall.",
+    "didYouKnow": "Bare branches also catch less heavy snow, so they are less likely to break.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1244,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🧅",
+    "hook": "A vegetable made of leaves!",
+    "question": "What are the layers of an onion?",
+    "answer": "They're leaves! An onion is a bulb, which is a short stem wrapped in thick leaves that store food underground. The plant uses that food to grow the next year.",
+    "didYouKnow": "Tulips and daffodils grow from bulbs too. Don't eat those, because they can make you sick!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1245,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🫚",
+    "hook": "Is it really a root?",
+    "question": "Is ginger a root?",
+    "answer": "No, even though many people call it one! The knobby part we eat is a stem that grows sideways underground. It's called a rhizome.",
+    "didYouKnow": "New shoots can sprout from the bumps on a piece of ginger.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1246,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🗓️",
+    "hook": "One summer or many years?",
+    "question": "What is the difference between annual and perennial plants?",
+    "answer": "An annual plant lives for just one growing season. It sprouts, blooms, makes seeds and dies. A perennial plant lives for years and often grows back each spring.",
+    "didYouKnow": "Marigolds are often grown as annuals, and peonies are perennials.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1247,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🥕",
+    "hook": "The hidden half of a plant!",
+    "question": "What do roots do?",
+    "answer": "Roots hold a plant in the ground so it doesn't tip over. They also soak up water and minerals from the soil. Tiny root hairs help them reach even more water.",
+    "didYouKnow": "Some roots store food too. When you eat a carrot, you're eating a root!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1248,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🍃",
+    "hook": "Nature's little solar panels!",
+    "question": "Why are most leaves flat and thin?",
+    "answer": "A flat leaf can catch lots of sunlight, which the plant needs to make food. Being thin lets air and light reach the parts inside.",
+    "didYouKnow": "In deserts, many plants have small leaves or no leaves at all, which helps them save water.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1249,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🍯",
+    "hook": "A tree's sticky juice!",
+    "question": "What is tree sap?",
+    "answer": "Sap is the watery liquid that moves through a tree. Some of it carries water and minerals up from the roots. Some of it carries sugar down from the leaves.",
+    "didYouKnow": "The thick, sticky stuff on a pine tree is something else. It's called resin, and it helps seal the tree's cuts.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1250,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🦷",
+    "hook": "Strong stuff, but be careful!",
+    "question": "Can a chipped tooth grow back?",
+    "answer": "No. The hard outside of a tooth, called enamel, has no living cells, so it can't fix itself the way skin or bone can. That's why dentists repair chips.",
+    "didYouKnow": "Your spit does help a little! It carries minerals that can make weak spots in enamel stronger.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7076334"
+    }
+  },
+  {
+    "id": 1251,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🦴",
+    "hook": "Your legs have super-strong bones!",
+    "question": "How strong is your thighbone?",
+    "answer": "Very strong! The thighbone, or femur, of an average grown-up can hold up to about 30 times that person's weight when it's pressed from end to end.",
+    "didYouKnow": "Bones can still break if they are bent or twisted hard, so wear your helmet and pads!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://openoregon.pressbooks.pub/bodyphysics/chapter/stress-and-strain-on-the-body/"
+    }
+  },
+  {
+    "id": 1252,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "👂",
+    "hook": "A tiny guard inside your ear!",
+    "question": "What does the smallest muscle in your body do?",
+    "answer": "It's called the stapedius, and it's inside your ear. It pulls on a tiny bone to help protect your hearing when there's a loud sound.",
+    "didYouKnow": "It can't react quickly enough for a sudden bang, so cover your ears or wear ear protection around loud noises.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.kenhub.com/en/library/anatomy/stapedius-muscle"
+    }
+  },
+  {
+    "id": 1253,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🥱",
+    "hook": "A muscle that won't let go!",
+    "question": "What is a muscle cramp?",
+    "answer": "A cramp happens when a muscle squeezes tight and doesn't relax. It can hurt! It may happen when you are tired or haven't had enough to drink.",
+    "didYouKnow": "Gently stretching or rubbing the sore spot often helps.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1254,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "😬",
+    "hook": "Clogged-up skin spots!",
+    "question": "What is a pimple?",
+    "answer": "Your skin has tiny holes called pores that let oil out. If oil and dead skin plug a pore, germs can grow inside. The spot gets red and puffy, and that's a pimple.",
+    "didYouKnow": "Don't pop pimples! Squeezing can push germs deeper and leave a mark.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1255,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "💅",
+    "hook": "Built-in tools on your fingertips!",
+    "question": "Why do we have fingernails?",
+    "answer": "Nails protect the soft ends of your fingers. They also help you scratch an itch, peel a sticker and pick up tiny things.",
+    "didYouKnow": "Monkeys and apes have flat nails like ours too, but dogs and cats have claws.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1256,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "👁️‍🗨️",
+    "hook": "A bruise around your eye!",
+    "question": "What causes a black eye?",
+    "answer": "A bump on the face can break tiny blood vessels under the skin. Blood leaks out and pools in the soft, thin skin around the eye, so it looks dark.",
+    "didYouKnow": "A cold cloth can help with swelling. Tell a grown-up, and see a doctor if it hurts to look around or things look blurry.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1257,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "❄️",
+    "hook": "Flakes that aren't snow!",
+    "question": "What is dandruff?",
+    "answer": "Dandruff is bits of dry, dead skin that flake off your head. Skin on your scalp is replaced all the time, but sometimes it comes off in bigger clumps you can see.",
+    "didYouKnow": "Dandruff isn't catching, so you can't get it from a friend.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1258,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "👶",
+    "hook": "Drip, drip, drool!",
+    "question": "Why do babies drool so much?",
+    "answer": "Babies make plenty of spit, but they are still learning to swallow it well. They also don't have front teeth to help hold it in. So out it drips!",
+    "didYouKnow": "Babies often drool even more when new teeth are coming in.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1259,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "👅",
+    "hook": "A muscle that helps you talk!",
+    "question": "What does your tongue do besides taste?",
+    "answer": "It pushes food around your mouth so you can chew and swallow. It also helps you shape sounds. Try saying \"la la la\" without moving your tongue!",
+    "didYouKnow": "Your tongue is made of a group of muscles that can stretch, curl and point.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1260,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🔭",
+    "hook": "A peek at the baby universe!",
+    "question": "What is the most distant galaxy ever seen?",
+    "answer": "As of December 2026, it's a galaxy called MoM-z14. The James Webb Space Telescope saw it as it looked just 280 million years after the big bang, when the universe was very young.",
+    "didYouKnow": "Scientists expect Webb to find even more distant galaxies.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.stsci.edu/contents/news-releases/2026/news-2026-107"
+    }
+  },
+  {
+    "id": 1261,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🛰️",
+    "hook": "On the way to an icy moon!",
+    "question": "Where is NASA's Europa Clipper going?",
+    "answer": "It's on its way to Jupiter to study Europa, a moon that may hide an ocean under its ice. It launched on October 14, 2024, and it should reach Jupiter in April 2030.",
+    "didYouKnow": "With its solar panels open, the spacecraft is more than 100 feet (30.5 meters) wide. That's longer than a basketball court!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://science.nasa.gov/blogs/europa-clipper/2024/10/14/solar-arrays-on-nasas-europa-clipper-fully-deployed-in-space-2"
+    }
+  },
+  {
+    "id": 1262,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "⬇️",
+    "hook": "The lowest beach in the world!",
+    "question": "What is the lowest place on dry land?",
+    "answer": "It's the shore of the Dead Sea, between Israel and Jordan. It is more than 1,300 feet (400 meters) below the level of the ocean!",
+    "didYouKnow": "The lowest point keeps getting lower because the Dead Sea is slowly shrinking.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.livescience.com/planet-earth/geology/whats-earths-lowest-point-on-land"
+    }
+  },
+  {
+    "id": 1263,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🔄",
+    "hook": "Falling around and around!",
+    "question": "What is an orbit?",
+    "answer": "An orbit is the path one thing takes around another in space. Earth orbits the Sun, and the Moon orbits Earth. Gravity pulls them in while they speed sideways, so they keep going around.",
+    "didYouKnow": "Most planets' orbits are not perfect circles. They are slightly stretched ovals.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1264,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🗾",
+    "hook": "Land with water on three sides!",
+    "question": "What is a peninsula?",
+    "answer": "A peninsula is a piece of land that sticks out into the water. It has water on most sides, but it's still joined to bigger land. Florida is a famous one!",
+    "didYouKnow": "The word comes from Latin words that mean \"almost an island.\"",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1265,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "💦",
+    "hook": "How a river learns to jump!",
+    "question": "How do waterfalls form?",
+    "answer": "Many form where a river flows from hard rock onto soft rock. The water wears away the soft rock faster, which makes a step. The step grows, and the river tumbles over it.",
+    "didYouKnow": "The falling water keeps wearing away the rock, so many waterfalls slowly move upstream.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1266,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "⛰️",
+    "hook": "When a hillside lets go!",
+    "question": "What causes a landslide?",
+    "answer": "A landslide is rock and soil sliding down a slope. Heavy rain can make the ground heavy and slippery. Earthquakes can also shake a hillside loose.",
+    "didYouKnow": "Plant roots help hold soil in place, so hills covered with trees are often steadier.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1267,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🐸",
+    "hook": "Land that acts like a sponge!",
+    "question": "What is a wetland?",
+    "answer": "A wetland is land that's covered or soaked with water for much of the year. Swamps, marshes and bogs are all wetlands. They are home to frogs, birds, fish and lots of bugs!",
+    "didYouKnow": "Wetlands soak up extra water in storms, which helps prevent floods.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1268,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🏞️",
+    "hook": "A valley's shape tells a story!",
+    "question": "Why are some valleys shaped like a V and others like a U?",
+    "answer": "Rivers cut down into the land and make V-shaped valleys. Glaciers are wide and heavy, so they scrape out valleys with flat bottoms and steep sides, like a U.",
+    "didYouKnow": "Yosemite Valley in California is a famous U-shaped valley shaped by ice.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1269,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "💜",
+    "hook": "A teenager's colorful mistake!",
+    "question": "How did a teenager invent a purple dye by accident?",
+    "answer": "In 1856, 18-year-old William Perkin was trying to make a medicine for malaria. He got a dark goo instead, and it turned cloth bright purple! The color became known as mauve.",
+    "didYouKnow": "He opened a factory to make his dye the very next year.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://edu.rsc.org/feature/a-forgotten-anniversary/2020083.article"
+    }
+  },
+  {
+    "id": 1270,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🐌",
+    "hook": "Purple fit for a king!",
+    "question": "Why did only the rich wear purple long ago?",
+    "answer": "A famous purple dye called Tyrian purple came from sea snails. It took thousands of snails to make just a little dye, so purple cloth cost a fortune!",
+    "didYouKnow": "Making the dye was a stinky job. The snails smelled terrible!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://utmsi.utexas.edu/science-and-the-sea/radio-program/royal-colors/"
+    }
+  },
+  {
+    "id": 1271,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🎱",
+    "hook": "Click, clack, back and forth!",
+    "question": "How does a Newton's cradle work?",
+    "answer": "It's a row of metal balls hanging on strings. When one end ball swings down and hits the row, the push travels through the middle balls. The ball at the other end pops out!",
+    "didYouKnow": "Lift two balls and let go, and two balls will swing out on the other side.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1272,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🥄",
+    "hook": "You're upside down in there!",
+    "question": "Why does a spoon flip your reflection upside down?",
+    "answer": "The inside of a spoon curves in like a bowl. Light from the top of your face bounces down, and light from your chin bounces up. That turns the picture over!",
+    "didYouKnow": "Now flip the spoon and look at the back. You're right side up again!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1273,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🖊️",
+    "hook": "A tiny ball that rolls out ink!",
+    "question": "How does a ballpoint pen write?",
+    "answer": "There's a tiny metal ball in the tip. As you write, the ball rolls, picks up sticky ink from inside the pen and spreads it on the paper.",
+    "didYouKnow": "Without the rolling ball, the ink would dry up inside or leak all over your page.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1274,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "✂️",
+    "hook": "Two levers that snip!",
+    "question": "How do scissors cut paper?",
+    "answer": "Scissors are two levers joined in the middle. When you squeeze the handles, the sharp edges slide past each other and push the paper in opposite ways until it splits.",
+    "didYouKnow": "Thick things are easier to cut close to the middle of the scissors than at the tips.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1275,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🍾",
+    "hook": "A stopper that won't sink!",
+    "question": "Why does a cork float?",
+    "answer": "A cork is full of tiny pockets of air. That makes it very light for its size, much lighter than the same amount of water. So the water pushes it up.",
+    "didYouKnow": "Push a cork underwater and let go. It pops right back up!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1276,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🕳️",
+    "hook": "A lid that can't fall in!",
+    "question": "Why are manhole covers round?",
+    "answer": "A round cover can't fall through its own round hole, no matter how you turn it. A square one could slip in if you tipped it on its corner.",
+    "didYouKnow": "Round covers are also easier to move, because workers can roll them.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 1277,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🚲",
+    "hook": "Air that gives you a smooth ride!",
+    "question": "Why are bike tires filled with air?",
+    "answer": "Air can be squeezed, so the tire works like a cushion. When you hit a bump, the air squishes a little and then springs back, which makes the ride softer.",
+    "didYouKnow": "If a tire is low on air, more of it presses on the ground, and it's harder to pedal.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
   }
 ]
