@@ -55,9 +55,9 @@
     "didYouKnow": "The National Park Service has said a giant saguaro cactus may soak up as much as 200 gallons of water from a single rainfall!",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "note": "'Over 200 gallons' overstated; the usual figure is 'as much as 200'.",
-      "source": "https://www.npshistory.com/publications/sagu/brochures/1994.pdf"
+      "source": "https://pocketmaps.icoat.de/nps/brochure/nps-sagu-brochure"
     }
   },
   {
@@ -247,12 +247,12 @@
     "hook": "Why are pet axolotls pink while wild ones are dark?",
     "question": "Why are so many aquarium axolotls pale pink with black eyes?",
     "answer": "Pink axolotls with dark eyes have a genetic trait called leucism, which prevents dark pigment cells (melanophores) from migrating across their skin during embryonic development—whereas wild axolotls are dark olive-brown with gold speckles for camouflage.",
-    "didYouKnow": "The first 34 live axolotls shipped from Mexico to Paris in the 1860s included a single white one—an ancestor of the pale axolotls later bred in labs!",
+    "didYouKnow": "The first 34 living axolotls brought from Mexico to Europe arrived in 1864!",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "Narrowed to what the historical record supports: 33 dark animals and one white.",
-      "source": "https://link.springer.com/article/10.1007/s40656-020-00352-9"
+      "date": "2026-12-29",
+      "note": "Removed a detail that could not be confirmed.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/35602604/"
     }
   },
   {
@@ -281,12 +281,12 @@
     "hook": "Tumors are rarely seen!",
     "question": "Do axolotls get cancer?",
     "answer": "Tumors are rarely reported in axolotls, and scientists suspect the same careful control of cell growth that powers regeneration may help. How resistant they really are is still being studied.",
-    "didYouKnow": "In lab studies, extracts from axolotl egg cells have slowed the growth of some human tumor cells!",
+    "didYouKnow": "In lab studies, extracts made from amphibian egg cells slowed the growth of some breast cancer cells!",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "The popular '1,000 times more resistant' figure lacks solid evidence, and the mechanism was stated as settled.",
-      "source": "https://www.preprints.org/manuscript/202601.1486"
+      "date": "2026-12-29",
+      "note": "Matched to what the study says.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/21232089/"
     }
   },
   {
@@ -465,11 +465,13 @@
     "emoji": "❄️",
     "hook": "Chilly highland waters keep them happy!",
     "question": "Why do axolotls prefer cold water instead of tropical temperatures?",
-    "answer": "Because Lake Xochimilco sits over 7,300 feet (2,240 meters) above sea level in central Mexico, axolotls evolved in cool mountain-fed waters and thrive best between 60°F and 64°F (16°C–18°C).",
-    "didYouKnow": "Water warmer than 74°F (23°C) stresses an axolotl's immune system and lowers dissolved oxygen, making chillers or cooling fans essential in warm rooms!",
+    "answer": "Wild axolotls come from Lake Xochimilco, high up in central Mexico, where the water rarely gets warmer than 68°F (20°C). In a tank, anywhere from about 57°F to 72°F (14°C to 22°C) is reasonable for adults.",
+    "didYouKnow": "In winter, the water in Xochimilco can drop to about 43°F (6°C)!",
     "review": {
-      "status": "reviewed",
-      "date": "2026-12-28"
+      "status": "corrected",
+      "date": "2026-12-29",
+      "note": "Temperatures matched to a source.",
+      "source": "https://caudata.org/cc/species/Ambystoma/A_mexicanum.shtml"
     }
   },
   {
@@ -519,8 +521,9 @@
     "didYouKnow": "Axolotl eggs usually hatch in about two to three weeks, and you can watch tiny gills and heartbeats form through the clear jelly!",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "Hatching usually takes longer than the stated 10 to 14 days."
+      "date": "2026-12-29",
+      "note": "Hatching usually takes longer than the stated 10 to 14 days.",
+      "source": "https://b2b-ca.vwr.com/www.boreal.com/images/Axolotls.pdf"
     }
   },
   {
@@ -770,11 +773,12 @@
     "hook": "Cold-blooded ectotherms!",
     "question": "How does water temperature control an axolotl's appetite and metabolism?",
     "answer": "Axolotls are ectotherms, so their body temperature follows the water around them. They digest food faster in mild water and slow down when it gets cold.",
-    "didYouKnow": "In very cold water around 50°F (10°C), an axolotl may only need to eat once or twice a week!",
+    "didYouKnow": "Even at a mild 72°F (22°C), an adult axolotl may only need to eat every two or three days!",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "Xochimilco's waters do not normally turn icy."
+      "date": "2026-12-29",
+      "note": "Swapped an unsourced number for a sourced one.",
+      "source": "https://caudata.org/cc/species/Ambystoma/A_mexicanum.shtml"
     }
   },
   {
@@ -883,11 +887,12 @@
     "emoji": "🧪",
     "hook": "Crystal-clear eggs let scientists watch life begin!",
     "question": "Why are axolotl eggs ideal for studying how embryos form organs?",
-    "answer": "Axolotl eggs are large (about 2 millimeters wide) and encased in transparent jelly rather than hidden inside a shell or womb, allowing microscopes to film neural tube folding and limb bud growth in real time.",
+    "answer": "Axolotl eggs are large and encased in transparent jelly rather than hidden inside a shell or womb, allowing microscopes to film neural tube folding and limb bud growth in real time.",
     "didYouKnow": "Within just a few days of fertilization, you can see the tiny embryo's neural folds zip shut to form its future brain and spinal cord!",
     "review": {
-      "status": "reviewed",
-      "date": "2026-12-28"
+      "status": "corrected",
+      "date": "2026-12-29",
+      "note": "Removed an unsourced number."
     }
   },
   {
@@ -1069,11 +1074,13 @@
     "emoji": "🐟",
     "hook": "Why invasive fish threaten wild axolotls!",
     "question": "How did introducing carp and tilapia harm Lake Xochimilco's axolotls?",
-    "answer": "In the 1970s and 1980s, non-native common carp and Nile tilapia were stocked into Xochimilco for fisheries; those fish rapidly multiplied, uprooted aquatic plants, muddied the water, and devoured axolotl eggs and larvae.",
+    "answer": "Non-native carp and tilapia were stocked into Xochimilco for fisheries; those fish rapidly multiplied, uprooted aquatic plants, muddied the water, and devoured axolotl eggs and larvae.",
     "didYouKnow": "Conservation teams now install fine-mesh gates on restored chinampa canals to keep invasive fish out while letting clean spring water flow through!",
     "review": {
-      "status": "reviewed",
-      "date": "2026-12-28"
+      "status": "corrected",
+      "date": "2026-12-29",
+      "note": "Removed unsourced dates.",
+      "source": "https://en.wikipedia.org/wiki/Axolotl"
     }
   },
   {
@@ -1423,10 +1430,12 @@
     "hook": "Science hiding in plain sight!",
     "question": "Why does salt melt ice on winter sidewalks?",
     "answer": "Dissolved sodium and chloride ions get between water molecules, lowering water's freezing point so ice melts even below 32°F (0°C).",
-    "didYouKnow": "Ocean water freezes around 28.4°F (-2°C) because of its natural 3.5% salt content.",
+    "didYouKnow": "Ocean water freezes around 28°F (-2°C) because of its natural 3.5% salt content.",
     "review": {
-      "status": "reviewed",
-      "date": "2026-12-28"
+      "status": "corrected",
+      "date": "2026-12-29",
+      "note": "Matched to the source.",
+      "source": "https://en.wikipedia.org/wiki/Seawater"
     }
   },
   {
@@ -1585,7 +1594,8 @@
     "didYouKnow": "Some lotus seeds have sprouted after lying dormant for more than 1,000 years!",
     "review": {
       "status": "reviewed",
-      "date": "2026-12-28"
+      "date": "2026-12-29",
+      "source": "https://en.wikipedia.org/wiki/Nelumbo_nucifera"
     }
   },
   {
@@ -1642,8 +1652,9 @@
     "didYouKnow": "Scientists estimate that a little brown bat can catch hundreds of tiny insects in one hour.",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "The '1,000 per hour' figure is an extrapolation from lab conditions, not a field count."
+      "date": "2026-12-29",
+      "note": "The '1,000 per hour' figure is an extrapolation from lab conditions, not a field count.",
+      "source": "https://www.fws.gov/story/Alaska-little-brown-bats"
     }
   },
   {
@@ -1872,7 +1883,8 @@
     "didYouKnow": "When the Sun and Moon align during full and new moons, extra-high 'spring tides' occur.",
     "review": {
       "status": "reviewed",
-      "date": "2026-12-28"
+      "date": "2026-12-29",
+      "source": "https://en.wikipedia.org/wiki/Tide"
     }
   },
   {
@@ -2038,8 +2050,9 @@
     "didYouKnow": "NASA's Mars rovers use self-driving software to avoid hazards because radio signals take roughly 3 to 22 minutes to travel between Earth and Mars.",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "Delay varies with distance and can exceed 20 minutes."
+      "date": "2026-12-29",
+      "note": "Delay varies with distance and can exceed 20 minutes.",
+      "source": "https://science.nasa.gov/?p=434038"
     }
   },
   {
@@ -2069,8 +2082,9 @@
     "didYouKnow": "In 2014, astronauts on the International Space Station 3D-printed a working ratchet wrench from a design sent up from Earth!",
     "review": {
       "status": "corrected",
-      "date": "2026-12-28",
-      "note": "Made specific: the famous case is one ratchet wrench in 2014."
+      "date": "2026-12-29",
+      "note": "Made specific: the famous case is one ratchet wrench in 2014.",
+      "source": "https://www.nasa.gov/mission_pages/station/research/news/3Dratchet_wrench"
     }
   },
   {
@@ -2399,8 +2413,8 @@
     "didYouKnow": "The US Forest Service keeps Methuselah's exact location secret to protect it!",
     "review": {
       "status": "reviewed",
-      "date": "2026-12-28",
-      "source": "https://www.usda.gov/about-usda/news/blog/methuselah-bristlecone-pine-thought-be-oldest-living-organism-earth"
+      "date": "2026-12-29",
+      "source": "https://en.wikipedia.org/wiki/Pinus_longaeva"
     }
   },
   {
@@ -4339,12 +4353,13 @@
     "emoji": "💥",
     "hook": "Look out, exploding fruit!",
     "question": "Can a fruit explode?",
-    "answer": "Yes, the fruit of the sandbox tree bursts open and shoots out flat, round seeds. The seeds fly at about 150 miles per hour (250 km/h) and can land about 100 feet (30 meters) away, or even farther. The tree is poisonous, so never touch or taste it.",
+    "answer": "Yes, the fruit of the sandbox tree bursts open and shoots out flat, round seeds. The seeds fly at about 160 miles per hour (250 km/h) and can land about 100 feet (30 meters) away, or even farther. The tree is poisonous, so never touch or taste it.",
     "didYouKnow": "Some garden flowers called impatiens fling their seeds too. Their seed pods coil up very fast and toss the seeds out!",
     "review": {
-      "status": "reviewed",
+      "status": "corrected",
       "date": "2026-12-29",
-      "source": "https://ora.ox.ac.uk/objects/uuid:7e63fb49-7fda-4295-8a6b-71fa7c69efd4/files/r5m60qt23d"
+      "source": "https://en.wikipedia.org/wiki/Hura_crepitans",
+      "note": "Matched to the source."
     }
   },
   {
@@ -4354,12 +4369,13 @@
     "emoji": "🌸",
     "hook": "A spice picked thread by thread!",
     "question": "Why is saffron so hard to collect?",
-    "answer": "Saffron is a spice made from the tiny threads inside a purple crocus flower. The threads are the stigmas, the parts that catch pollen. One flower makes so little that it takes around 167 flowers to get just 1 gram of dry saffron!",
-    "didYouKnow": "Researchers in Vermont timed the job. It took about 23 minutes to pull the threads out of 100 flowers!",
+    "answer": "Saffron is a spice made from the tiny threads inside a purple crocus flower. The threads are the stigmas, the parts that catch pollen. One flower makes so little that it takes around 150 flowers to get just 1 gram of dry saffron!",
+    "didYouKnow": "It takes about 40 hours of work to pick 150,000 crocus flowers!",
     "review": {
-      "status": "reviewed",
+      "status": "corrected",
       "date": "2026-12-29",
-      "source": "https://www.uvm.edu/~saffron/pages/factsheets/SaffronbythenumbersJan2020.pdf"
+      "source": "https://en.wikipedia.org/wiki/Saffron",
+      "note": "Numbers matched to a source that could be read."
     }
   },
   {
@@ -5016,11 +5032,12 @@
     "hook": "The tree that came back!",
     "question": "What is a \"dinosaur tree\"?",
     "answer": "It's a nickname for the Wollemi pine (say \"WOL-em-eye\"). Scientists thought this ancient kind of tree had died out long ago. Then, in 1994, a park officer in Australia found some alive in a hidden canyon!",
-    "didYouKnow": "In 2024, Australian officials said just 46 adult Wollemi pines were left in the wild. Botanic gardens grow them too, which helps keep the species safe.",
+    "didYouKnow": "Fewer than 60 adult Wollemi pines are known to grow in the wild. Botanic gardens grow them too, which helps keep the species safe.",
     "review": {
-      "status": "reviewed",
+      "status": "corrected",
       "date": "2026-12-29",
-      "source": "https://www.environment.nsw.gov.au/news/30-years-since-historic-discovery-of-ancient-dinosaur-trees"
+      "source": "https://en.wikipedia.org/wiki/Wollemia",
+      "note": "Count matched to a source that could be read."
     }
   },
   {
@@ -6556,7 +6573,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://www.dunedin.govt.nz/bg/collections/garden-life-article/overwatering-the-enemy-of-living-stones"
+      "source": "https://en.wikipedia.org/wiki/Lithops"
     }
   },
   {
@@ -7845,7 +7862,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://hort.extension.wisc.edu/files/2020/01/A3684.pdf"
+      "source": "https://en.wikipedia.org/wiki/Brassica_oleracea"
     }
   },
   {
@@ -7981,7 +7998,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://blogs.bath.ac.uk/academic-and-employability-skills/2025/03/06/broken-tulips-and-viral-bulbs-the-beautiful-mystery-of-the-netherlands-most-famous-flower/"
+      "source": "https://en.wikipedia.org/wiki/Tulip_breaking_virus"
     }
   },
   {
@@ -9283,7 +9300,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://www.stle.org/files/TLTArchives/2025/11_November/Worldwide.aspx"
+      "source": "https://www.skincancer.org/blog/10-surprising-things-about-your-skin/"
     }
   },
   {
@@ -9598,7 +9615,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://www.nigms.nih.gov/sites/nigms/files/migrated/pathways-spring-2020-magazine.pdf"
+      "source": "https://pubmed.ncbi.nlm.nih.gov/37253106/"
     }
   },
   {
@@ -10183,7 +10200,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://www.bmj.com/content/355/bmj.i6071.full.pdf"
+      "source": "https://pubmed.ncbi.nlm.nih.gov/27965198/"
     }
   },
   {
@@ -11889,7 +11906,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://astro.arizona.edu/node/1604"
+      "source": "https://en.wikipedia.org/wiki/Milky_Way"
     }
   },
   {
@@ -12290,11 +12307,12 @@
     "hook": "Dunes that hum a tune!",
     "question": "Can sand dunes sing?",
     "answer": "Some can! When dry sand slides down certain big dunes, it makes a deep, booming hum. The sound bounces around in the top layer of dry sand and gets louder.",
-    "didYouKnow": "Booming dunes are found in at least 40 places around the world.",
+    "didYouKnow": "Booming dunes are found in about 35 desert places around the world.",
     "review": {
-      "status": "reviewed",
+      "status": "corrected",
       "date": "2026-12-29",
-      "source": "https://thesis.library.caltech.edu/5891"
+      "source": "https://en.wikipedia.org/wiki/Singing_sand",
+      "note": "Count matched to a source that could be read."
     }
   },
   {
@@ -16216,12 +16234,13 @@
     "emoji": "🖐️",
     "hook": "A new hand, hot off the printer!",
     "question": "Can a 3D printer make a hand for a kid?",
-    "answer": "Yes! Researchers designed a low-cost plastic hand called the Cyborg Beast that a desktop 3D printer can make. In one study, 11 children aged 3 to 16 were fitted with one.",
+    "answer": "Yes! Researchers designed a low-cost plastic hand called the Cyborg Beast that a desktop 3D printer can make. It was made for children who were born without all of a hand or have lost part of one.",
     "didYouKnow": "Kids outgrow artificial hands just like shoes, so a hand that costs less to replace is a big help.",
     "review": {
-      "status": "reviewed",
+      "status": "corrected",
       "date": "2026-12-29",
-      "source": "https://bmcresnotes.biomedcentral.com/track/pdf/10.1186/s13104-015-0971-9"
+      "source": "https://pubmed.ncbi.nlm.nih.gov/25601104/",
+      "note": "Study size and ages could not be confirmed."
     }
   },
   {
@@ -17424,7 +17443,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://www.acs.org/content/dam/acsorg/education/resources/highschool/chemmatters/archive/chemmatters-dec2013-pepper.pdf"
+      "source": "https://en.wikipedia.org/wiki/Capsaicin"
     }
   },
   {
@@ -20750,12 +20769,13 @@
     "emoji": "🪥",
     "hook": "Brushing with pig hair!",
     "question": "What were the first bristle toothbrushes made of?",
-    "answer": "They were made with stiff hairs from a hog's neck! People in China set the hairs into handles of bone or bamboo in the late 1400s. Brushes kept using animal hair for hundreds of years.",
+    "answer": "They were made with stiff hairs from a hog's neck! People in China set the hairs into handles of bone or bamboo more than 500 years ago. Brushes kept using animal hair for hundreds of years.",
     "didYouKnow": "Toothbrushes with nylon bristles, like the ones we use today, went on sale in 1938.",
     "review": {
-      "status": "reviewed",
+      "status": "corrected",
       "date": "2026-12-29",
-      "source": "https://www.loc.gov/everyday-mysteries/technology/item/who-invented-the-toothbrush-and-when-was-it-invented/"
+      "source": "https://www.loc.gov/everyday-mysteries/technology/item/who-invented-the-toothbrush-and-when-was-it-invented/",
+      "note": "Sources disagree on the date; this is true either way."
     }
   },
   {
@@ -28144,7 +28164,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/royal-botanic-garden-bottle-tree"
+      "source": "https://app.geelongcity.vic.gov.au/gbg/collections/article/item/8d0f4592ef9b49c.aspx"
     }
   },
   {
