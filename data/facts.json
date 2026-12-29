@@ -5866,7 +5866,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://www.sciencehistory.org/classroom/chemach/plastics/kwolek.html"
+      "source": "https://www.pbs.org/newshour/show/the-life-and-achievements-of-chemist-stephanie-kwolek-inventor-of-kevlar"
     }
   },
   {
@@ -5896,7 +5896,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://airandspace.si.edu/collection-objects/wheel-lunar-rover/nasm_A19750830000"
+      "source": "https://si.edu/es/object/wheel-lunar-rover:nasm_A19750830000"
     }
   },
   {
@@ -6211,7 +6211,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://www.noaa.gov/stories/tornadoes-101"
+      "source": "https://noaa.gov/stories/tornadoes-101"
     }
   },
   {
@@ -11872,7 +11872,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://www.nationalgeographic.com/science/article/milky-way-andromeda-galaxy-collision-odds"
+      "source": "https://www.scientificamerican.com/article/what-will-happen-if-the-milky-way-and-andromeda-galaxies-collide/"
     }
   },
   {
@@ -13059,7 +13059,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://scijinks.gov/jet-stream/"
+      "source": "https://www.nesdis.noaa.gov/node/18441"
     }
   },
   {
@@ -13164,7 +13164,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://iauarchive.eso.org/public/themes/constellations/"
+      "source": "https://iau.org/Iau/Science/What-we-do/The-Constellations.aspx"
     }
   },
   {
@@ -19253,12 +19253,13 @@
     "emoji": "🐑",
     "hook": "A sheep, a duck and a rooster!",
     "question": "Who were the first passengers in a hot air balloon?",
-    "answer": "They were a sheep, a duck and a rooster! The Montgolfier brothers sent them up in France in 1783. All three landed safely, which helped show that people could fly too.",
+    "answer": "They were a sheep, a duck and a rooster! The Montgolfier brothers sent them up in France in 1783. All three survived, which helped show that people could fly too.",
     "didYouKnow": "People took off in a Montgolfier balloon about two months later.",
     "review": {
-      "status": "reviewed",
+      "status": "corrected",
       "date": "2026-12-29",
-      "source": "https://airandspace.si.edu/stories/editorial/sending-humans-aloft"
+      "source": "https://www.lindahall.org/about/news/scientist-of-the-day/the-montgolfier-brothers/",
+      "note": "Said all three landed safely, but accounts say the rooster was hurt."
     }
   },
   {
@@ -23844,7 +23845,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://extension.illinois.edu/blogs/ilriverhort/2014-11-23-just-what-quinoa"
+      "source": "https://news.cals.wisc.edu/?p=11038"
     }
   },
   {
@@ -25148,7 +25149,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://adoptaseed.kew.org/seed/sausage-tree.html"
+      "source": "https://apps.worldagroforestry.org/treedb2/AFTPDFS/Kigelia_pinnata.PDF"
     }
   },
   {
@@ -25733,7 +25734,7 @@
     "review": {
       "status": "reviewed",
       "date": "2026-12-29",
-      "source": "https://www.publish.csiro.au/PC/fulltext/PC18015"
+      "source": "https://www.nationalgeographic.com/animals/article/worlds-oldest-spider-dies-trapdoor-spider-australia-43-animals-spd"
     }
   },
   {
