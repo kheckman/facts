@@ -3491,5 +3491,2217 @@
       "status": "reviewed",
       "date": "2026-12-28"
     }
+  },
+  {
+    "id": 233,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🌴",
+    "hook": "A seed that napped for centuries!",
+    "question": "Can a really old seed still grow?",
+    "answer": "Yes! Scientists planted date palm seeds found at ancient sites in the Judean desert. The seeds were about 2,000 years old, and some of them sprouted into new plants.",
+    "didYouKnow": "In one study, 32 ancient date seeds were planted and 6 sprouted. The baby plants got names, including Adam, Jonah and Hannah!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7002127/"
+    }
+  },
+  {
+    "id": 234,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🔥",
+    "hook": "The tree that waits for fire!",
+    "question": "Why do giant sequoia trees need fire?",
+    "answer": "Giant sequoias can keep their seeds shut inside cones for about 20 years. Hot air from a forest fire dries out the older cones, so they open and drop their seeds. Fire also clears the ground, leaving the bare soil the seeds need to grow.",
+    "didYouKnow": "Sequoia seeds are tiny. It takes about 91,000 of them to weigh 1 pound (0.45 kg)!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nps.gov/seki/learn/nature/bigtrees.htm"
+    }
+  },
+  {
+    "id": 235,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🥜",
+    "hook": "The flower that digs down!",
+    "question": "How do peanuts end up underground?",
+    "answer": "Peanut flowers bloom above the ground. After a flower fades, a stalk called a peg grows down and pushes into the soil. The peanut then forms at the end of the peg, down in the dirt.",
+    "didYouKnow": "The peg pushes only about 1 to 2 inches (2.5 to 5 cm) into the soil.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://hgic.clemson.edu/factsheet/peanut/"
+    }
+  },
+  {
+    "id": 236,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🍎",
+    "hook": "Fruit that sends a secret signal!",
+    "question": "How does fruit know when to ripen?",
+    "answer": "Most fruits make a gas called ethylene (say \"ETH-uh-leen\") that starts the ripening. A young fruit makes very little of it. As the fruit grows up, it makes more, and that speeds up the ripening.",
+    "didYouKnow": "Some apples, like McIntosh, make so much ethylene that they are hard to store for long.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://extension.umaine.edu/fruit/harvest-and-storage-of-tree-fruits/the-role-of-ethylene-in-fruit-ripening/"
+    }
+  },
+  {
+    "id": 237,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🌊",
+    "hook": "Trees standing on stilts!",
+    "question": "Why do mangrove trees look like they're on stilts?",
+    "answer": "Many mangroves have a tangle of prop roots that hold the tree up above the water. The roots help the trees handle the tides, which flood most mangroves at least twice a day.",
+    "didYouKnow": "Fish visit mangrove roots to find food and to hide from predators.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://oceanservice.noaa.gov/facts/mangroves.html"
+    }
+  },
+  {
+    "id": 238,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🧛",
+    "hook": "Meet the vampire vine!",
+    "question": "Can a plant steal food from another plant?",
+    "answer": "Yes! A vine called dodder wraps its thin stems around another plant. Then it pokes in tiny parts called haustoria (say \"haw-STOR-ee-uh\") and takes the food it needs.",
+    "didYouKnow": "A baby dodder has no roots or leaves. If it doesn't touch another plant within about 5 to 10 days, it dies.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7496.html"
+    }
+  },
+  {
+    "id": 239,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🍫",
+    "hook": "Your candy bar started on a tree!",
+    "question": "Where does chocolate come from?",
+    "answer": "Chocolate is made from cacao beans, which grow inside the pods of the cacao tree. For most of its history, chocolate wasn't a candy at all. People drank it, and it had no sugar in it!",
+    "didYouKnow": "Cacao beans were once used as money. A 16th-century Aztec document says 100 beans could buy a good turkey hen.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.smithsonianmag.com/arts-culture/a-brief-history-of-chocolate-21860917/"
+    }
+  },
+  {
+    "id": 240,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🥥",
+    "hook": "A seed as heavy as a kid!",
+    "question": "What is the biggest seed in the world?",
+    "answer": "It's the seed of a palm tree called the coco de mer, or double coconut. One seed can weigh up to 55 pounds (25 kg) and be about 20 inches (50 cm) long!",
+    "didYouKnow": "In the wild, this palm grows only in the Seychelles, a group of islands in the Indian Ocean.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2654"
+    }
+  },
+  {
+    "id": 241,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🏔️",
+    "hook": "A treasure chest full of seeds!",
+    "question": "Where do people keep backup seeds for the world's crops?",
+    "answer": "Many are stored in the Svalbard Global Seed Vault, deep inside a mountain in the Arctic. Seed banks around the world send copies of their seeds there. If a seed bank loses its own seeds, it can get the copies back.",
+    "didYouKnow": "As of 2026, the vault held more than 1.4 million seed samples!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.croptrust.org/work/svalbard-global-seed-vault/"
+    }
+  },
+  {
+    "id": 242,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🌳",
+    "hook": "A whole forest that's one plant!",
+    "question": "Can a whole forest be just one plant?",
+    "answer": "Yes! In Utah, a group of aspens called Pando looks like a forest of more than 40,000 trees. But the trunks are all genetic copies that grew from a single underground parent, so it's really one giant plant.",
+    "didYouKnow": "Pando covers about 106 acres (43 hectares). Its name means \"I spread\" in Latin!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.usu.edu/today/story/usu-scientists-study-worlds-largest-organism-and-why-its-in-peril"
+    }
+  },
+  {
+    "id": 243,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🚁",
+    "hook": "A tiny helicopter on Mars!",
+    "question": "Has anything ever flown on Mars?",
+    "answer": "Yes! On April 19, 2021, a small NASA helicopter named Ingenuity rose into the Martian air. It was the first powered, controlled flight on another planet.",
+    "didYouKnow": "Ingenuity was planned to make no more than 5 test flights. It made 72 before its last flight in January 2024!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/"
+    }
+  },
+  {
+    "id": 244,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🫧",
+    "hook": "Making air on another planet!",
+    "question": "Can we make oxygen on Mars?",
+    "answer": "Yes, a little! A machine called MOXIE rode to Mars on NASA's Perseverance rover. It pulled in carbon dioxide from the thin Martian air and split oxygen away from it.",
+    "didYouKnow": "MOXIE made 122 grams (about 4 ounces) of oxygen in all. That's about what a small dog breathes in 10 hours!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasas-oxygen-generating-experiment-moxie-completes-mars-mission/"
+    }
+  },
+  {
+    "id": 245,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "☄️",
+    "hook": "NASA's cosmic bumper car!",
+    "question": "Could we push an asteroid off its path?",
+    "answer": "NASA tested the idea! In 2022, it crashed a spacecraft called DART into a small asteroid named Dimorphos, which circles a bigger asteroid. The crash changed how Dimorphos moves.",
+    "didYouKnow": "Before the crash, Dimorphos took 11 hours and 55 minutes to go around the bigger asteroid. The crash made the trip about 32 minutes shorter!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space/"
+    }
+  },
+  {
+    "id": 246,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🚰",
+    "hook": "Yesterday's pee, today's drink!",
+    "question": "Where do astronauts get water in space?",
+    "answer": "The International Space Station recycles it! Machines collect water from the crew's breath, sweat and even urine (pee). Then they clean it until it's safe to drink.",
+    "didYouKnow": "In 2023, NASA said the station's system had shown it can recover 98% of the crew's water!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nasa.gov/missions/station/iss-research/nasa-achieves-water-recovery-milestone-on-international-space-station/"
+    }
+  },
+  {
+    "id": 247,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "💧",
+    "hook": "Rivers that light up homes!",
+    "question": "How does a dam make electricity?",
+    "answer": "Water rushes down through a big pipe and spins the blades of a wheel called a turbine. The turbine spins a generator, a machine that turns motion into electricity.",
+    "didYouKnow": "Two things decide how much energy the water has: how much water flows and how far it drops.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.energy.gov/eere/water/how-hydropower-works"
+    }
+  },
+  {
+    "id": 248,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🚨",
+    "hook": "The little box that sniffs smoke!",
+    "question": "How does a smoke alarm detect smoke?",
+    "answer": "One kind, called an ionization alarm, keeps a steady flow of electrically charged bits of air moving inside it. When smoke gets in, it breaks up the flow, and the alarm goes off!",
+    "didYouKnow": "These alarms use a very small amount of a radioactive metal called americium. They're safe to have at home, but never open one or take it apart.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.epa.gov/radtown/americium-ionization-smoke-detectors"
+    }
+  },
+  {
+    "id": 249,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🖱️",
+    "hook": "The mouse that needs no cheese!",
+    "question": "Who invented the computer mouse?",
+    "answer": "Douglas Engelbart came up with the idea while studying how people and computers could work together. An engineer named Bill English built the first test model in 1964. Wheels on it turned hand movements into cursor movements on the screen.",
+    "didYouKnow": "The mouse's patent had a much longer name for it: \"X-Y Position Indicator for a Display System.\"",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.sri.com/hoi/computer-mouse-and-interactive-computing/"
+    }
+  },
+  {
+    "id": 250,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🚄",
+    "hook": "The train with a bird's beak!",
+    "question": "How did a bird help fix a noisy train?",
+    "answer": "A fast train in Japan pushed a wave of air ahead of it, which made a loud boom when it came out of tunnels. The designers noticed that kingfishers dive into water with barely a splash. So they shaped the front of the train like a kingfisher's beak!",
+    "didYouKnow": "The new shape also helped the train go 10% faster while using 15% less electricity.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://asknature.org/innovation/high-speed-train-inspired-by-the-kingfisher/"
+    }
+  },
+  {
+    "id": 251,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🧲",
+    "hook": "Magnets that peek inside you!",
+    "question": "How does an MRI machine see inside your body?",
+    "answer": "An MRI uses a powerful magnet to line up tiny particles in your body's water. Radio waves nudge the particles out of line. When they snap back, they give off energy that a computer turns into a picture.",
+    "didYouKnow": "MRI scans don't use X-rays. The machines can be very loud, though, so patients may wear ear protection.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nibib.nih.gov/science-education/science-topics/magnetic-resonance-imaging-mri"
+    }
+  },
+  {
+    "id": 252,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "📧",
+    "hook": "The story of a squiggly a!",
+    "question": "Why do email addresses have an @ sign?",
+    "answer": "A computer engineer named Raymond Tomlinson picked it when he invented a way to send email across a network. The @ connects a person's username to the place the message should go.",
+    "didYouKnow": "Tomlinson also helped write the first standard for Internet email messages, in 1973.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.internethalloffame.org/inductees/raymond-tomlinson"
+    }
+  },
+  {
+    "id": 253,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "👁️",
+    "hook": "Paint inside your eyes!",
+    "question": "Why do people have different eye colors?",
+    "answer": "The colored ring in your eye is called the iris. It gets its color from melanin, a natural coloring your body makes. Brown eyes have a lot of melanin in the iris, and blue eyes have much less.",
+    "didYouKnow": "Brown is the most common eye color in the world.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://medlineplus.gov/genetics/understanding/traits/eyecolor/"
+    }
+  },
+  {
+    "id": 254,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "✍️",
+    "hook": "High five for lefties!",
+    "question": "Why are some people left-handed?",
+    "answer": "Scientists think it comes from a mix of things, including your genes (the instructions you get from your parents) and the world around you. It also seems to be linked to differences between the two halves of the brain.",
+    "didYouKnow": "In Western countries, about 10 to 15 out of every 100 people are left-handed.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://medlineplus.gov/genetics/understanding/traits/handedness/"
+    }
+  },
+  {
+    "id": 255,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🟣",
+    "hook": "Ouch! Your skin's color show!",
+    "question": "Why do bruises change color?",
+    "answer": "A bump can break tiny blood vessels, and blood leaks out under your skin. As your body heals and cleans up the blood, the bruise changes color.",
+    "didYouKnow": "A bruise often starts out pinkish red, turns bluish, and then turns greenish-yellow before it fades away.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://medlineplus.gov/ency/article/007213.htm"
+    }
+  },
+  {
+    "id": 256,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🤒",
+    "hook": "Your body turns up the heat!",
+    "question": "Why do you get a fever when you're sick?",
+    "answer": "A fever is often your body fighting germs. Many germs do well at your normal temperature, but it's harder for them to survive when you heat up. If you feel hot and sick, tell a grown-up.",
+    "didYouKnow": "Normal body temperature is usually around 98.6°F (37°C), but it can be a little different from person to person.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://medlineplus.gov/fever.html"
+    }
+  },
+  {
+    "id": 257,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "💇",
+    "hook": "Your head has hairs to spare!",
+    "question": "How many hairs fall out of your head each day?",
+    "answer": "People normally lose about 50 to 200 hairs a day. That may sound like a lot, but your scalp has about 100,000 hairs!",
+    "didYouKnow": "Hair is made mostly of keratin, a tough material that's also in your fingernails.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://medlineplus.gov/ency/article/003246.htm"
+    }
+  },
+  {
+    "id": 258,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "😭",
+    "hook": "Tears take a secret tunnel!",
+    "question": "Why does your nose run when you cry?",
+    "answer": "Tears drain through tiny holes in the inner corners of your eyes and down into your nose. When you cry, lots of extra tears go that way, so your nose gets drippy!",
+    "didYouKnow": "Every time you blink, you spread a thin film of tears over your eye. The film has 3 layers: oily, watery and sticky mucus.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work/how-tears-work"
+    }
+  },
+  {
+    "id": 259,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🦠",
+    "hook": "You're a walking bacteria city!",
+    "question": "How many bacteria live in your body?",
+    "answer": "Scientists estimate that a typical adult has about 38 trillion bacteria. That's close to the number of human cells in the body, which is about 30 trillion!",
+    "didYouKnow": "Bacteria are so tiny that all of them together weigh only about 7 ounces (0.2 kg).",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4991899/"
+    }
+  },
+  {
+    "id": 260,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🎨",
+    "hook": "Not everyone sees the same rainbow!",
+    "question": "What does it mean to be color blind?",
+    "answer": "People who are color blind see colors differently than most people do. The most common kind makes it hard to tell red and green apart. Only in rare cases does someone see no color at all.",
+    "didYouKnow": "About 1 in 12 men are color blind. It's much less common in women.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/color-blindness"
+    }
+  },
+  {
+    "id": 261,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🍕",
+    "hook": "Your food rides a squeeze slide!",
+    "question": "How does food get from your mouth to your stomach?",
+    "answer": "Muscles push it down a tube called the esophagus (say \"ih-SOF-uh-gus\"). The muscles behind the food squeeze while the muscles in front of it relax. That moves each bite along like toothpaste in a tube!",
+    "didYouKnow": "Digestion starts in your mouth! Your spit begins to break down starchy foods, like bread, before you swallow.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"
+    }
+  },
+  {
+    "id": 262,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🧠",
+    "hook": "A brain full of folds!",
+    "question": "Why is your brain so wrinkly?",
+    "answer": "The brain's outer layer does most of its information processing. Folding that layer up lets more of it fit inside your skull, so your brain can handle more information.",
+    "didYouKnow": "That outer layer is only as thick as a stack of 2 or 3 dimes. It's called the cortex, from the Latin word for bark!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-know-your-brain"
+    }
+  },
+  {
+    "id": 263,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🎳",
+    "hook": "The planet that rolls like a ball!",
+    "question": "Which planet spins on its side?",
+    "answer": "It's Uranus! The planet is tipped over so far that it circles the Sun like a rolling ball. Scientists think something the size of Earth may have crashed into it long ago.",
+    "didYouKnow": "Many moons in our solar system are named after Greek or Roman myths. The moons of Uranus are named for characters written by William Shakespeare and Alexander Pope!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://science.nasa.gov/uranus/facts/"
+    }
+  },
+  {
+    "id": 264,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "💨",
+    "hook": "Hold on to your hat!",
+    "question": "How windy is it on Neptune?",
+    "answer": "Super windy! Neptune's winds can blow at more than 1,200 miles per hour (2,000 km per hour). Earth's most powerful winds reach only about 250 miles per hour (400 km per hour).",
+    "didYouKnow": "Neptune is so far away that sunlight takes about 4 hours to get there!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://science.nasa.gov/neptune/neptune-facts/"
+    }
+  },
+  {
+    "id": 265,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🌕",
+    "hook": "The Moon's hidden side!",
+    "question": "Why do we only see one side of the Moon?",
+    "answer": "The Moon takes about 27 days to go around Earth. It takes the same amount of time to spin around once. Because the two match, the same side keeps facing us.",
+    "didYouKnow": "People didn't see the far side of the Moon until 1959, when a Soviet spacecraft flew past it.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://science.nasa.gov/moon/facts/"
+    }
+  },
+  {
+    "id": 266,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🌑",
+    "hook": "A moon bigger than a planet!",
+    "question": "What is the biggest moon in the solar system?",
+    "answer": "It's Ganymede (say \"GAN-uh-meed\"), one of Jupiter's moons. It's even bigger than the planet Mercury!",
+    "didYouKnow": "The astronomer Galileo spotted Ganymede and three of Jupiter's other big moons in 1610, using an early telescope.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+    }
+  },
+  {
+    "id": 267,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🐠",
+    "hook": "Take a breath, thank the sea!",
+    "question": "Does the ocean make oxygen?",
+    "answer": "Yes! Scientists estimate that about half of the oxygen made on Earth comes from the ocean. Most of it is made by plankton, tiny drifting living things that use sunlight to make food.",
+    "didYouKnow": "Ocean animals and other sea life use up about as much oxygen as the ocean makes.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html"
+    }
+  },
+  {
+    "id": 268,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🌊",
+    "hook": "Waves as fast as a jet!",
+    "question": "What causes a tsunami?",
+    "answer": "A tsunami (say \"soo-NAH-mee\") is a set of giant waves caused by an earthquake or a volcano erupting under the sea. The waves grow taller as they reach shallow water near land.",
+    "didYouKnow": "Over deep water, tsunami waves may travel as fast as a jet plane! They slow down when the water gets shallow.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://oceanservice.noaa.gov/facts/tsunami.html"
+    }
+  },
+  {
+    "id": 269,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🧊",
+    "hook": "Ice balls from the sky!",
+    "question": "How does hail form?",
+    "answer": "Strong winds inside a thunderstorm carry raindrops up to where the air is freezing cold. The drops turn to ice and grow. When they get too heavy for the wind to hold up, they fall!",
+    "didYouKnow": "The largest hailstone recovered in the United States fell in South Dakota in 2010. It was 8 inches (20 cm) wide!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nssl.noaa.gov/education/svrwx101/hail/"
+    }
+  },
+  {
+    "id": 270,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "⛲",
+    "hook": "Hot springs that blow their tops!",
+    "question": "Why do geysers erupt?",
+    "answer": "A geyser is a hot spring with a tight, narrow spot in its underground plumbing. Pressure builds up below until hot water bursts out of the ground. Then it starts building up again!",
+    "didYouKnow": "Yellowstone National Park has more than 500 geysers. The water is dangerously hot, so visitors must stay on the paths.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm"
+    }
+  },
+  {
+    "id": 271,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🌍",
+    "hook": "Our big blue water world!",
+    "question": "How much of Earth is covered by water?",
+    "answer": "Water covers about 71% of Earth's surface. Nearly all of Earth's water, about 96.5%, is in the salty oceans.",
+    "didYouKnow": "Only a small part of Earth's water is fresh, and more than two-thirds of that is frozen in ice and glaciers!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.usgs.gov/special-topics/water-science-school/science/how-much-water-there-earth"
+    }
+  },
+  {
+    "id": 272,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🎆",
+    "hook": "Metals that paint the sky!",
+    "question": "How do fireworks get their colors?",
+    "answer": "Different metals glow in different colors when they get very hot. Strontium makes red, barium makes green, copper makes blue and sodium makes yellow. Fireworks are dangerous, so leave them to the grown-ups!",
+    "didYouKnow": "Firework makers can mix colors like paint. Copper and strontium together make lavender!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.usgs.gov/faqs/what-minerals-produce-colors-fireworks"
+    }
+  },
+  {
+    "id": 273,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🍏",
+    "hook": "The case of the brown apple!",
+    "question": "Why do apple slices turn brown?",
+    "answer": "Cutting an apple breaks open its cells. That lets a helper chemical called an enzyme mix with oxygen from the air and other chemicals in the apple. Together they make new chemicals, and some of them are brown.",
+    "didYouKnow": "The same thing happens to avocados and potatoes. Scientists think browning helps protect plants from pests and germs.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://news.wisc.edu/curiosities-why-do-apple-slices-turn-brown"
+    }
+  },
+  {
+    "id": 274,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🪄",
+    "hook": "Snap, crack, glow!",
+    "question": "How do glow sticks light up?",
+    "answer": "Bending a glow stick breaks a small glass tube inside it, and two chemicals mix together. The mixture gives its energy to a dye, and the dye lets the energy out as light!",
+    "didYouKnow": "The dye decides which color you see. Never cut or bite a glow stick, because there are chemicals and broken glass inside.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://sites.temple.edu/chemdemo/2024/10/24/chemiluminescence/"
+    }
+  },
+  {
+    "id": 275,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🥶",
+    "hook": "The coldest cold there is!",
+    "question": "What is the coldest temperature possible?",
+    "answer": "It's called absolute zero, and it's about -460°F (-273°C). Heat is really the jiggling of tiny particles. At absolute zero, they would be as still as they can get!",
+    "didYouKnow": "Scientists can get very, very close to absolute zero, but they can't ever quite reach it.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nist.gov/blogs/taking-measure/how-low-can-temperature-go-lord-kelvin-and-science-absolute-zero"
+    }
+  },
+  {
+    "id": 276,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🔦",
+    "hook": "Zoom! Faster than any race car!",
+    "question": "How fast does light travel?",
+    "answer": "Light zips through space at about 186,000 miles (300,000 km) every second! Even so, space is so big that light from the Sun takes about 8 minutes to reach us.",
+    "didYouKnow": "A light-year sounds like a time, but it's a distance. It's how far light travels in one year: about 6 trillion miles (9 trillion km)!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://spaceplace.nasa.gov/light-year/en/"
+    }
+  },
+  {
+    "id": 277,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "⛄",
+    "hook": "Snow's bright white secret!",
+    "question": "Why is snow white if ice is clear?",
+    "answer": "Snow is made of lots of tiny ice crystals that bounce light around. Sunlight is a mix of all the colors, and clean snow bounces back most of it. All those colors together look white!",
+    "didYouKnow": "Deep snow can look blue! It soaks up more red light than blue light.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://nsidc.org/learn/parts-cryosphere/snow/science-snow"
+    }
+  },
+  {
+    "id": 278,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🤠",
+    "hook": "A tiny sonic boom on a string!",
+    "question": "Why does a whip make a cracking sound?",
+    "answer": "Flicking a whip sends a loop racing along it. The loop speeds up until it goes as fast as sound. That makes a small sonic boom, and that's the crack you hear!",
+    "didYouKnow": "A whip gets thinner toward the end, which helps the loop speed up. The tip can go more than 30 times faster than the whip's starting speed!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.eurekalert.org/news-releases/510158"
+    }
+  },
+  {
+    "id": 279,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🍝",
+    "hook": "Mountain noodles need more time!",
+    "question": "Why does food take longer to boil on a mountain?",
+    "answer": "High up, there is less air pressing down on the water. That lets the water boil at a lower temperature. The bubbling water isn't as hot, so the food needs more time to cook.",
+    "didYouKnow": "Water boils at 212°F (100°C) at sea level. At 5,000 feet (1,500 m), it boils at about 203°F (95°C).",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://extension.colostate.edu/resource/high-elevation-food-preparation/"
+    }
+  },
+  {
+    "id": 280,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🌫️",
+    "hook": "The ice that never gets wet!",
+    "question": "Why doesn't dry ice leave a puddle?",
+    "answer": "Dry ice isn't frozen water. It's frozen carbon dioxide, a gas that's in the air you breathe out. As it warms up, it turns straight from a solid into a gas.",
+    "didYouKnow": "Dry ice turns to gas at about -109°F (-79°C). It's so cold that it can hurt your skin, so never touch it!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.usgs.gov/special-topics/water-science-school/science/sublimation-and-water-cycle"
+    }
+  },
+  {
+    "id": 281,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🌋",
+    "hook": "Fizz, foam and kitchen volcanoes!",
+    "question": "Why do baking soda and vinegar fizz?",
+    "answer": "Vinegar is an acid, and baking soda is a base, which is a kind of opposite. When they mix, they react and make carbon dioxide gas. The gas bubbles up and makes all that foam!",
+    "didYouKnow": "The mixture gets colder as it fizzes, because the reaction soaks up heat.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 282,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🌲",
+    "hook": "Meet a truly gigantic tree!",
+    "question": "What is the biggest tree in the world?",
+    "answer": "It's the General Sherman Tree, a giant sequoia in California. It isn't the tallest tree, but it has the most wood in its trunk. Scientists estimate it holds about 52,500 cubic feet (1,487 cubic meters) of wood!",
+    "didYouKnow": "General Sherman is about 275 feet (84 meters) tall. Its trunk is more than 36 feet (11 meters) across at the bottom!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nps.gov/seki/learn/nature/sherman.htm"
+    }
+  },
+  {
+    "id": 283,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🏜️",
+    "hook": "Two leaves for a whole lifetime!",
+    "question": "Which desert plant grows only two leaves?",
+    "answer": "It's called welwitschia (say \"wel-WITCH-ee-uh\"), and it lives in the Namib Desert in Africa. It grows just two leaves and keeps them for its whole life. The leaves twist and split as they age, so an old plant can look like a messy pile of ribbons.",
+    "didYouKnow": "Large welwitschia plants may live more than 1,500 years. Some of the places they grow get less than half an inch (1.3 cm) of rain a year!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://conservatory.cals.cornell.edu/plants/welwitschia-mirabilis"
+    }
+  },
+  {
+    "id": 284,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🪷",
+    "hook": "A leaf wider than your bed!",
+    "question": "How big can a water lily leaf get?",
+    "answer": "The biggest one on record was 10 feet 6 inches (3.2 meters) across! It belonged to a giant water lily called Victoria boliviana. It was measured in Bolivia in 2012.",
+    "didYouKnow": "Scientists didn't realize this lily was its own species until 2022. Before that, a different giant water lily was thought to hold the record.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.guinnessworldrecords.com/world-records/712834-largest-water-lily-leaf"
+    }
+  },
+  {
+    "id": 285,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🥬",
+    "hook": "Salad from a space garden!",
+    "question": "Can plants grow in space?",
+    "answer": "Yes, astronauts on the International Space Station have a small garden called Veggie. It has grown lettuce, cabbage, kale and even zinnia flowers. Each plant grows in a little \"pillow\" that helps spread water and air around its roots.",
+    "didYouKnow": "The Veggie garden is about the size of a carry-on suitcase and usually holds six plants. Its lights make it glow pink!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nasa.gov/exploration-research-and-technology/growing-plants-in-space/"
+    }
+  },
+  {
+    "id": 286,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🍂",
+    "hook": "The spice that is tree bark!",
+    "question": "Where does cinnamon come from?",
+    "answer": "Cinnamon is the inner bark of a tree! Workers scrape off the rough outer bark and peel away the thin layer underneath. That inner bark forms curled brown sticks called quills, which are often ground into powder.",
+    "didYouKnow": "There are about 250 species of cinnamon plants growing in warm places around the world.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://uaex.uada.edu/yard-garden/resource-library/plant-week/Cinnamomum-cassia-Cinnamon-09-08-2017.aspx"
+    }
+  },
+  {
+    "id": 287,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "💥",
+    "hook": "Look out, exploding fruit!",
+    "question": "Can a fruit explode?",
+    "answer": "Yes, the fruit of the sandbox tree bursts open and shoots out flat, round seeds. The seeds fly at about 150 miles per hour (250 km/h) and can land about 100 feet (30 meters) away, or even farther. The tree is poisonous, so never touch or taste it.",
+    "didYouKnow": "Some garden flowers called impatiens fling their seeds too. Their seed pods coil up very fast and toss the seeds out!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://ora.ox.ac.uk/objects/uuid:7e63fb49-7fda-4295-8a6b-71fa7c69efd4/files/r5m60qt23d"
+    }
+  },
+  {
+    "id": 288,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🌸",
+    "hook": "A spice picked thread by thread!",
+    "question": "Why is saffron so hard to collect?",
+    "answer": "Saffron is a spice made from the tiny threads inside a purple crocus flower. The threads are the stigmas, the parts that catch pollen. One flower makes so little that it takes around 167 flowers to get just 1 gram of dry saffron!",
+    "didYouKnow": "Researchers in Vermont timed the job. It took about 23 minutes to pull the threads out of 100 flowers!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.uvm.edu/~saffron/pages/factsheets/SaffronbythenumbersJan2020.pdf"
+    }
+  },
+  {
+    "id": 289,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🍅",
+    "hook": "The tomato that went to court!",
+    "question": "Is a tomato a fruit or a vegetable?",
+    "answer": "To a plant scientist, a tomato is a fruit because it grows from a flower and holds seeds. But cooks use it like a vegetable, and in 1893 the U.S. Supreme Court ruled that tomatoes counted as vegetables for a tax law.",
+    "didYouKnow": "The court pointed out that cucumbers, squashes, beans and peas are also the fruits of vines, even though people call them vegetables.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.law.cornell.edu/supremecourt/text/149/304"
+    }
+  },
+  {
+    "id": 290,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🌿",
+    "hook": "The fern that wakes back up!",
+    "question": "Can a dried-up plant turn green again?",
+    "answer": "The resurrection fern can! In dry weather it curls up and turns brown and crackly. After it rains, it uncurls and can turn bright green again within a day.",
+    "didYouKnow": "This fern can lose up to 97% of its water and still live. Most plants start to die back after losing about 10%!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://blogs.ifas.ufl.edu/escambiaco/2020/09/30/weekly-what-is-it-resurrection-ferns/"
+    }
+  },
+  {
+    "id": 291,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🌳",
+    "hook": "A tree with a spongy coat!",
+    "question": "Where does cork come from?",
+    "answer": "Cork is the thick, spongy bark of the cork oak tree. Workers first harvest it when the tree is 30 to 40 years old. The bark grows back, so they can harvest it again every 9 to 11 years.",
+    "didYouKnow": "The world's largest cork oak is in Portugal. It was planted in 1783 and is nicknamed the Whistler's Tree!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://plants.ces.ncsu.edu/plants/quercus-suber/"
+    }
+  },
+  {
+    "id": 292,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "☀️",
+    "hook": "Zooming right past the Sun!",
+    "question": "What is the fastest thing people have ever built?",
+    "answer": "It's NASA's Parker Solar Probe, a spacecraft that studies the Sun. On December 24, 2024, it raced past the Sun at about 430,000 miles per hour (700,000 km/h). NASA said that was faster than any human-made object had ever moved.",
+    "didYouKnow": "A special shield protects the probe from the Sun's heat. The shield was expected to reach about 1,800°F (980°C), while the tools behind it stayed near room temperature!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://science.nasa.gov/science-research/heliophysics/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun/"
+    }
+  },
+  {
+    "id": 293,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🛰️",
+    "hook": "Slow start, super speedy finish!",
+    "question": "How does an ion engine push a spacecraft?",
+    "answer": "An ion engine uses electricity to shoot out tiny charged bits of gas called ions. Each push is very gentle, but the engine can keep going for months. Little by little, the spacecraft builds up a lot of speed.",
+    "didYouKnow": "The engine on NASA's Dawn spacecraft pushed about as hard as one sheet of notebook paper presses on your hand. It would take four days to go from 0 to 60 miles per hour (97 km/h)!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://science.nasa.gov/mission/dawn/technology/ion-propulsion/"
+    }
+  },
+  {
+    "id": 294,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "👂",
+    "hook": "A tiny helper for hearing!",
+    "question": "How does a cochlear implant help someone hear?",
+    "answer": "A cochlear implant is a device that can help some people who are deaf or have a lot of trouble hearing. A microphone behind the ear picks up sounds, and the device turns them into electric signals. The signals go straight to the hearing nerve, which carries them to the brain.",
+    "didYouKnow": "A hearing aid is different because it makes sounds louder. A cochlear implant skips past the damaged parts of the ear, and it takes time to learn to hear with one.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nidcd.nih.gov/health/cochlear-implants"
+    }
+  },
+  {
+    "id": 295,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🌧️",
+    "hook": "A bright idea on a snowy day!",
+    "question": "Who invented the windshield wiper?",
+    "answer": "Mary Anderson came up with her wiper while riding a trolley car in snowy New York City in the early 1900s. Her wiper had a rubber blade that moved when someone pulled a lever inside. She got a patent, which is an official record of an invention, in 1903.",
+    "didYouKnow": "Hers was the first window-clearing device that really worked. In 1922, Cadillac began putting wipers on its cars as standard equipment.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.invent.org/inductees/mary-anderson"
+    }
+  },
+  {
+    "id": 296,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "✨",
+    "hook": "Copying the Sun with lasers!",
+    "question": "Can scientists copy the Sun's power on Earth?",
+    "answer": "They can for a tiny moment! The Sun is powered by fusion, which happens when tiny bits of matter join together and give off energy. On December 5, 2022, a lab in California used lasers to make a fusion reaction that gave off more energy than the lasers delivered to the target.",
+    "didYouKnow": "The lab can fire up to 192 laser beams at once. The fuel sits in a capsule about the size of a peppercorn!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://lasers.llnl.gov/science/achieving-fusion-ignition"
+    }
+  },
+  {
+    "id": 297,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🎾",
+    "hook": "Game on, 1958 style!",
+    "question": "What did one of the first video games look like?",
+    "answer": "It was a tennis game called Tennis for Two, and visitors to a New York science lab first played it on October 18, 1958. Players saw a tennis court from the side. The ball was a bright dot that bounced over the net.",
+    "didYouKnow": "The screen was an oscilloscope, a science tool that draws electric signals as glowing lines. The game's creator, William Higinbotham, was a physicist!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.bnl.gov/about/history/firstvideo.php"
+    }
+  },
+  {
+    "id": 298,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🛒",
+    "hook": "Beep! History at the checkout!",
+    "question": "What was the first thing scanned with a grocery store barcode?",
+    "answer": "It was a pack of Wrigley's chewing gum! A cashier scanned it at a supermarket in Troy, Ohio, on June 26, 1974. A barcode is a pattern of lines that a scanner reads to look up an item.",
+    "didYouKnow": "That scanner is now part of a Smithsonian museum's collection. It was one of the first ten of its kind!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://si.edu/object/supermarket-scanner:nmah_892778"
+    }
+  },
+  {
+    "id": 299,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "💬",
+    "hook": "Oops, the computer crashed!",
+    "question": "What was the first message sent over the internet?",
+    "answer": "It was \"lo\"! On October 29, 1969, a student in Los Angeles tried to send the word \"login\" to a computer at another lab in California. The system crashed after just two letters.",
+    "didYouKnow": "The team managed to log in about an hour later. The network was called ARPANET, and it grew into today's internet.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.lk.cs.ucla.edu/internet_first_words.html"
+    }
+  },
+  {
+    "id": 300,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "⏰",
+    "hook": "Tick-tock goes the atom!",
+    "question": "What is an atomic clock?",
+    "answer": "It's a super-accurate clock that keeps time using atoms, the tiny building blocks of everything. Many atomic clocks use a metal called cesium. The clock counts 9,192,631,770 tiny waves of energy, and that adds up to exactly one second!",
+    "didYouKnow": "People have split time into minutes and seconds for a very long time. The idea grew out of the way ancient astronomers divided up circles!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nist.gov/si-redefinition/second-introduction"
+    }
+  },
+  {
+    "id": 301,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "👩‍💻",
+    "hook": "Coding before computers were built!",
+    "question": "Who is often called the first computer programmer?",
+    "answer": "Ada Lovelace, who lived in England in the 1800s! In 1843 she published notes about a planned machine called the Analytical Engine. Her notes included step-by-step instructions the machine could follow to solve math problems.",
+    "didYouKnow": "Ada's father was the famous poet Lord Byron. She wrote that the machine \"weaves algebraic patterns\" the way a loom weaves flowers and leaves!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.computerhistory.org/babbage/adalovelace/"
+    }
+  },
+  {
+    "id": 302,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "💅",
+    "hook": "The slowest race on your body!",
+    "question": "How fast do your fingernails grow?",
+    "answer": "Slowly! In one study of young adults, fingernails grew about 3.5 millimeters a month. That's a little more than one-eighth of an inch.",
+    "didYouKnow": "Toenails are even slower. In the same study, they grew less than half as fast as fingernails!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/19744178/"
+    }
+  },
+  {
+    "id": 303,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🍟",
+    "hook": "Your body's own grease fighter!",
+    "question": "How does your body digest fatty foods?",
+    "answer": "Your liver makes a juice called bile that helps break down fats. Bile flows into your small intestine, where it mixes with your food. Juice from another organ, the pancreas, helps too.",
+    "didYouKnow": "You have a little storage pouch for bile called the gallbladder. When you eat, it squeezes bile out into your small intestine!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"
+    }
+  },
+  {
+    "id": 304,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "💉",
+    "hook": "Practice time for germ fighters!",
+    "question": "How do vaccines work?",
+    "answer": "A vaccine teaches your body to spot a harmful germ. Your immune system, the body's defense team, practices fighting it and remembers it. If the real germ shows up later, your body is ready to attack.",
+    "didYouKnow": "Not all vaccines are shots. Some are pills, liquids you swallow or sprays for your nose!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://medlineplus.gov/vaccines.html"
+    }
+  },
+  {
+    "id": 305,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "👊",
+    "hook": "Snap, crackle, knuckle!",
+    "question": "Why do knuckles make a popping sound?",
+    "answer": "Your finger joints have slippery fluid between the bones. When you pull a joint apart quickly, a gas-filled space suddenly forms in the fluid. Many scientists think this is linked to the popping sound.",
+    "didYouKnow": "Scientists studied this by pulling on a man's fingers while an MRI machine filmed the insides of his joints. They tested ten of his knuckles!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0119470"
+    }
+  },
+  {
+    "id": 306,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🍦",
+    "hook": "Ouch! That ice cream bites!",
+    "question": "What causes brain freeze?",
+    "answer": "Experts aren't completely sure, but most think it starts in your mouth. Something very cold touches the roof of your mouth, and tiny blood vessels there squeeze tight and then quickly open wide. Your brain feels the pain in your forehead instead.",
+    "didYouKnow": "Brain freeze usually lasts less than five minutes. The best way to avoid it is to eat cold treats slowly!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://health.harvard.edu/pain/what-causes-ice-cream-headache"
+    }
+  },
+  {
+    "id": 307,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "👃",
+    "hook": "Your nose knows cookies!",
+    "question": "How does your nose smell things?",
+    "answer": "Things like cookies and pine trees let go of tiny bits called molecules that float into your nose. Special cells high up inside your nose detect them. Those cells send messages to your brain, which figures out the smell.",
+    "didYouKnow": "Smells can also reach your nose from the back of your throat while you chew. That's one reason food seems bland when your nose is stuffy!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nidcd.nih.gov/health/smell-disorders"
+    }
+  },
+  {
+    "id": 308,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "👩‍🚀",
+    "hook": "Grow taller without trying!",
+    "question": "Do astronauts get taller in space?",
+    "answer": "Yes, a little! In space, gravity isn't squeezing the spine the way it does on Earth, so the spine stretches out. Astronauts can grow up to 3 percent taller.",
+    "didYouKnow": "A 6-foot (1.8-meter) astronaut could gain as much as 2 inches (5 cm). Back on Earth, their height returns to normal after a few months.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.scientificamerican.com/article/astronauts-get-taller-in-space/"
+    }
+  },
+  {
+    "id": 309,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🖐️",
+    "hook": "You're wearing your biggest organ!",
+    "question": "What is the largest organ in your body?",
+    "answer": "It's your skin! It covers the whole outside of your body. It keeps germs out, holds water in and helps control your temperature.",
+    "didYouKnow": "Your skin makes vitamin D when the Sun shines on it. You still need sunscreen to protect it, though!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://medlineplus.gov/skinconditions.html"
+    }
+  },
+  {
+    "id": 310,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "💪",
+    "hook": "The bone that isn't a bone!",
+    "question": "Why does hitting your funny bone feel so weird?",
+    "answer": "Your funny bone is really a nerve, called the ulnar nerve! It passes just under the skin near your elbow, so it's easy to bump. When you hit it, you feel pain and tingling.",
+    "didYouKnow": "The same nerve runs down your arm to your ring finger and little finger. That's why those two fingers may tingle!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://medlineplus.gov/ency/article/000789.htm"
+    }
+  },
+  {
+    "id": 311,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🦴",
+    "hook": "A factory hidden in your bones!",
+    "question": "Where does your body make new blood cells?",
+    "answer": "Inside some of your bones! Bones like your hips and thighs hold a soft, spongy tissue called bone marrow. It contains stem cells, which are starter cells that can turn into blood cells.",
+    "didYouKnow": "Stem cells in bone marrow can turn into red cells that carry oxygen or white cells that fight germs. They can also make platelets, which help stop bleeding!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://medlineplus.gov/bonemarrowdiseases.html"
+    }
+  },
+  {
+    "id": 312,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🌧️",
+    "hook": "Rain, rain, but not water!",
+    "question": "Does it rain anywhere besides Earth?",
+    "answer": "Yes, Saturn's moon Titan has clouds, rain, rivers and lakes! But the rain isn't water: it's liquid methane and ethane, which are gases on Earth.",
+    "didYouKnow": "Titan is bigger than the planet Mercury! Scientists have also found signs of a liquid water ocean hidden deep under its surface.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://science.nasa.gov/saturn/moons/titan/facts/"
+    }
+  },
+  {
+    "id": 313,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🌋",
+    "hook": "A moon that can't stop erupting!",
+    "question": "Where are the most active volcanoes in the solar system?",
+    "answer": "They're on Io (say \"EYE-oh\"), one of Jupiter's moons. It has hundreds of volcanoes, and some shoot lava dozens of miles high! Jupiter and two other moons tug on Io, and all that pulling heats it up inside.",
+    "didYouKnow": "The tugging is so strong that Io's solid ground can bulge up and down by as much as 330 feet (100 meters)!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+    }
+  },
+  {
+    "id": 314,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🪨",
+    "hook": "Leftover crumbs from making planets!",
+    "question": "What is the asteroid belt?",
+    "answer": "It's a huge ring-shaped area between Mars and Jupiter where most known asteroids orbit the Sun. Asteroids are rocky pieces left over from when our solar system formed about 4.6 billion years ago.",
+    "didYouKnow": "If you added up all the asteroids in the solar system, they would have less mass, or \"stuff,\" than Earth's Moon!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://science.nasa.gov/solar-system/asteroids/facts/"
+    }
+  },
+  {
+    "id": 315,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🏔️",
+    "hook": "Mountains hiding under the sea!",
+    "question": "What is the longest mountain range on Earth?",
+    "answer": "It's the mid-ocean ridge, and most of it is underwater! It winds around the globe for 40,389 miles (about 65,000 km). About 90 percent of it is under the ocean.",
+    "didYouKnow": "The ridge forms where giant pieces of Earth's crust move apart. Hot melted rock rises up between them and helps build new seafloor.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://oceanservice.noaa.gov/facts/midoceanridge.html"
+    }
+  },
+  {
+    "id": 316,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "⚡",
+    "hook": "One seriously sizzling zap!",
+    "question": "Is lightning hotter than the Sun?",
+    "answer": "It's hotter than the Sun's surface! Lightning can heat the air it passes through to about 50,000°F (28,000°C). That's about five times hotter than the surface of the Sun, though the Sun's center is much hotter.",
+    "didYouKnow": "When lightning hits a tree, the water inside turns to steam, and the tree may even explode! If you hear thunder, go indoors.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.weather.gov/safety/lightning-temperature"
+    }
+  },
+  {
+    "id": 317,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🏖️",
+    "hook": "Your sandcastle was once rock!",
+    "question": "Where does beach sand come from?",
+    "answer": "A lot of sand starts as rock. Wind, water and weather break the rock into smaller and smaller pieces over thousands or even millions of years. Rivers carry the bits to the ocean, where waves grind them down even more.",
+    "didYouKnow": "Some white sand is fish poop! A bumphead parrotfish can poop out several hundred pounds of sand in a year.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://oceanservice.noaa.gov/facts/sand.html"
+    }
+  },
+  {
+    "id": 318,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🥚",
+    "hook": "Our planet is like an egg!",
+    "question": "What is inside the Earth?",
+    "answer": "Earth has three main layers, a bit like a boiled egg. The thin, hard crust is the shell, the hot, thick mantle is the egg white, and the metal core is the yolk. The core has two parts: a liquid outer core and a solid inner core.",
+    "didYouKnow": "The crust under the ocean is only about 3 miles (5 km) thick. The mantle below it is about 1,800 miles (2,900 km) thick!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://pubs.usgs.gov/gip/dynamic/inside.html"
+    }
+  },
+  {
+    "id": 319,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🌟",
+    "hook": "Say hello to our star neighbors!",
+    "question": "What is the closest star to Earth?",
+    "answer": "It's the Sun! It's about 93 million miles (150 million km) away. The next closest star is Proxima Centauri, and its light takes more than 4 years to reach us.",
+    "didYouKnow": "Proxima Centauri is a small, dim star. Even though it's our next-closest star, you can't see it without a telescope!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://science.nasa.gov/sun/facts/"
+    }
+  },
+  {
+    "id": 320,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "📅",
+    "hook": "The day that plays hide-and-seek!",
+    "question": "Why do we have leap years?",
+    "answer": "Earth takes about 365 days and 6 hours to go around the Sun. Our calendar usually has only 365 days, so the extra hours pile up. About every four years, we add them back as one extra day: February 29.",
+    "didYouKnow": "A leap year has 366 days. Without leap days, our calendar would slowly slip out of step with the seasons!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://spaceplace.nasa.gov/leap-year/en/"
+    }
+  },
+  {
+    "id": 321,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🧊",
+    "hook": "Miles of ice under your boots!",
+    "question": "How thick is the ice in Antarctica?",
+    "answer": "At its thickest spot, it's about 3 miles (4.9 km) deep! This giant sheet of ice covers most of Antarctica. Its area is about as big as the lower 48 U.S. states and Mexico put together.",
+    "didYouKnow": "If all of Antarctica's ice melted, the ocean would rise about 190 feet (58 meters)!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://nsidc.org/learn/parts-cryosphere/ice-sheets/ice-sheet-quick-facts"
+    }
+  },
+  {
+    "id": 322,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "⛳",
+    "hook": "Little dents, big distance!",
+    "question": "Why do golf balls have dimples?",
+    "answer": "Dimples help the ball fly farther. They stir up the air right next to the ball, which helps the air hug the ball longer as it flies. That leaves a smaller patch of low-pressure air behind the ball to pull it back.",
+    "didYouKnow": "A golf ball with dimples can travel nearly twice as far as a smooth one. Golfers got the idea when they noticed that old, beat-up balls flew farther than new ones!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.psu.edu/news/research/story/probing-question-how-do-dimples-make-golf-balls-travel-farther"
+    }
+  },
+  {
+    "id": 323,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🍅",
+    "hook": "Wake up, sleepy ketchup!",
+    "question": "Why is ketchup so hard to pour?",
+    "answer": "Ketchup is full of tiny bits of tomato that touch each other and hold together like a weak solid. It stays put until you push it hard enough with a tap or a shake. Then it starts to flow.",
+    "didYouKnow": "The faster ketchup moves, the runnier it gets. Scientists call this \"shear thinning,\" and it's why a big blob can suddenly plop out!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.futurity.org/ketchup-physics-rheology-1321922-2/"
+    }
+  },
+  {
+    "id": 324,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🍬",
+    "hook": "The candy that tricks your nerves!",
+    "question": "Why does mint make your mouth feel cold?",
+    "answer": "Mint contains something called menthol. Your nerves have tiny sensors that notice cold, and menthol switches them on too. Your brain gets a \"cold\" message even though your mouth isn't really colder.",
+    "didYouKnow": "Hot peppers play a similar trick. A chemical in them called capsaicin sets off the sensors that notice burning heat!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.ucsf.edu/news/2007/05/98014/detecting-cold-feeling-pain-study-reveals-why-menthol-feels-fresh"
+    }
+  },
+  {
+    "id": 325,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🚑",
+    "hook": "Neeee-yooom goes the siren!",
+    "question": "Why does a siren sound different after it passes you?",
+    "answer": "When a siren moves toward you, its sound waves get squeezed together, so it sounds higher. When it moves away, fewer waves reach your ear each second, so it sounds lower. This is called the Doppler effect.",
+    "didYouKnow": "The siren itself doesn't change at all. Someone riding inside the ambulance wouldn't hear that high-to-low switch!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.exploratorium.edu/snacks/doppler-effect"
+    }
+  },
+  {
+    "id": 326,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🥇",
+    "hook": "The metal you can squash flat!",
+    "question": "How can gold be made thinner than paper?",
+    "answer": "Pure gold is soft for a metal, and it bends and spreads instead of cracking. People can hammer it into super-thin sheets called gold leaf. Artists use gold leaf to cover things like picture frames and statues.",
+    "didYouKnow": "Experts can flatten just 1 ounce (28 grams) of gold into a sheet that covers about 100 square feet (9 square meters). That's the size of a small bedroom floor!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.snexplores.org/article/golds-glittery-rewards"
+    }
+  },
+  {
+    "id": 327,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "💎",
+    "hook": "The champion of scratch contests!",
+    "question": "What is the hardest natural mineral?",
+    "answer": "On the scale most often used to compare minerals, it's diamond! Scientists test hardness by seeing which mineral can scratch another. Diamond gets the top score of 10 and can scratch all the others on the scale.",
+    "didYouKnow": "This scratch test is called the Mohs scale, and it has been used since 1822. The softest mineral on it is talc, with a score of 1.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.csun.edu/~vceed002/geoscience/geology/mineral/mohs_hardness.html"
+    }
+  },
+  {
+    "id": 328,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🐜",
+    "hook": "Bugs on a watery trampoline!",
+    "question": "How do some bugs walk on water?",
+    "answer": "The top of water acts a bit like a stretchy trampoline. This is called surface tension. Bugs called water striders are light, and their waxy, hairy legs push water away, so they stay on top.",
+    "didYouKnow": "Some insects have a secret escape trick. They let out a chemical that weakens the surface tension behind them, and they shoot forward!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://physicstoday.aip.org/quick-study/walking-on-water"
+    }
+  },
+  {
+    "id": 329,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🍳",
+    "hook": "From runny to rubbery!",
+    "question": "Why does an egg turn solid when you cook it?",
+    "answer": "Egg white is mostly water with tiny curled-up proteins floating in it. Heat makes the proteins uncurl and tangle together. The tangle traps the water, so the runny egg turns firm.",
+    "didYouKnow": "Egg white starts to turn cloudy at about 140°F (60°C). Always cook with a grown-up, because stoves and pans get very hot!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://news.ncsu.edu/2019/01/why-do-egg-whites-turn-white-when-you-cook-them"
+    }
+  },
+  {
+    "id": 330,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🪟",
+    "hook": "Your window used to be sand!",
+    "question": "What is glass made of?",
+    "answer": "The most common kind of glass is made mainly from sand! Glassmakers mix the sand with two other ingredients, called soda and lime, and heat it until it melts. When the hot, gooey liquid cools, it becomes hard, clear glass.",
+    "didYouKnow": "Nature can make glass too. When some kinds of lava cool quickly, they turn into a dark, shiny glass called obsidian!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://libanswers.cmog.org/faq/143719"
+    }
+  },
+  {
+    "id": 331,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🔮",
+    "hook": "Not solid, liquid or gas!",
+    "question": "What is plasma?",
+    "answer": "Plasma is a gas that has so much energy that its tiny atoms break into electrically charged pieces. People often call it the fourth state of matter, after solids, liquids and gases. Lightning and neon signs both have glowing plasma in them.",
+    "didYouKnow": "The Sun is a giant ball of plasma, so it has no solid surface to stand on! Never look straight at the Sun, because it can hurt your eyes.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://science.nasa.gov/sun/facts/"
+    }
+  },
+  {
+    "id": 332,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🦕",
+    "hook": "The tree that came back!",
+    "question": "What is a \"dinosaur tree\"?",
+    "answer": "It's a nickname for the Wollemi pine (say \"WOL-em-eye\"). Scientists thought this ancient kind of tree had died out long ago. Then, in 1994, a park officer in Australia found some alive in a hidden canyon!",
+    "didYouKnow": "In 2024, Australian officials said just 46 adult Wollemi pines were left in the wild. Botanic gardens grow them too, which helps keep the species safe.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.environment.nsw.gov.au/news/30-years-since-historic-discovery-of-ancient-dinosaur-trees"
+    }
+  },
+  {
+    "id": 333,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🥞",
+    "hook": "Pancake topping from a tree!",
+    "question": "Where does maple syrup come from?",
+    "answer": "It comes from sap, the sugary liquid inside maple trees. People collect the sap and boil it until most of the water turns to steam. What's left is thick, sweet syrup!",
+    "didYouKnow": "Sugar maples have the most sugar of all the maples. Even so, it takes about 43 gallons (163 liters) of their sap to make just 1 gallon (3.8 liters) of syrup.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://extension.psu.edu/maple-syrup-production"
+    }
+  },
+  {
+    "id": 334,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🍍",
+    "hook": "One fruit made of many!",
+    "question": "Is a pineapple really just one fruit?",
+    "answer": "Not quite! A pineapple is called a multiple fruit. It is made of many berries that grow so close together that they join into one big fruit.",
+    "didYouKnow": "Look at the bumpy pattern on a pineapple's skin. Each bump is one of the small fruits that joined together!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://conservatory.cals.cornell.edu/plants/ananas-comosus"
+    }
+  },
+  {
+    "id": 335,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🥕",
+    "hook": "Carrots weren't always orange!",
+    "question": "Were carrots always orange?",
+    "answer": "No! The first carrots that farmers grew were purple and yellow. Orange carrots showed up later, in Europe in the 1500s.",
+    "didYouKnow": "Wild carrots are white! Purple carrots get their color from anthocyanin (say \"an-tho-SY-uh-nin\"), a natural coloring in the plant.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://news.wisc.edu/carrot-genome-paints-picture-of-domestication-could-help-improve-crops/"
+    }
+  },
+  {
+    "id": 336,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🐝",
+    "hook": "A flower wearing a bee costume!",
+    "question": "Which flower pretends to be a bee?",
+    "answer": "It's the bee orchid! Part of its flower looks like a female bee. Male bees get fooled, land on it, and carry its pollen to other flowers.",
+    "didYouKnow": "In the United Kingdom, bee orchids don't need the trick. There, they pollinate themselves!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.kew.org/read-and-watch/orchid-pollination-tricks"
+    }
+  },
+  {
+    "id": 337,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🌳",
+    "hook": "A tree that saves water!",
+    "question": "How does a baobab tree survive dry weather?",
+    "answer": "A baobab (say \"BAY-oh-bab\") stores lots of water in its fat trunk. The wood is soft and light, a bit like a sponge. That stored water helps the tree get through long dry seasons.",
+    "didYouKnow": "As much as 79% of the weight of a baobab's wood can be water. That's more than three-quarters!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.mcgill.ca/bioengineering-hyperbook/article/chemistry-trees-2025/baobab"
+    }
+  },
+  {
+    "id": 338,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🧤",
+    "hook": "Stretchy stuff from tree juice!",
+    "question": "Where does natural rubber come from?",
+    "answer": "It comes from a milky liquid called latex, made by the rubber tree. Workers make a thin cut in the bark, and the latex drips into a cup. Then it is turned into stretchy rubber.",
+    "didYouKnow": "Collecting latex carefully doesn't harm the tree, so the same tree can be used again and again.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:349913-1/general-information"
+    }
+  },
+  {
+    "id": 339,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🤠",
+    "hook": "A plant that rolls away!",
+    "question": "Why do tumbleweeds tumble?",
+    "answer": "They're spreading their seeds! When a plant like Russian thistle dries out, it often snaps off near the ground. The wind rolls it along, and seeds drop out as it bounces.",
+    "didYouKnow": "One Russian thistle can make from 2,000 to more than 100,000 seeds. After tumbling about a mile (1.6 kilometers), it may still have a quarter to half of them left!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://sare.org/publications/manage-weeds-on-your-farm/russian-thistle"
+    }
+  },
+  {
+    "id": 340,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🌿",
+    "hook": "The moss that isn't moss!",
+    "question": "Is Spanish moss really a moss?",
+    "answer": "No, and it isn't Spanish either! It's an air plant, which means it grows on trees instead of in soil. It is more closely related to a pineapple than to moss.",
+    "didYouKnow": "Spanish moss doesn't steal food from the tree it hangs on. It gets its water and nutrients from the air and rain.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nps.gov/places/spanishmoss.htm"
+    }
+  },
+  {
+    "id": 341,
+    "category": "The Plant Kingdom",
+    "tags": [],
+    "emoji": "🍃",
+    "hook": "No seeds? No problem!",
+    "question": "How do ferns grow without seeds?",
+    "answer": "Ferns make spores, which are tiny specks that look like dust. The wind carries the spores away. If one lands in a damp, shady spot, it can start growing into a new fern.",
+    "didYouKnow": "Turn over a fern leaf and you may see rows of little brown dots. Those dots are bunches of spore cases, not bugs!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 342,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🔫",
+    "hook": "A sink sparked this toy!",
+    "question": "Who invented the Super Soaker?",
+    "answer": "Lonnie Johnson, an engineer who worked for NASA! He was testing parts for a new kind of cooling system at a bathroom sink. A strong stream of water shot across the room, and he realized it would make a great water toy.",
+    "didYouKnow": "The Super Soaker became a huge hit. It has earned more than $1 billion in sales!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.invent.org/blog/inventors/lonnie-johnson-super-soaker"
+    }
+  },
+  {
+    "id": 343,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "📷",
+    "hook": "A very, very slow snapshot!",
+    "question": "What did one of the first photos show?",
+    "answer": "It showed the view from a window in France! Joseph Nicéphore Niépce (say \"nee-YEPS\") made it about 200 years ago on a metal plate. The plate was coated with a material that changed in sunlight.",
+    "didYouKnow": "Your phone snaps a picture in an instant. Experts think this one needed many hours of sunlight, or maybe even days!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.hrc.utexas.edu/niepce-heliograph/"
+    }
+  },
+  {
+    "id": 344,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "⠃",
+    "hook": "Reading with your fingertips!",
+    "question": "Who invented braille?",
+    "answer": "Louis Braille, a blind teenager in France! By age 15, he had made the first version of a code of raised dots that people read by touch. Each letter is a pattern you can feel with your fingertips.",
+    "didYouKnow": "Braille uses groups of up to six dots. Those six spots can make 64 different combinations!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.loc.gov/exhibits/louis-braille/overview.html"
+    }
+  },
+  {
+    "id": 345,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🛩️",
+    "hook": "A short hop into history!",
+    "question": "How far did the Wright brothers' first airplane flight go?",
+    "answer": "Only about 120 feet (37 meters)! Orville Wright was the pilot on that first flight in 1903. The brothers took turns, and by the last flight of the day, Wilbur flew 852 feet (260 meters).",
+    "didYouKnow": "The brothers flipped a coin to see who would fly first. Wilbur won, but his try didn't work, so Orville got the next turn!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm"
+    }
+  },
+  {
+    "id": 346,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "📀",
+    "hook": "Hello, aliens! Press play!",
+    "question": "Did we send a message to aliens?",
+    "answer": "Yes, just in case! Two Voyager spacecraft launched in 1977, and each one carries a gold-plated record. It holds pictures, music, and sounds from Earth, like thunder and birds.",
+    "didYouKnow": "The record says hello in 55 languages! Its cover has instructions that show how to play it.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/"
+    }
+  },
+  {
+    "id": 347,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🩻",
+    "hook": "A photo of your bones!",
+    "question": "How do X-rays show your bones?",
+    "answer": "X-rays are a kind of light our eyes can't see. They pass easily through soft parts like skin and muscle, but bones block more of them. That makes your bones show up clearly in the picture.",
+    "didYouKnow": "Wilhelm Röntgen (say \"RENT-gun\") discovered X-rays in 1895. One of his first X-ray pictures showed his wife's hand, with her ring on it!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nobelprize.org/prizes/physics/1901/rontgen/biographical/"
+    }
+  },
+  {
+    "id": 348,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "⛵",
+    "hook": "Sailing on sunshine!",
+    "question": "Can a spacecraft sail on sunlight?",
+    "answer": "Yes! Sunlight gives things a very tiny push. A solar sail is a big, thin, shiny sheet that catches that push, a bit like a sailboat catches wind.",
+    "didYouKnow": "NASA launched a test solar sail in 2024. The spacecraft was the size of a microwave oven, but its sail was designed to open to about 860 square feet (80 square meters)!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nasa.gov/mission/acs3/"
+    }
+  },
+  {
+    "id": 349,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "🔋",
+    "hook": "Power for the dark!",
+    "question": "How do spacecraft get power far from the Sun?",
+    "answer": "Some carry a special generator that turns heat into electricity. The heat comes from a metal called plutonium-238, which stays hot as it slowly breaks down. That works even where sunlight is too weak for solar panels.",
+    "didYouKnow": "Each Voyager spacecraft has three of these generators on board.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://science.nasa.gov/resource/voyagers-radioisotope-thermoelectric-generator"
+    }
+  },
+  {
+    "id": 350,
+    "category": "Technology & Tomorrow's World",
+    "tags": [],
+    "emoji": "📺",
+    "hook": "Secret light in your hand!",
+    "question": "How does a TV remote work?",
+    "answer": "Most TV remotes send a message using infrared light, a kind of light our eyes can't see. When you press a button, the remote flashes that light in a code. The TV reads the code and does what you asked.",
+    "didYouKnow": "Some phone cameras can see this hidden light! Point a remote at a phone camera, press a button, and look for a glow on the screen.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://science.nasa.gov/ems/07_infraredwaves/"
+    }
+  },
+  {
+    "id": 351,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🦷",
+    "hook": "Tougher than your bones!",
+    "question": "What is the hardest part of your body?",
+    "answer": "It's the enamel on your teeth! Enamel is the shiny outer layer you brush every day. It's packed with minerals, and that makes it the hardest substance in the human body.",
+    "didYouKnow": "Enamel can't easily fix itself after it's damaged. That's one reason brushing matters so much!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nih.gov/news-events/news-releases/complexity-human-tooth-enamel-revealed-atomic-level-nih-funded-study"
+    }
+  },
+  {
+    "id": 352,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "👶",
+    "hook": "Your very first scar!",
+    "question": "Why do we have belly buttons?",
+    "answer": "Before you were born, a soft tube called the umbilical cord connected you to your mother. It brought you food and oxygen. After birth you didn't need it, so it was cut, and your belly button is the spot where it was.",
+    "didYouKnow": "Some belly buttons poke in and some poke out. Both kinds are perfectly normal!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 353,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🥶",
+    "hook": "Your muscles make heat!",
+    "question": "Why do we shiver when we're cold?",
+    "answer": "Shivering warms you up! When you get cold, your muscles tighten and loosen very quickly, without you even trying. Working muscles make heat, just like when you run around.",
+    "didYouKnow": "Some people get shivery chills when they have a fever, too. Chills are one way your body raises its temperature.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://my.clevelandclinic.org/health/symptoms/21476-chills"
+    }
+  },
+  {
+    "id": 354,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🧬",
+    "hook": "A code inside your cells!",
+    "question": "What is DNA?",
+    "answer": "DNA is a set of instructions inside your cells. It helps your body know how to grow and work. The instructions are written in a code with just four chemical \"letters\": A, T, C, and G.",
+    "didYouKnow": "Human DNA has about 3 billion of those letters. More than 99% of them are the same in all people!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://medlineplus.gov/genetics/understanding/basics/dna/"
+    }
+  },
+  {
+    "id": 355,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🦟",
+    "hook": "Blame the mosquito's spit!",
+    "question": "Why do mosquito bites itch?",
+    "answer": "When a mosquito bites, it leaves some of its spit in your skin. Your body reacts to the spit, and that makes an itchy bump. Try not to scratch, because scratching can let germs in.",
+    "didYouKnow": "Mosquitoes don't bite because they're mean! Most female mosquitoes need blood to make their eggs.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.cdc.gov/mosquitoes/about/about-mosquito-bites.html"
+    }
+  },
+  {
+    "id": 356,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🍑",
+    "hook": "You're sitting on it!",
+    "question": "What is the biggest muscle in your body?",
+    "answer": "It's in your bottom! It's called the gluteus maximus (say \"GLOO-tee-us MAX-ih-mus\"), and you have one on each side. These strong muscles help you stand up, climb, and run.",
+    "didYouKnow": "You can feel this muscle working. Put a hand on your bottom while you climb the stairs!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://my.clevelandclinic.org/health/body/gluteal-muscles-glutes"
+    }
+  },
+  {
+    "id": 357,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🪱",
+    "hook": "Tiny fingers grab your food!",
+    "question": "What does your small intestine do?",
+    "answer": "It takes the good stuff out of your food! It breaks food into tiny pieces, and its walls soak up the nutrients. Then your blood carries them around your body.",
+    "didYouKnow": "The inside is full of folds and tiny bumps shaped like fingers, called villi (say \"VIL-eye\"). They give the wall much more room to soak up food.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.informedhealth.org/in-brief-copy_6901.html"
+    }
+  },
+  {
+    "id": 358,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🤧",
+    "hook": "Sticky slime that guards you!",
+    "question": "What are boogers made of?",
+    "answer": "Boogers are dried-up snot! Your nose makes sticky snot, also called mucus, to trap dust, dirt, and germs. Air moving through your nose dries it out, and you get a booger.",
+    "didYouKnow": "Boogers can be yellow, green, or brown, partly because of the bits they trap. Use a tissue, because picking your nose can spread germs!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://lsom.uthscsa.edu/otolaryngology/2021/10/04/what-are-boogers-and-why-does-your-body-make-them/"
+    }
+  },
+  {
+    "id": 359,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "🚽",
+    "hook": "Tiny germs color your pee!",
+    "question": "Why is pee yellow?",
+    "answer": "Your body breaks down old red blood cells, and that leaves an orange waste. Helpful bacteria in your gut start changing it. It ends up as a yellow substance that colors your pee.",
+    "didYouKnow": "In 2024, scientists announced they had found the tool these bacteria use. It's an enzyme, which is a tiny helper that speeds up changes in your body.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://today.umd.edu/colorful-mystery-solved-scientists-discover-enzyme-that-makes-urine-yellow"
+    }
+  },
+  {
+    "id": 360,
+    "category": "The Human Body",
+    "tags": [],
+    "emoji": "👀",
+    "hook": "Two views, one picture!",
+    "question": "Why do we have two eyes instead of one?",
+    "answer": "Each eye sees the world from a slightly different spot. Your brain puts the two views together and uses the difference to help judge how far away things are. This is called depth perception.",
+    "didYouKnow": "Hold up a finger and look at it with one eye, then the other. Your finger seems to jump!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 361,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🪐",
+    "hook": "So many moons to count!",
+    "question": "Which planet has the most moons?",
+    "answer": "It's Saturn! As of August 2026, NASA counted 293 confirmed moons around it. That's far more than any other planet in our solar system.",
+    "didYouKnow": "Astronomers keep looking for more, so this number could grow. Earth has just one moon!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://science.nasa.gov/saturn/moons/"
+    }
+  },
+  {
+    "id": 362,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🌊",
+    "hook": "A giant waterfall under the sea!",
+    "question": "Where is the biggest waterfall on Earth?",
+    "answer": "It's underwater! It's in the Denmark Strait, a stretch of ocean between Greenland and Iceland. Cold water is heavier than warm water, so it sinks and pours down a huge drop in the ocean floor.",
+    "didYouKnow": "This hidden waterfall is about 11,500 feet (3,500 meters) tall. That's more than 2 miles!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://oceanservice.noaa.gov/facts/largest-waterfall.html"
+    }
+  },
+  {
+    "id": 363,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🏜️",
+    "hook": "A canyon that could cross America!",
+    "question": "Where is the biggest canyon in the solar system?",
+    "answer": "It's on Mars! It's called Valles Marineris (say \"VAL-iss mare-ih-NAIR-iss\"). It's about 2,400 miles (3,870 kilometers) long, which is enough to stretch from California to New York.",
+    "didYouKnow": "It's more than 10 times longer than the Grand Canyon. At its deepest, it goes down about 5.8 miles (9.3 kilometers)!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://science.nasa.gov/mars/facts/"
+    }
+  },
+  {
+    "id": 364,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🌕",
+    "hook": "The Moon can shake, too!",
+    "question": "Does the Moon have earthquakes?",
+    "answer": "Sort of! They're called moonquakes. Some happen because Earth's gravity pulls on the Moon, and others happen because the Moon is slowly cooling and shrinking.",
+    "didYouKnow": "Apollo astronauts left machines on the Moon that felt the shaking. Some moonquakes can last more than 10 minutes!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://science.nasa.gov/moon/moonquakes/"
+    }
+  },
+  {
+    "id": 365,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🌀",
+    "hook": "Calm in the middle!",
+    "question": "What is the eye of a hurricane?",
+    "answer": "It's the center of the storm, and it's surprisingly calm. As a hurricane spins faster and faster, a clear, quiet eye forms in the middle. Strong winds whirl all around it.",
+    "didYouKnow": "Safety note: a calm eye doesn't mean the storm is over. The other side of the hurricane is still coming, so stay in your safe place!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://spaceplace.nasa.gov/hurricanes/en/"
+    }
+  },
+  {
+    "id": 366,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🐧",
+    "hook": "A desert covered in ice!",
+    "question": "What is the largest desert on Earth?",
+    "answer": "It's Antarctica! Deserts don't have to be hot or sandy. A desert is a place that gets very little rain or snow, and Antarctica's giant ice sheet gets only about 2 inches (5 centimeters) of water a year at most.",
+    "didYouKnow": "This icy desert covers about 5.4 million square miles (14 million square kilometers). The Sahara is the largest hot desert.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.guinnessworldrecords.com/world-records/largest-desert-(cold)"
+    }
+  },
+  {
+    "id": 367,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "☄️",
+    "hook": "A very bad day for dinosaurs!",
+    "question": "What happened to the dinosaurs?",
+    "answer": "About 66 million years ago, a huge asteroid (a space rock) hit Earth near what is now Mexico. Scientists think it changed the climate so much that most dinosaurs couldn't survive.",
+    "didYouKnow": "The asteroid was about 6 miles (10 kilometers) wide. Not all dinosaurs vanished, because birds are their living relatives!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nsf.gov/science-matters/moment-changed-world"
+    }
+  },
+  {
+    "id": 368,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🧩",
+    "hook": "One giant super-land!",
+    "question": "Were all the continents once joined together?",
+    "answer": "Yes! Long ago, they were joined in one giant piece of land called Pangaea (say \"pan-JEE-uh\"). It began to break apart about 200 million years ago, and the pieces slowly drifted to where they are today.",
+    "didYouKnow": "Look at a world map. South America and Africa look like puzzle pieces that could fit together!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://pubs.usgs.gov/gip/dynamic/historical.html"
+    }
+  },
+  {
+    "id": 369,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🧊",
+    "hook": "A secret sea in space!",
+    "question": "Could there be an ocean on another world?",
+    "answer": "Scientists think so! Jupiter's moon Europa is covered in ice, and there's strong evidence of a salty ocean hidden underneath. Scientists want to know if living things could survive there.",
+    "didYouKnow": "Scientists think the ice is 10 to 15 miles (15 to 25 kilometers) thick. The ocean below may be 40 to 100 miles (60 to 150 kilometers) deep!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+    }
+  },
+  {
+    "id": 370,
+    "category": "Space & Earth",
+    "tags": [],
+    "emoji": "🦭",
+    "hook": "A lake deeper than a mile!",
+    "question": "What is the deepest lake in the world?",
+    "answer": "It's Lake Baikal (say \"by-KAHL\") in Russia. It is more than a mile (1.6 kilometers) deep! It's also the oldest lake in the world, at about 25 million years old.",
+    "didYouKnow": "Lake Baikal holds about 20% of the world's unfrozen fresh water. That's a fifth of it in just one lake!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://whc.unesco.org/en/list/754/"
+    }
+  },
+  {
+    "id": 371,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🗽",
+    "hook": "She didn't start out green!",
+    "question": "Why is the Statue of Liberty green?",
+    "answer": "The statue is covered in copper, the same metal you see on the outside of a penny. Over many years, air and water changed the copper's surface into a green coating called a patina (say \"puh-TEE-nuh\").",
+    "didYouKnow": "The green layer protects the statue by keeping the copper under it from wearing away. The copper is only 3/32 of an inch (2.4 millimeters) thick!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nps.gov/stli/planyourvisit/frequently-asked-questions-statue-of-liberty.htm"
+    }
+  },
+  {
+    "id": 372,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🥣",
+    "hook": "Is it runny or solid?",
+    "question": "Why does cornstarch mixed with water turn hard when you punch it?",
+    "answer": "This goo is called oobleck. When you hit or squeeze it, the tiny bits of cornstarch rub against each other and lock up, so it feels solid. When you let go, it flows like a liquid again.",
+    "didYouKnow": "Some body armor uses a similar idea: it bends easily, but turns stiff when something hits it hard. If you make oobleck, throw it in the trash, because it can clog a drain.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://news.cornell.edu/node/285054"
+    }
+  },
+  {
+    "id": 373,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🪃",
+    "hook": "Throw it and it returns!",
+    "question": "Why does a boomerang come back?",
+    "answer": "A boomerang's arms are shaped a bit like airplane wings. As it spins, one arm moves through the air faster than the other, so the push from the air is uneven. That uneven push makes it turn in a big circle.",
+    "didYouKnow": "It has to spin to come back, so if you just drop a boomerang, it simply falls. Throw one only in a big, open space with nobody nearby.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www3.eng.cam.ac.uk/~hemh1/kitchen7.htm"
+    }
+  },
+  {
+    "id": 374,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🏖️",
+    "hook": "Movies got this one wrong!",
+    "question": "Can quicksand swallow you whole?",
+    "answer": "No! Your body is lighter for its size than quicksand is, so you would sink only about halfway and then float. Quicksand can still trap you, though, so stay away from it and call for help if someone gets stuck.",
+    "didYouKnow": "Pulling out a stuck foot quickly is really hard. A scientist who studied quicksand said it could take as much force as lifting a car!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.nature.com/news/2005/050926/full/news050926-9.html"
+    }
+  },
+  {
+    "id": 375,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "👃",
+    "hook": "Stinky on purpose!",
+    "question": "Why does natural gas smell like rotten eggs?",
+    "answer": "Natural gas has no smell of its own. Gas companies add a stinky chemical called mercaptan (say \"mer-KAP-tan\") so people can notice a leak.",
+    "didYouKnow": "Safety note: if you smell rotten eggs at home, don't touch any switches. Go outside right away and tell a grown-up!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://www.eia.gov/kids/energy-sources/natural-gas/"
+    }
+  },
+  {
+    "id": 376,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🌡️",
+    "hook": "A metal you could pour!",
+    "question": "Is there a metal that's liquid?",
+    "answer": "Yes, it's called mercury! Most metals are solid at room temperature, but mercury is a shiny, silvery liquid. People also call it quicksilver.",
+    "didYouKnow": "Mercury freezes solid at about -38°F (-39°C). Safety note: mercury is poisonous, so if an old thermometer breaks, don't touch it and tell a grown-up!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29",
+      "source": "https://periodic.lanl.gov/80.shtml"
+    }
+  },
+  {
+    "id": 377,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🙌",
+    "hook": "Make heat with your hands!",
+    "question": "Why do your hands get warm when you rub them together?",
+    "answer": "It's because of friction, the force you get when two things rub against each other. Friction turns the energy of your moving hands into heat. Rub faster and they warm up faster!",
+    "didYouKnow": "Friction also helps you walk! Your shoes grip the ground because of it, and that's why slippery ice is so tricky.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 378,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🏔️",
+    "hook": "Sound that bounces back!",
+    "question": "What makes an echo?",
+    "answer": "An echo is a sound that bounces off something big and hard, like a cliff or a wall. The sound travels out, hits the surface, and comes back to your ears. You hear your own voice again!",
+    "didYouKnow": "Soft things like curtains and carpets soak up sound. That's why an empty room sounds more echoey than one full of furniture.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 379,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "⛸️",
+    "hook": "Tuck in and zoom!",
+    "question": "Why do ice skaters spin faster when they pull in their arms?",
+    "answer": "When a skater's arms are stretched out, some of their weight is far from the middle of the spin. Pulling the arms in brings that weight closer to the middle. That makes the skater spin faster!",
+    "didYouKnow": "You can feel this in a spinning chair by starting with your arms out and then pulling them in. Ask a grown-up first, and clear some space!",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": 380,
+    "category": "Everyday Science",
+    "tags": [],
+    "emoji": "🔍",
+    "hook": "Bending light makes things big!",
+    "question": "How does a magnifying glass make things look bigger?",
+    "answer": "A magnifying glass is a curved piece of glass or plastic called a lens. It bends the light coming from an object before it reaches your eye. Your brain is tricked into seeing something bigger!",
+    "didYouKnow": "A drop of water can work like a tiny magnifying glass, too. Safety note: never look at the Sun through a lens, and don't leave one in sunlight, because it can start a fire.",
+    "review": {
+      "status": "reviewed",
+      "date": "2026-12-29"
+    }
   }
 ]
